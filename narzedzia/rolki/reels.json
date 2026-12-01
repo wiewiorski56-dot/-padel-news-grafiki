@@ -1,0 +1,430 @@
+{
+ "rolka1": {
+  "tag": "0321",
+  "cards": [
+   {
+    "pill": "Mexico Major",
+    "title": "4 z 4 *Majorów*",
+    "size": 170
+   },
+   {
+    "pill": "Mexico Major",
+    "title": "Coello & *Tapia*",
+    "sub": "MISTRZOWIE"
+   },
+   {
+    "pill": "Sezon 2026",
+    "title": "Włochy • Paryż • Kuwejt • *Meksyk*",
+    "size": 120
+   },
+   {
+    "pill": "Finał",
+    "title": "Jofre / Esbrí",
+    "sub": "6-2 / 4-6 / 6-3",
+    "size": 130
+   },
+   {
+    "pill": "Finał",
+    "title": "Numery 1 *rządzą*",
+    "size": 150
+   },
+   {
+    "pill": "Finals • Barcelona",
+    "title": "Kto ich *zatrzyma?*",
+    "size": 150
+   }
+  ],
+  "segs": [
+   {
+    "s": 15.3,
+    "e": 17.1,
+    "card": 0,
+    "txt": "Tego w padlu jeszcze nie było!"
+   },
+   {
+    "s": 21.27,
+    "e": 24.9,
+    "card": 1,
+    "txt": "Agustín Tapia i Arturo Coello wygrali Mexico Major",
+    "pad": [
+     0.0,
+     0.45
+    ]
+   },
+   {
+    "s": 25.2,
+    "e": 27.9,
+    "card": 0,
+    "txt": "i mają komplet. Wszystkie cztery Majory w jednym sezonie."
+   },
+   {
+    "s": 34.1,
+    "e": 37.2,
+    "card": 2,
+    "txt": "Włochy, Paryż, Kuwejt i teraz Meksyk."
+   },
+   {
+    "s": 40.2,
+    "e": 42.9,
+    "card": 3,
+    "txt": "W finale pokonali Jofre i Esbríego."
+   },
+   {
+    "s": 66.5,
+    "e": 73.0,
+    "card": 4,
+    "txt": "Finał przesunięto przez pogodę, a i tak było gorąco. Rywale urwali im seta, ale numer jeden świata znowu pokazał, kto tu rządzi."
+   },
+   {
+    "s": 84.8,
+    "e": 91.4,
+    "card": 5,
+    "txt": "Przed nami finał w Barcelonie. Czy ktoś w ogóle jest w stanie zatrzymać tę parę? Chyba to najlepszy padel w historii. Piszcie w komentarzach!"
+   }
+  ]
+ },
+ "rolka2": {
+  "tag": "0322",
+  "cards": [
+   {
+    "pill": "Mexico Major",
+    "title": "Nr 12 w *finale*",
+    "size": 170
+   },
+   {
+    "pill": "Ćwierćfinał",
+    "title": "Jofre & *Esbrí*",
+    "sub": "WYRZUCILI LEBRÓNA I AUGSBURGERA",
+    "size": 150
+   },
+   {
+    "pill": "Półfinał",
+    "title": "Alfonso & *Libaak*",
+    "sub": "PARA W GAZIE",
+    "size": 150
+   },
+   {
+    "pill": "Półfinał",
+    "title": "Odwrócili *mecz*",
+    "sub": "PIERWSZY FINAŁ W PREMIER PADEL",
+    "size": 150
+   },
+   {
+    "pill": "Finał",
+    "title": "Coello & *Tapia*",
+    "size": 150
+   },
+   {
+    "pill": "Mexico Major",
+    "title": "Znaliście *ich?*",
+    "size": 170
+   }
+  ],
+  "segs": [
+   {
+    "s": 7.5,
+    "e": 11.8,
+    "card": 0,
+    "txt": "Największa niespodzianka sezonu? Para numer 12 w finale Majora!"
+   },
+   {
+    "s": 18.74,
+    "e": 26.94,
+    "card": 1,
+    "txt": "Para Jofre–Esbrí w ćwierćfinale wyrzuciła dwójkę turnieju, Lebróna i Augsburgera."
+   },
+   {
+    "s": 37.0,
+    "e": 48.0,
+    "card": 2,
+    "txt": "W półfinale trafili na Alfonso i Libaaka, parę w niesamowitym gazie. Dwa tygodnie wcześniej grali w finale w Dubaju, a w Kuwejcie doszli do półfinału Majora."
+   },
+   {
+    "s": 48.5,
+    "e": 55.0,
+    "card": 3,
+    "txt": "Jofre i Esbrí przegrali z nimi pierwszego seta, a mimo to odwrócili mecz i zagrali w swoim pierwszym finale w Premier Padel."
+   },
+   {
+    "s": 56.5,
+    "e": 60.6,
+    "card": 4,
+    "txt": "No niestety, w finale trafili na Coello i Tapię… i wiemy, jak to się kończy."
+   },
+   {
+    "s": 69.0,
+    "e": 71.5,
+    "card": 5,
+    "txt": "Znaliście wcześniej tę parę? Piszcie w komentarzach!"
+   }
+  ]
+ },
+ "rolka5": {
+  "tag": "0323",
+  "cards": [
+   {
+    "pill": "Mexico Major • Kobiety",
+    "title": "Josemaría & *González*",
+    "sub": "MISTRZYNIE",
+    "size": 140
+   },
+   {
+    "pill": "Finał",
+    "title": "6-4 / *6-3*",
+    "sub": "PIERWSZY WSPÓLNY MAJOR",
+    "size": 170
+   },
+   {
+    "pill": "Smaczek",
+    "title": "Ograła *byłą partnerkę*",
+    "size": 140
+   },
+   {
+    "pill": "Półfinał",
+    "title": "Nr 1 świata *out*",
+    "sub": "TRIAY I BREA",
+    "size": 150
+   },
+   {
+    "pill": "Finals • Barcelona",
+    "title": "Kto *wygra?*",
+    "size": 170
+   }
+  ],
+  "segs": [
+   {
+    "s": 2.92,
+    "e": 5.14,
+    "card": 0,
+    "txt": "W Acapulco wygrały też kobiety!",
+    "pad": [
+     0.1,
+     0.15
+    ]
+   },
+   {
+    "s": 9.42,
+    "e": 11.12,
+    "card": 0,
+    "txt": "Paula Josemaría i Bea González.",
+    "pad": [
+     0.05,
+     0.7
+    ]
+   },
+   {
+    "s": 13.0,
+    "e": 21.9,
+    "card": 1,
+    "txt": "W finale pokonały Martinę Calvo i Claudię Fernández 6-4, 6-3. To ich pierwszy wspólny Major i koniec ponad pięciomiesięcznego czekania na tytuł."
+   },
+   {
+    "s": 60.9,
+    "e": 69.4,
+    "card": 2,
+    "txt": "A jaki smaczek? Rok temu Bea wygrała ten sam turniej z Claudią Fernández. Teraz w finale ograła swoją byłą partnerkę!"
+   },
+   {
+    "s": 70.5,
+    "e": 75.0,
+    "card": 3,
+    "txt": "Pamiętajcie też, że Calvo i Fernández w półfinale wyrzuciły numer jeden świata, Triay i Breę."
+   },
+   {
+    "s": 78.5,
+    "e": 81.3,
+    "card": 4,
+    "txt": "Sezon u kobiet, powiem szczerze, jest przeciekawy."
+   },
+   {
+    "s": 102.2,
+    "e": 108.5,
+    "card": 4,
+    "txt": "Pamiętajcie, że jest jeszcze para Ustero i Sánchez. Jest tylu pretendentów do zwycięstwa w Barcelonie!"
+   },
+   {
+    "s": 81.7,
+    "e": 83.4,
+    "card": 4,
+    "txt": "Kto wygra finał w Barcelonie? Piszcie!"
+   }
+  ]
+ },
+ "rolka4": {
+  "tag": "0324",
+  "cards": [
+   {
+    "pill": "Lebrón & Augsburger",
+    "title": "Presja *zjada?*",
+    "size": 170
+   },
+   {
+    "pill": "Mediolan • Finał",
+    "title": "Mieli *seta*",
+    "sub": "4-6 / 6-3 / 6-2 DLA COELLO I TAPII",
+    "size": 160
+   },
+   {
+    "pill": "MŚ Katar • Finał",
+    "title": "Seta i *5-4*",
+    "sub": "I PRZEGRANA",
+    "size": 170
+   },
+   {
+    "pill": "MŚ Katar • Finał",
+    "title": "Przegrał z *Lebrónem*",
+    "size": 140
+   },
+   {
+    "pill": "Po finale MŚ",
+    "title": "„Trudno znów wziąć *rakietę*”",
+    "size": 120
+   },
+   {
+    "pill": "Dubai P1",
+    "title": "Tytuł! *Odbili się*",
+    "size": 150
+   },
+   {
+    "pill": "Mexico Major",
+    "title": "Ćwierćfinał i *nerwy*",
+    "size": 150
+   },
+   {
+    "pill": "Finals • Barcelona",
+    "title": "Odbudują *się?*",
+    "size": 170
+   }
+  ],
+  "segs": [
+   {
+    "s": 0.8,
+    "e": 4.6,
+    "card": 0,
+    "txt": "Lebrón i Augsburger mają problem. I to nie jest jeden zły turniej."
+   },
+   {
+    "s": 11.4,
+    "e": 15.7,
+    "card": 1,
+    "txt": "Mediolan, finał z Coello i Tapią. Wygrywają pierwszego seta i przegrywają mecz."
+   },
+   {
+    "s": 98.3,
+    "e": 105.4,
+    "card": 2,
+    "txt": "Mistrzostwa Świata w Katarze. Augsburger gra w finale za Argentynę. Ma seta, prowadzi 5-4 w drugim."
+   },
+   {
+    "s": 105.7,
+    "e": 110.7,
+    "card": 3,
+    "txt": "Przegrywa. I to z Lebrónem, swoim partnerem z touru, który grał dla Hiszpanii."
+   },
+   {
+    "s": 110.8,
+    "e": 115.4,
+    "card": 4,
+    "txt": "Po meczu Augsburger przeprosił kibiców i napisał, że trudno będzie znowu wziąć rakietę do ręki."
+   },
+   {
+    "s": 119.4,
+    "e": 123.9,
+    "card": 5,
+    "txt": "W Dubaju się odbili, zdobyli tytuł w trzech setach z Alfonso i Libaakiem,"
+   },
+   {
+    "s": 124.2,
+    "e": 133.0,
+    "card": 6,
+    "txt": "ale w Meksyku, jako dwójka turnieju, odpadli w ćwierćfinale z parą numer 12. Znowu nerwy w końcówce i błędy, które pociągnęły też Lebróna."
+   },
+   {
+    "s": 134.2,
+    "e": 138.6,
+    "card": 7,
+    "txt": "Jak myślicie, odbudują się w Finals czy presja znów wygra? Piszcie w komentarzach!"
+   }
+  ]
+ },
+ "rolka3": {
+  "tag": "0325",
+  "cards": [
+   {
+    "pill": "Navarro & Di Nenno",
+    "title": "Znów *bez finału*",
+    "size": 160
+   },
+   {
+    "pill": "Mexico Major",
+    "title": "Ćwierćfinał",
+    "sub": "BAUTISTA / BERGAMINI (NR 11)",
+    "size": 160
+   },
+   {
+    "pill": "Kuwait Major",
+    "title": "Ćwierćfinał",
+    "sub": "ALFONSO / LIBAAK",
+    "size": 160
+   },
+   {
+    "pill": "Dubai P1",
+    "title": "Pierwszy *mecz*",
+    "sub": "MIMO 6-0 W 1. SECIE",
+    "size": 160
+   },
+   {
+    "pill": "Pretoria P1",
+    "title": "1/8 *finału*",
+    "size": 170
+   },
+   {
+    "pill": "Navarro & Di Nenno",
+    "title": "Czas na *zmianę?*",
+    "size": 160
+   }
+  ],
+  "segs": [
+   {
+    "s": 1.6,
+    "e": 4.5,
+    "card": 0,
+    "txt": "Czwarta para świata. I znów bez finału!"
+   },
+   {
+    "s": 9.48,
+    "e": 16.14,
+    "card": 1,
+    "txt": "Paquito Navarro i Martín Di Nenno w Meksyku odpadli w ćwierćfinale z Bautistą i Bergaminim, parą rozstawioną dopiero z 11.",
+    "pad": [
+     0.35,
+     0.7
+    ]
+   },
+   {
+    "s": 30.5,
+    "e": 34.2,
+    "card": 2,
+    "txt": "A to nie pierwszy raz. W Kuwejcie zatrzymali ich w ćwierćfinale Alfonso i Libaak."
+   },
+   {
+    "s": 34.5,
+    "e": 39.1,
+    "card": 3,
+    "txt": "W Dubaju przegrali już pierwszy mecz z kwalifikantami, choć pierwszego seta wygrali 6-0!"
+   },
+   {
+    "s": 39.5,
+    "e": 42.1,
+    "card": 4,
+    "txt": "A w Pretorii odpadli w 1/8 finału."
+   },
+   {
+    "s": 45.5,
+    "e": 49.6,
+    "card": 5,
+    "txt": "Co według Was nie gra w tej parze? Czas na zmianę? Piszcie w komentarzach!"
+   }
+  ]
+ }
+}

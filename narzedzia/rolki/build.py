@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""Montaż rolek padel_newspl: głos Michała + karty w stylu konta + napisy."""
+import sys, json, subprocess, wave, re, pathlib, html
+import numpy as np
+sys.path.insert(0, "/home/claude/-padel-news-grafiki/narzedzia")
+import make as M
+
+R = pathlib.Path("/home/claude/rolki")
+UP = pathlib.Path("/mnt/user-data/uploads")
+SR = 48000
+
+def load_audio(tag):
+    src = next(UP.glob(f"*_{tag}_*.mov"))
+    wav = R / "audio" / f"{tag}_48k.wav"
+    if not wav.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-map", "0:a:0", "-ac", "1", "-ar", str(SR), str(wav)], check=True)
+    w = wave.open(str(wav))
+    return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+
+def refine(a, s, e, pre=0.35, post=0.45):
+    """Cięcie w trwałej ciszy (>=150 ms poniżej progu), nie dalej niż pre/post od granic słów."""
+    thr = 10 ** (-40 / 20); step = 0.01; need = 15
+    def quiet(t):
+        i = int(t * SR); x = a[max(0, i): i + int(step * SR)]
+        return len(x) == 0 or float(np.sqrt((x ** 2).mean() + 1e-12)) < thr
+    # koniec: szukaj od e pierwszego okna ciszy trwającego 150 ms
+    en, t, run = None, e, 0
+    while t < e + post + 0.6:
+        run = run + 1 if quiet(t) else 0
+        if run >= need: en = t - (need - 1) * step + 0.06; break
+        t += step
+    if en is None: en = e + post
+    # start: cofaj się od s do okna ciszy 150 ms
+    st, t, run = None, s, 0
+    while t > s - pre - 0.6:
+        run = run + 1 if quiet(t - step) else 0
+        if run >= need: st = t + (need - 1) * step - 0.04; break
+        t -= step
+    if st is None: st = s - pre
+    return max(0, st), en
+
+SRCW, LEAKS = {}, []
+for _t in ["0321", "0322", "0323", "0324", "0325"]:
+    _p = R / "tr" / f"{_t}.json"
+    if _p.exists():
+        SRCW[_t] = [w for s in json.load(open(_p)) for w in s["words"]]
+
+def rms_at_g(a, t, win=0.02):
+    i = int(t * SR); x = a[max(0, i - int(win * SR) // 2): i + int(win * SR) // 2]
+    return float(np.sqrt((x ** 2).mean() + 1e-12)) if len(x) else 0.0
+
+def chunks(text, maxw=4, maxc=24):
+    words, out, cur = text.split(), [], []
+    for w in words:
+        if cur and (len(cur) >= maxw or len(" ".join(cur + [w])) > maxc):
+            out.append(" ".join(cur)); cur = []
+        cur.append(w)
+        if re.search(r"[.!?…]$", w):
+            out.append(" ".join(cur)); cur = []
+    if cur: out.append(" ".join(cur))
+    return out
+
+CSS_EXTRA = """
+.cap{font-family:AN,ANX,sans-serif;text-transform:uppercase;font-size:86px;line-height:1.02;color:#fff;
+text-align:center;text-shadow:0 6px 0 rgba(0,0,0,.35)}
+"""
+
+def card_html(card, cap):
+    pill, title, sub = card.get("pill", ""), card["title"], card.get("sub", "")
+    pill_html = f'<div class="pill s" style="background:{M.LIME};color:{M.NAVY};align-self:center">{M.e(pill)}</div>' if pill else ""
+    sub_html = f'<div class="h" style="font-size:72px;color:{M.LIME};text-align:center">{M.e(sub)}</div>' if sub else ""
+    body = f'''<div style="position:absolute;left:70px;right:70px;top:400px;display:flex;flex-direction:column;align-items:center;gap:30px">
+{pill_html}
+<div class="h i" style="font-size:{card.get("size",150)}px;color:#FFFFFF;text-align:center;transform-origin:center">{M.hl(title)}</div>
+{sub_html}</div>
+<div style="position:absolute;left:60px;right:60px;top:1230px;height:330px;display:flex;align-items:center;justify-content:center">
+<div class="cap">{html.escape(cap)}</div></div>
+<div style="position:absolute;left:0;right:0;bottom:120px;text-align:center" class="s"><span style="font-size:34px;color:#8FA0BC">@padel_newspl</span></div>'''
+    return M.frame(body, h=1920, top=560)
+
+def render_png(card, cap, out):
+    hp = out.with_suffix(".html")
+    hp.write_text(f'<!doctype html><html lang="pl"><head><meta charset="utf-8"><style>{M.FONTS}{M.CSS}{CSS_EXTRA}</style></head><body>{card_html(card, cap)}</body></html>', encoding="utf-8")
+    subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                    "--window-size=1080,1920", "--virtual-time-budget=2000", f"--screenshot={out}", f"file://{hp}"],
+                   check=True, capture_output=True)
+    hp.unlink()
+
+def build(name, cfg, preview_only=False):
+    wd = R / "build" / name; wd.mkdir(parents=True, exist_ok=True)
+    a = load_audio(cfg["tag"])
+    pieces, timeline, t = [], [], 0.0
+    gap = np.zeros(int(0.12 * SR), dtype=np.float32)
+    segs = cfg["segs"]; prev_s, prev_e = -1, -1
+    for k in range(len(segs) - 1):  # ciągła mowa podzielona na karty: tniemy w środku pauzy
+        g = segs[k + 1]["s"] - segs[k]["e"]
+        if 0 <= g < 0.6:
+            mid = (segs[k]["e"] + segs[k + 1]["s"]) / 2
+            segs[k]["_e"] = mid; segs[k + 1]["_s"] = mid
+    for k, seg in enumerate(segs):
+        pre, post = seg.get("pad", [0.35, 0.45])
+        if k + 1 < len(segs) and 0 <= segs[k+1]["s"] - seg["e"] < 1.0:
+            post = min(post, (segs[k+1]["s"] - seg["e"]) / 2)
+        if k > 0 and 0 <= seg["s"] - segs[k-1]["e"] < 1.0:
+            pre = min(pre, (seg["s"] - segs[k-1]["e"]) / 2)
+        s, e = refine(a, seg["s"], seg["e"], pre, post)
+        for w in SRCW.get(cfg["tag"], []):
+            if w[0] > seg["e"] + 0.06 and w[0] < e: e = min(e, w[0] - 0.02)
+            if w[1] < seg["s"] - 0.06 and w[1] > s: s = max(s, w[1] + 0.02)
+        if "_e" in seg: e = seg["_e"]
+        if "_s" in seg: s = seg["_s"]
+        if k > 0 and s < prev_e - 1e-3 and s > prev_s:
+            raise SystemExit(f"{name}: wycinek {k} nachodzi na poprzedni ({s:.2f} < {prev_e:.2f})")
+        prev_s, prev_e = s, e
+        # test przecieku: słowa ze źródła, które wpadają w wycinek, a nie należą do wybranego podejścia
+        for w in SRCW.get(cfg["tag"], []):
+            inside = w[1] > s + 0.02 and w[0] < e - 0.02
+            mine = seg["s"] - 0.06 <= w[0] <= seg["e"] + 0.06
+            if inside and not mine:
+                LEAKS.append(f"{name} wycinek {k}: przeciek słowa „{w[2].strip()}” ({w[0]:.2f}-{w[1]:.2f}) w cięciu {s:.2f}-{e:.2f}")
+        for edge in [x for x, f in ((s, "_s"), (e, "_e")) if f not in seg]:
+            if rms_at_g(a, edge) > 10 ** (-38 / 20):
+                LEAKS.append(f"{name} wycinek {k}: cięcie w mowie przy {edge:.2f}s")
+        x = a[int(s * SR): int(e * SR)].copy()
+        f = int(0.012 * SR); ramp = np.linspace(0, 1, f)
+        x[:f] *= ramp; x[-f:] *= ramp[::-1]
+        pieces += [x, gap]
+        d = len(x) / SR
+        timeline.append((t, t + d, seg)); t += d + len(gap) / SR
+    audio = np.concatenate(pieces)
+    raw = wd / "voice_raw.wav"
+    with wave.open(str(raw), "w") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
+    total = len(audio) / SR
+    # klatki: karta + fragment napisu
+    frames = []
+    for (t0, t1, seg) in timeline:
+        cs = chunks(seg["txt"])
+        lens = [len(c) + 4 for c in cs]; tot = sum(lens)
+        tt = t0
+        for c, L in zip(cs, lens):
+            dur = (t1 - t0) * L / tot
+            frames.append((cfg["cards"][seg["card"]], c, tt, dur)); tt += dur
+    # domknij przerwy (gap) do kolejnej klatki
+    for i in range(len(frames) - 1):
+        c, cap, st, du = frames[i]
+        frames[i] = (c, cap, st, frames[i + 1][2] - st)
+    c, cap, st, du = frames[-1]; frames[-1] = (c, cap, st, total - st + 0.6)
+    lst = []
+    for i, (c, cap, st, du) in enumerate(frames):
+        png = wd / f"f{i:03d}.png"
+        render_png(c, cap, png)
+        lst.append(f"file '{png}'\nduration {du:.3f}")
+        if preview_only and i >= 2: break
+    lst.append(f"file '{wd / f'f{len(lst)-1:03d}.png'}'")
+    (wd / "list.txt").write_text("\n".join(lst))
+    out = R / "out" / f"{name}.mp4"; out.parent.mkdir(exist_ok=True)
+    D = total + 0.6
+    vf = (f"fps=30,format=yuv420p,drawbox=x=0:y=ih-14:w='iw*t/{D:.2f}':h=14:color=0xD7F205:t=fill")
+    af = ("highpass=f=80,afftdn=nr=12:nf=-30:tn=1,equalizer=f=300:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=3,"
+          "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=10:release=120:makeup=2,"
+          "loudnorm=I=-14:TP=-1.5:LRA=9,apad=pad_dur=0.6")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(wd / "list.txt"), "-i", str(raw),
+                    "-vf", vf, "-af", af, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{D:.2f}", "-movflags", "+faststart", str(out)], check=True)
+    json.dump([{"t0": t0, "t1": t1, "txt": seg["txt"]} for (t0, t1, seg) in timeline],
+              open(wd / "timeline.json", "w"), ensure_ascii=False)
+    print(name, f"{D:.1f}s", out)
+    return out
+
+if __name__ == "__main__":
+    cfgs = json.load(open(R / "reels.json", encoding="utf-8"))
+    for n in sys.argv[1:]:
+        build(n, cfgs[n])
+    print("PRZECIEKI:" if LEAKS else "PRZECIEKI: brak")
+    for l in LEAKS: print("  -", l)

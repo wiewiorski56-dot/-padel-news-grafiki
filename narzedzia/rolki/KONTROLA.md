@@ -1,0 +1,15 @@
+# Montaż rolek z głosem Michała – procedura i kontrola jakości (ustalone 1.12.2026)
+
+Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obraz z kamery nie jest używany.
+
+1. Transkrypcja słowo po słowie (faster-whisper small, model z npm `@skillninja/shortmovie-telop-model-p0..p3`, sklejony `model.bin`, sha256 w paczce).
+2. Wybór najlepszego, pełnego podejścia każdego zdania → `reels.json` (s/e = czasy słów ze źródła, `txt` = napis, `card` = karta).
+3. Cięcie TYLKO w trwałej ciszy (≥150 ms < −40 dBFS), nigdy w słowo sąsiedniego podejścia; ciągłą mowę dzieloną na karty tnij w środku pauzy.
+4. Obróbka głosu: highpass 80 Hz, afftdn, −2 dB @300 Hz, +3 dB @3,5 kHz, deesser, kompresor 3:1, loudnorm −14 LUFS.
+5. Kontrola (obowiązkowa przed publikacją):
+   - test przecieku na źródle: żadne słowo spoza wybranego podejścia nie może wpaść w wycinek; brak cięć w mowie (build.py → „PRZECIEKI: brak”),
+   - zakaz nakładania wycinków (build.py przerywa),
+   - qa.py: transkrypcja gotowej rolki słowo po słowie vs to, co padło w wybranych podejściach (powtórzenia pod rząd, wtrącenia, braki) + każde łączenie ±1,5 s osobno,
+   - głośność −16,5…−12,5 LUFS, długość 15–90 s.
+   Znane fałszywe alarmy qa.py: przekręcone nazwiska i słowa-wypełniacze na brzegach okien – rozstrzyga test przecieku na źródle.
+6. Publikacja dopiero po czystym raporcie. Instagram: create_video_post (rolka). TikTok Michała: tylko te rolki, jako prywatne.
