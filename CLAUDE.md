@@ -3,7 +3,7 @@
 Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: turnieje CUPRA FIP Tour (Bronze, Silver, Gold, Platinum), Premier Padel, wyniki, transfery, zapowiedzi. Właściciel: Michał. Wszystkie teksty po polsku.
 
 ## Narzędzia
-- Grafiki: `python3 narzedzia/make.py <spec.json>` → JPG w `grafiki/`. Typy: `wynik`, `news`, `transfer`, `zapowiedz` (1080×1350) i `story` (1080×1920). Przykłady pól: `narzedzia/przyklady.json`. Wymaga google-chrome i ImageMagick (`convert`).
+- Grafiki: `python3 narzedzia/make.py <spec.json>` → JPG w `grafiki/`. Typy: `wynik`, `news`, `transfer`, `zapowiedz`, `cytat` (1080×1350) i `story` (1080×1920). Styl: granat + limonka, wąskie pochylone nagłówki; w `tytul`/`cytat` 1–3 kluczowe słowa w *gwiazdkach* (limonkowe podświetlenie). Nazwiska w wynikach w formie „A. TAPIA”, kraje kodem (ESP, ARG), opcjonalnie rozstawienie i tie-break jako "7(5)". `stopka` = pasek na dole (np. „MEXICO MAJOR • FINAŁ”). Przykłady pól: `narzedzia/przyklady.json`. Wymaga google-chrome i ImageMagick (`convert`).
 - Specyfikacje postów zapisuj w `posty/RRRR-MM-DD/<slot>.json`.
 - Po wygenerowaniu: commit i push na `main`, potem sprawdź, że link działa:
   `https://raw.githubusercontent.com/wiewiorski56-dot/-padel-news-grafiki/main/grafiki/<plik>.jpg` (kod 200).
@@ -21,5 +21,6 @@ Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: tu
 - Plotki transferowe oznaczaj wyraźnie jako „plotka/nieoficjalnie” i podawaj źródło.
 - Żadnych cudzych zdjęć ani nagrań – tylko grafiki z naszych szablonów.
 - Opis posta: chwytliwy pierwszy wiersz, 2–5 zdań, pytanie do odbiorców, 6–10 hashtagów (#padel #padelpolska #padelnews #premierpadel #fiptour …). Źródło informacji na grafice (`zrodlo`).
+- Cytaty (`cytat`) tylko dosłownie przetłumaczone z wiarygodnego źródła, z podanym autorem i źródłem – nigdy wymyślone.
 - Tekst na grafice krótki: tytuł do ~6 słów, opis do ~3 zdań. Obejrzyj gotowy JPG przed publikacją (czy nic się nie ucina).
 - Finals 10–13.12 Michał prowadzi razem z Claude na bieżąco – automat wtedy nie publikuje.

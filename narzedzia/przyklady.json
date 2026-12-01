@@ -1,7 +1,8 @@
 [
-{"type":"wynik","file":"wzor_wynik","etykieta":"Wynik • Finał","tytul":"[Para A] mistrzami!","turniej":"[Nazwa turnieju] • [Miasto]","pary":[{"gracz1":"[Gracz 1]","gracz2":"[Gracz 2]","sety":["6","7"]},{"gracz1":"[Gracz 3]","gracz2":"[Gracz 4]","sety":["4","5"]}],"zwyciezca":0},
-{"type":"news","file":"wzor_news","etykieta":"News","tytul":"Tytuł newsa w dwóch, trzech linijkach","tekst":"Krótki opis: co się stało, kto, gdzie i dlaczego to ważne. Dwa, trzy zdania."},
-{"type":"transfer","file":"wzor_transfer","tytul":"Nowa para na 2027","stara":["[Gracz 1]","[Gracz 2]"],"nowa":["[Gracz 1]","[Gracz 3]"],"tekst":"Jedno zdanie komentarza do zmiany."},
-{"type":"zapowiedz","file":"wzor_zapowiedz","tytul":"Jutro na korcie","turniej":"[Nazwa turnieju] • [Runda]","mecze":[{"godz":"11:00","mecz":"[Para A] vs [Para B]"},{"godz":"13:00","mecz":"[Para C] vs [Para D]"},{"godz":"17:00","mecz":"[Para E] vs [Para F]"}]},
-{"type":"story","file":"wzor_story","etykieta":"Ankieta","tytul":"Kto wygra Finals?","tekst":"Głosuj w ankiecie poniżej"}
+{"type":"wynik","file":"wzor_wynik","etykieta":"Finał","tytul":"[Para A] *mistrzami!*","stopka":"[TURNIEJ] • FINAŁ","pary":[{"gracz1":"A. GRACZ","gracz2":"B. GRACZ","kraj1":"ESP","kraj2":"ARG","rozstawienie":"1","sety":["6","7(5)"]},{"gracz1":"C. GRACZ","gracz2":"D. GRACZ","kraj1":"ESP","kraj2":"ESP","rozstawienie":"2","sety":["4","6"]}],"zwyciezca":0},
+{"type":"news","file":"wzor_news","etykieta":"News","tytul":"Krótki tytuł *z akcentem*","tekst":"Dwa, trzy zdania opisu: co się stało, kto i dlaczego to ważne.","stopka":"PREMIER PADEL"},
+{"type":"cytat","file":"wzor_cytat","cytat":"Treść cytatu *z akcentem* w kilku słowach","autor":"Imię Nazwisko","kontekst":"Gdzie i kiedy padły te słowa","stopka":"[TURNIEJ]","zrodlo":"Źródło: [media]"},
+{"type":"transfer","file":"wzor_transfer","tytul":"Nowa para *na 2027*","stara":["A. GRACZ","B. GRACZ"],"nowa":["A. GRACZ","C. GRACZ"],"tekst":"Jedno zdanie komentarza."},
+{"type":"zapowiedz","file":"wzor_zapowiedz","tytul":"Jutro *na korcie*","stopka":"[TURNIEJ] • [RUNDA]","mecze":[{"godz":"11:00","mecz":"[PARA A] vs [PARA B]"},{"godz":"13:00","mecz":"[PARA C] vs [PARA D]"}]},
+{"type":"story","file":"wzor_story","etykieta":"Ankieta","tytul":"Kto wygra *Finals?*","tekst":"Odpowiedz w wiadomości"}
 ]
