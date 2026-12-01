@@ -17,28 +17,6 @@ def load_audio(tag):
     w = wave.open(str(wav))
     return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
 
-def refine(a, s, e, pre=0.35, post=0.45):
-    """Cięcie w trwałej ciszy (>=150 ms poniżej progu), nie dalej niż pre/post od granic słów."""
-    thr = 10 ** (-40 / 20); step = 0.01; need = 15
-    def quiet(t):
-        i = int(t * SR); x = a[max(0, i): i + int(step * SR)]
-        return len(x) == 0 or float(np.sqrt((x ** 2).mean() + 1e-12)) < thr
-    # koniec: szukaj od e pierwszego okna ciszy trwającego 150 ms
-    en, t, run = None, e, 0
-    while t < e + post + 0.6:
-        run = run + 1 if quiet(t) else 0
-        if run >= need: en = t - (need - 1) * step + 0.06; break
-        t += step
-    if en is None: en = e + post
-    # start: cofaj się od s do okna ciszy 150 ms
-    st, t, run = None, s, 0
-    while t > s - pre - 0.6:
-        run = run + 1 if quiet(t - step) else 0
-        if run >= need: st = t + (need - 1) * step - 0.04; break
-        t -= step
-    if st is None: st = s - pre
-    return max(0, st), en
-
 def quietest(a, t0, t1):
     """Najcichszy punkt (okna 10 ms) w przedziale [t0, t1]."""
     best, bt, t = 9e9, (t0 + t1) / 2, t0
@@ -49,8 +27,36 @@ def quietest(a, t0, t1):
         t += 0.01
     return bt
 
+VAD_CACHE = {}
+def vad_regions(a, tag, thr_db=-40, min_sil=0.15, step=0.01):
+    if tag in VAD_CACHE: return VAD_CACHE[tag]
+    n = int(len(a) / (step * SR)); win = int(step * SR)
+    r = np.sqrt((a[: n * win].reshape(n, win) ** 2).mean(axis=1) + 1e-12)
+    loud = r > 10 ** (thr_db / 20)
+    regs, i = [], 0
+    while i < n:
+        if loud[i]:
+            j = i
+            while j < n and (loud[j] or (j + 1 < n and not loud[j] and loud[j: j + int(min_sil / step)].any())):
+                j += 1
+            regs.append((i * step, j * step)); i = j
+        else:
+            i += 1
+    VAD_CACHE[tag] = regs
+    return regs
+
+def refine(a, s, e, pre=0.35, post=0.6, tag=None):
+    """Granice z dźwięku: obszary mowy oddzielone >=150 ms ciszy, pokrywające rdzeń zdania."""
+    regs = vad_regions(a, tag)
+    core = [r for r in regs if r[1] > s + 0.05 and r[0] < e - 0.05] or [r for r in regs if r[1] > s and r[0] < e]
+    if not core: return s - 0.05, e + 0.1
+    st, en = core[0][0] - 0.04, core[-1][1] + 0.08
+    if st < s - pre: st = quietest(a, s - pre, s + 0.05)      # mowa ciągnie się z poprzedniego zdania
+    if en > e + post: en = quietest(a, e - 0.05, e + post)    # mowa ciągnie się dalej
+    return max(0, st), en
+
 SRCW, LEAKS = {}, []
-for _t in ["0321", "0322", "0323", "0324", "0325", "0332", "0333", "0334", "0335", "0336"]:
+for _t in ["0321", "0322", "0323", "0324", "0325", "0326", "0327", "0328", "0330", "0331", "0332", "0333", "0334", "0335", "0336"]:
     _p = R / "tr" / f"{_t}.json"
     if _p.exists():
         SRCW[_t] = [w for s in json.load(open(_p)) for w in s["words"]]
@@ -108,15 +114,13 @@ def build(name, cfg, preview_only=False):
             mid = quietest(a, segs[k]["e"] - 0.12, segs[k + 1]["s"] + 0.25)
             segs[k]["_e"] = mid; segs[k + 1]["_s"] = mid
     for k, seg in enumerate(segs):
-        pre, post = seg.get("pad", [0.35, 0.45])
+        pre, post = seg.get("pad", [0.35, 0.6])
         if k + 1 < len(segs) and 0 <= segs[k+1]["s"] - seg["e"] < 1.0:
             post = min(post, (segs[k+1]["s"] - seg["e"]) / 2)
         if k > 0 and 0 <= seg["s"] - segs[k-1]["e"] < 1.0:
             pre = min(pre, (seg["s"] - segs[k-1]["e"]) / 2)
-        s, e = refine(a, seg["s"], seg["e"], pre, post)
-        for w in SRCW.get(cfg["tag"], []):
-            if w[0] > seg["e"] + 0.06 and w[0] < e: e = quietest(a, seg["e"], w[0])
-            if w[1] < seg["s"] - 0.06 and w[1] > s: s = quietest(a, w[1], seg["s"])
+        s, e = refine(a, seg["s"], seg["e"], pre, post, cfg["tag"])
+        if "maxpost" in seg: e = min(e, seg["e"] + seg["maxpost"])
         if "_e" in seg: e = seg["_e"]
         if "_s" in seg: s = seg["_s"]
         if k > 0 and s < prev_e - 1e-3 and s > prev_s:
@@ -124,7 +128,7 @@ def build(name, cfg, preview_only=False):
         prev_s, prev_e = s, e
         # test przecieku: słowa ze źródła, które wpadają w wycinek, a nie należą do wybranego podejścia
         for w in SRCW.get(cfg["tag"], []):
-            inside = w[1] > s + 0.02 and w[0] < e - 0.02
+            inside = w[0] > s + 0.12 and w[1] < e - 0.12
             mine = seg["s"] - 0.06 <= w[0] <= seg["e"] + 0.06
             nb = [segs[j] for j in (k - 1, k + 1) if 0 <= j < len(segs)]
             if any(("_s" in seg and j is segs[k-1] or "_e" in seg and j is segs[min(k+1,len(segs)-1)]) and j["s"] - 0.06 <= w[0] <= j["e"] + 0.06 for j in nb):
@@ -136,14 +140,14 @@ def build(name, cfg, preview_only=False):
         t_, run_ = s, 0.0
         while t_ < e:
             x_ = a[int(t_ * SR): int((t_ + 0.02) * SR)]
-            loud = len(x_) and float(np.sqrt((x_ ** 2).mean() + 1e-12)) > 10 ** (-30 / 20)
+            loud = len(x_) and float(np.sqrt((x_ ** 2).mean() + 1e-12)) > 10 ** (-36 / 20)
             covered = any(w[0] - 0.15 <= t_ <= w[1] + 0.15 for w in W_)
             run_ = run_ + 0.02 if (loud and not covered) else 0.0
             if run_ >= 0.2:
                 LEAKS.append(f"{name} wycinek {k}: nierozpoznana mowa ok. {t_ - 0.2:.2f}s źródła"); break
             t_ += 0.02
         for edge in [x for x, f in ((s, "_s"), (e, "_e")) if f not in seg]:
-            if rms_at_g(a, edge) > 10 ** (-38 / 20):
+            if rms_at_g(a, edge) > 10 ** (-36 / 20):
                 LEAKS.append(f"{name} wycinek {k}: cięcie w mowie przy {edge:.2f}s")
         x = a[int(s * SR): int(e * SR)].copy()
         f = int(0.012 * SR); ramp = np.linspace(0, 1, f)

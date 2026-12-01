@@ -835,5 +835,471 @@
     "txt": "A Wy wiedzieliście, że padel jest z Meksyku?"
    }
   ]
+ },
+ "ciek1": {
+  "tag": "0326",
+  "cards": [
+   {
+    "pill": "Galán & Lebrón",
+    "title": "Koniec *nr 1*",
+    "size": 170
+   },
+   {
+    "pill": "2020–2023",
+    "title": "3 sezony *nr 1*",
+    "sub": "PONAD 30 TURNIEJÓW",
+    "size": 160
+   },
+   {
+    "pill": "Qatar Major 2024",
+    "title": "Wybuch *Lebróna*",
+    "size": 150
+   },
+   {
+    "pill": "Decyzja Galána",
+    "title": "Nowe *wyzwania*",
+    "size": 160
+   },
+   {
+    "pill": "Nowe pary",
+    "title": "Galán–Chingotto • *Lebrón–Navarro*",
+    "size": 110
+   },
+   {
+    "pill": "Galán & Lebrón",
+    "title": "Jeszcze *razem?*",
+    "size": 160
+   }
+  ],
+  "segs": [
+   {
+    "s": 13.16,
+    "e": 14.22,
+    "card": 0,
+    "txt": "Koniec najlepszej pary świata.",
+    "pad": [
+     0.0,
+     0.45
+    ]
+   },
+   {
+    "s": 15.78,
+    "e": 18.64,
+    "card": 0,
+    "txt": "Byli numer jeden i rozstali się po jednej kłótni."
+   },
+   {
+    "s": 46.6,
+    "e": 54.9,
+    "card": 1,
+    "txt": "Ale Galán i Juan Lebrón przez trzy sezony z rzędu kończyli rok jako numer jeden świata i wygrali razem ponad 30 turniejów."
+   },
+   {
+    "s": 54.9,
+    "e": 66.1,
+    "card": 2,
+    "txt": "W marcu 2024, w półfinale Qatar Major, Lebrón całkowicie stracił nerwy, a na korcie poleciały wyzwiska. Kilka godzin później Galán ogłosił, że kończy współpracę."
+   },
+   {
+    "s": 66.16,
+    "e": 67.9,
+    "card": 3,
+    "txt": "Sam powiedział, że potrzebował nowych wyzwań,"
+   },
+   {
+    "s": 72.38,
+    "e": 74.4,
+    "card": 3,
+    "txt": "ale Lebróna ta decyzja kompletnie zaskoczyła.",
+    "pad": [
+     0.0,
+     0.45
+    ]
+   },
+   {
+    "s": 77.55,
+    "e": 80.7,
+    "card": 4,
+    "txt": "Galán poszedł grać z Chingotto, Lebrón wrócił do Paquito Navarro.",
+    "pad": [
+     0.2,
+     0.6
+    ]
+   },
+   {
+    "s": 85.45,
+    "e": 86.8,
+    "card": 5,
+    "txt": "Czy oni kiedyś jeszcze zagrają razem?",
+    "pad": [
+     0.2,
+     0.3
+    ]
+   }
+  ]
+ },
+ "ciek2": {
+  "tag": "0327",
+  "cards": [
+   {
+    "pill": "Coello & Tapia",
+    "title": "Uczyli się *od legend*",
+    "size": 150
+   },
+   {
+    "pill": "Coello • 2022",
+    "title": "Z Belą *4 tytuły*",
+    "sub": "W TYM MEXICO MAJOR",
+    "size": 150
+   },
+   {
+    "pill": "Tapia • 2019",
+    "title": "Z Juanem Martínem *Díazem*",
+    "size": 125
+   },
+   {
+    "pill": "Mexico Major 2022 • Finał",
+    "title": "Coello i Bela *pokonali Tapię*",
+    "size": 120
+   },
+   {
+    "pill": "2023",
+    "title": "Telefon do *Tapii*",
+    "size": 160
+   },
+   {
+    "pill": "Coello & Tapia",
+    "title": "Przypadek*?*",
+    "size": 170
+   }
+  ],
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 4.2,
+    "card": 0,
+    "txt": "Zanim zostali najlepszą parą świata, każdy z nich grał z legendą."
+   },
+   {
+    "s": 36.64,
+    "e": 43.38,
+    "card": 1,
+    "txt": "Czy wiesz, że Arturo Coello w 2022 roku grał z Fernando Belasteguínem, Belą, wieloletnim numerem 1?"
+   },
+   {
+    "s": 54.42,
+    "e": 56.7,
+    "card": 1,
+    "txt": "Razem wygrali 4 turnieje, w tym Major w Meksyku."
+   },
+   {
+    "s": 72.16,
+    "e": 78.8,
+    "card": 2,
+    "txt": "Agustín Tapia w 2019 roku grał z Juanem Martínem Díazem, partnerem Beli z najbardziej utytułowanej pary w historii."
+   },
+   {
+    "s": 79.88,
+    "e": 85.14,
+    "card": 3,
+    "txt": "Najciekawsze? W finale Mexico Major w 2022 roku Coello z Belą pokonali właśnie Tapię."
+   },
+   {
+    "s": 85.74,
+    "e": 88.22,
+    "card": 4,
+    "txt": "Rok później Coello zadzwonił do Tapii i…",
+    "pad": [
+     0.35,
+     0.02
+    ]
+   },
+   {
+    "s": 92.48,
+    "e": 94.94,
+    "card": 4,
+    "txt": "powstała z tego para, która dziś wygrywa wszystko.",
+    "pad": [
+     0.08,
+     0.6
+    ]
+   },
+   {
+    "s": 96.48,
+    "e": 100.9,
+    "card": 5,
+    "txt": "Czy każdy z nich uczył się od jednej połówki najlepszej pary w historii? Przypadek? Piszcie!"
+   }
+  ]
+ },
+ "ciek3": {
+  "tag": "0328",
+  "cards": [
+   {
+    "pill": "Rekord",
+    "title": "Nie do *pobicia?*",
+    "size": 170
+   },
+   {
+    "pill": "Bela & Juan Martín Díaz",
+    "title": "13 sezonów *nr 1*",
+    "sub": "2002–2014",
+    "size": 160
+   },
+   {
+    "pill": "Bela & Juan Martín Díaz",
+    "title": "Ponad 100 *tytułów*",
+    "size": 160
+   },
+   {
+    "pill": "Coello & Tapia",
+    "title": "Ponad 40 *tytułów*",
+    "sub": "3. PARA W HISTORII",
+    "size": 160
+   },
+   {
+    "pill": "Rekord",
+    "title": "Pobiją *ich?*",
+    "size": 170
+   }
+  ],
+  "segs": [
+   {
+    "s": 1.4,
+    "e": 5.0,
+    "card": 0,
+    "txt": "Coello i Tapia dominują, ale ten rekord wydaje się nie do pobicia."
+   },
+   {
+    "s": 13.62,
+    "e": 18.2,
+    "card": 1,
+    "txt": "Fernando Belasteguín i Juan Martín Díaz byli parą numer jeden świata przez 13 sezonów z rzędu,"
+   },
+   {
+    "s": 18.88,
+    "e": 20.2,
+    "card": 1,
+    "txt": "od 2002 do 2014 roku.",
+    "pad": [
+     0.3,
+     0.45
+    ]
+   },
+   {
+    "s": 36.3,
+    "e": 38.2,
+    "card": 2,
+    "txt": "Wygrali razem ponad 100 turniejów."
+   },
+   {
+    "s": 38.4,
+    "e": 43.5,
+    "card": 2,
+    "txt": "To tak, jakby jedna para wygrywała wszystko od czasów, gdy większość z nas nie słyszała jeszcze słowa padel."
+   },
+   {
+    "s": 44.1,
+    "e": 49.6,
+    "card": 3,
+    "txt": "Coello i Tapia mają dziś ponad 40 tytułów i są trzecią najbardziej utytułowaną parą w historii."
+   },
+   {
+    "s": 54.02,
+    "e": 56.7,
+    "card": 4,
+    "txt": "Pobiją kiedyś Belę i Juana Martína? Piszcie!",
+    "pad": [
+     0.05,
+     0.6
+    ]
+   }
+  ]
+ },
+ "ciek4": {
+  "tag": "0330",
+  "cards": [
+   {
+    "pill": "Martina Calvo",
+    "title": "18 lat i *historia*",
+    "size": 160
+   },
+   {
+    "pill": "London P1 2026",
+    "title": "Najmłodsza *mistrzyni*",
+    "sub": "18 LAT, 1 MIESIĄC, 4 DNI",
+    "size": 140
+   },
+   {
+    "pill": "Paris Major 2026",
+    "title": "Najmłodsza para *w finale*",
+    "size": 125
+   },
+   {
+    "pill": "Mexico Major • Półfinał",
+    "title": "Liderki *out*",
+    "size": 160
+   },
+   {
+    "pill": "Calvo & Fernández",
+    "title": "Przyszłe *nr 1?*",
+    "size": 160
+   }
+  ],
+  "segs": [
+   {
+    "s": 3.76,
+    "e": 6.45,
+    "card": 0,
+    "txt": "18 lat i już przechodzi do historii padla?",
+    "pad": [
+     0.0,
+     0.3
+    ]
+   },
+   {
+    "s": 7.08,
+    "e": 8.02,
+    "card": 1,
+    "txt": "Martina Calvo",
+    "pad": [
+     0.35,
+     0.0
+    ]
+   },
+   {
+    "s": 8.9,
+    "e": 13.45,
+    "card": 1,
+    "txt": "w tym roku w Londynie została najmłodszą zawodniczką w historii, która wygrała turniej głównego touru.",
+    "pad": [
+     0.0,
+     0.35
+    ]
+   },
+   {
+    "s": 13.9,
+    "e": 15.78,
+    "card": 1,
+    "txt": "Miała 18 lat, miesiąc i 4 dni."
+   },
+   {
+    "s": 33.4,
+    "e": 36.8,
+    "card": 2,
+    "txt": "Razem z Claudią Fernández zostały też najmłodszą parą, która doszła do finału Majora."
+   },
+   {
+    "s": 42.18,
+    "e": 46.86,
+    "card": 2,
+    "txt": "Było to w Paryżu, a po drodze ograły numer 1 świata."
+   },
+   {
+    "s": 48.28,
+    "e": 51.2,
+    "card": 3,
+    "txt": "W Meksyku wyrzuciły liderki rankingu w półfinale.",
+    "pad": [
+     0.35,
+     0.1
+    ]
+   },
+   {
+    "s": 60.4,
+    "e": 64.0,
+    "card": 4,
+    "txt": "Jak myślisz, czy za kilka lat one będą numer 1?"
+   }
+  ]
+ },
+ "ciek5": {
+  "tag": "0331",
+  "cards": [
+   {
+    "pill": "Ranking FIP",
+    "title": "Top 100 *świata*",
+    "size": 170
+   },
+   {
+    "pill": "Mężczyźni • Top 100",
+    "title": "59 ESP • *25 ARG*",
+    "sub": "84 NA 100",
+    "size": 150
+   },
+   {
+    "pill": "Top 100",
+    "title": "Włochy 6 • *Kobiety: 67 ESP*",
+    "size": 115
+   },
+   {
+    "pill": "Kobiety • Top 100",
+    "title": "Włochy 11 • *Argentyna 8*",
+    "size": 120
+   },
+   {
+    "pill": "Polska",
+    "title": "Pierwszy Polak *w top 100?*",
+    "size": 130
+   }
+  ],
+  "segs": [
+   {
+    "s": 13.8,
+    "e": 17.3,
+    "card": 0,
+    "txt": "Na 100 najlepszych padlistów świata… ilu spoza Hiszpanii? Ilu z Argentyny?",
+    "pad": [
+     0.25,
+     0.6
+    ]
+   },
+   {
+    "s": 28.64,
+    "e": 36.85,
+    "card": 1,
+    "txt": "W męskim rankingu FIP w pierwszej setce jest 59 Hiszpanów i 25 Argentyńczyków. To jest 84%.",
+    "pad": [
+     0.35,
+     0.2
+    ]
+   },
+   {
+    "s": 36.94,
+    "e": 39.3,
+    "card": 2,
+    "txt": "Trzecie są Włochy, 6 zawodników.",
+    "pad": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "s": 42.6,
+    "e": 46.04,
+    "card": 2,
+    "txt": "A u kobiet Hiszpania ma 67 zawodniczek w pierwszej setce.",
+    "pad": [
+     0.3,
+     0.6
+    ]
+   },
+   {
+    "s": 46.84,
+    "e": 51.12,
+    "card": 3,
+    "txt": "Włochy 11, Argentyna 8. Reszta świata dopiero się dobija, a w tym Polska."
+   },
+   {
+    "s": 52.32,
+    "e": 55.3,
+    "card": 4,
+    "txt": "Kiedy pierwszy Polak w top 100? Pisz, kogo obstawiasz!",
+    "pad": [
+     0.35,
+     0.6
+    ]
+   }
+  ]
  }
 }
