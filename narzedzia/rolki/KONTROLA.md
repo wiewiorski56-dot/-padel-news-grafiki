@@ -13,3 +13,10 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
    - głośność −16,5…−12,5 LUFS, długość 15–90 s.
    Znane fałszywe alarmy qa.py: przekręcone nazwiska i słowa-wypełniacze na brzegach okien – rozstrzyga test przecieku na źródle.
 6. Publikacja dopiero po czystym raporcie. Instagram: create_video_post (rolka). TikTok Michała: tylko te rolki, jako prywatne.
+
+## Wnioski z 1.12 (ciekawostki 1–10)
+- Czasy słów z whispera są niedokładne (±0,4 s) – granice cięć wyznaczaj z ENERGII dźwięku (obszary mowy rozdzielone ≥150 ms ciszy), whisper tylko do wyboru zdań.
+- Whisper potrafi pominąć całe fragmenty (np. 26 s) albo „skleić” powtórkę w jedno zdanie – przy luce w transkrypcji przepisz okno ponownie z `condition_on_previous_text=False`.
+- Ukryte wtrącenia (np. „czy inaczej zrobimy?”, powtórzone „Galán poszedł grać…”) wyłapuje: (1) test nierozpoznanej mowy w build.py, (2) przepisanie KAŻDEGO wycinka gotowej rolki osobno i przeczytanie go.
+- Obcięte końcówki („touru”, „84%”, „obstawiasz”) – sprawdzaj profil głośności po końcu zdania i ustaw koniec cięcia w pierwszej trwałej ciszy.
+- Obowiązkowo na końcu: przeczytaj transkrypcję każdego wycinka gotowej rolki i porównaj z napisem.
