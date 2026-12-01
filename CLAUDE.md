@@ -3,7 +3,8 @@
 Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: turnieje CUPRA FIP Tour (Bronze, Silver, Gold, Platinum), Premier Padel, wyniki, transfery, zapowiedzi. Właściciel: Michał. Wszystkie teksty po polsku.
 
 ## Narzędzia
-- Grafiki: `python3 narzedzia/make.py <spec.json>` → JPG w `grafiki/`. Typy: `wynik`, `news`, `transfer`, `zapowiedz`, `cytat` (1080×1350) i `story` (1080×1920). Styl: granat + limonka, wąskie pochylone nagłówki; w `tytul`/`cytat` 1–3 kluczowe słowa w *gwiazdkach* (limonkowe podświetlenie). Nazwiska w wynikach w formie „A. TAPIA”, kraje kodem (ESP, ARG), opcjonalnie rozstawienie i tie-break jako "7(5)". `stopka` = pasek na dole (np. „MEXICO MAJOR • FINAŁ”). Przykłady pól: `narzedzia/przyklady.json`. Wymaga google-chrome i ImageMagick (`convert`).
+- Grafiki: `python3 narzedzia/make.py <spec.json>` → JPG w `grafiki/`. Typy: `wynik`, `news`, `transfer`, `zapowiedz`, `cytat`, `zwyciezcy` (1080×1350) i `story` (1080×1920). Styl: granat + limonka, wąskie pochylone nagłówki; w `tytul`/`cytat` 1–3 kluczowe słowa w *gwiazdkach* (limonkowe podświetlenie). Nazwiska w wynikach w formie „A. TAPIA”, kraje kodem (ESP, ARG), opcjonalnie rozstawienie i tie-break jako "7(5)". `stopka` = pasek na dole (np. „MEXICO MAJOR • FINAŁ”). Przykłady pól: `narzedzia/przyklady.json`. Wymaga google-chrome i ImageMagick (`convert`).
+- `zwyciezcy` (wielki napis ZWYCIĘZCY, nazwiska zwycięzców na limonkowo, wynik w setach „2 6-2 / 4-6 / 6-3 1”, pokonani) – używaj do mistrzów turniejów i wygranych finałów; pola: `zwyciezcy` [2 nazwiska], `przegrani` [2], `sety` z perspektywy zwycięzców, `stopka`, opcjonalnie `naglowek` (np. „MISTRZOWIE”).
 - Specyfikacje postów zapisuj w `posty/RRRR-MM-DD/<slot>.json`.
 - Po wygenerowaniu: commit i push na `main`, potem sprawdź, że link działa:
   `https://raw.githubusercontent.com/wiewiorski56-dot/-padel-news-grafiki/main/grafiki/<plik>.jpg` (kod 200).

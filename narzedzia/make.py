@@ -148,7 +148,28 @@ def story(p):
 <div class="b" style="font-size:44px;line-height:1.35;color:#D5DCE8">{e(p.get("tekst",""))}</div></div>'''
     return frame(body, h=1920, top=430 if opts else 560)
 
-T = {"wynik": wynik, "news": news, "transfer": transfer, "zapowiedz": zapowiedz, "cytat": cytat, "story": story}
+def zwyciezcy(p):
+    # "naglowek" (domyślnie ZWYCIĘZCY), "zwyciezcy": [a,b], "przegrani": [a,b], "sety": ["6-2","4-6","6-3"] (z perspektywy zwycięzców)
+    sety = p["sety"]
+    def won(s):
+        a, b = re.findall(r"\d+", s)[:2]
+        return int(a) > int(b)
+    w = sum(1 for s in sety if won(s)); l = len(sety) - w
+    sets_txt = " / ".join(e(s) for s in sety)
+    win = "".join(f'<div class="h i" style="font-size:118px;color:{LIME}">{e(n)}</div>' for n in p["zwyciezcy"])
+    lose = "".join(f'<div class="h i" style="font-size:74px;color:#FFFFFF">{e(n)}</div>' for n in p["przegrani"])
+    body = f'''<div style="position:absolute;left:0;right:0;top:150px;text-align:center">
+<div class="h i" style="display:inline-block;font-size:{p.get("rozmiar",230)}px;color:#FFFFFF">{e(p.get("naglowek","Zwycięzcy"))}</div></div>
+<div style="position:absolute;left:64px;right:64px;bottom:136px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-direction:column">{win}</div>
+<div style="display:flex;align-items:center;gap:34px;margin:6px 0">
+<div class="h" style="font-size:230px;color:{LIME};line-height:.85">{w}</div>
+<div class="h" style="font-size:72px;color:#FFFFFF">{sets_txt}</div>
+<div class="h" style="font-size:230px;color:#FFFFFF;line-height:.85">{l}</div></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end">{lose}</div></div>'''
+    return frame(body + footer(p, p.get("turniej", "")), top=600)
+
+T = {"wynik": wynik, "news": news, "transfer": transfer, "zapowiedz": zapowiedz, "cytat": cytat, "story": story, "zwyciezcy": zwyciezcy}
 
 def render(p):
     body = T[p["type"]](p)
