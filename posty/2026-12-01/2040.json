@@ -1,0 +1,38 @@
+[
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-01_2040_zapowiedz_tygodnia",
+  "tytul": "Czas na *finały*",
+  "stopka": "DROGA DO FINALS",
+  "mecze": [
+   {
+    "godz": "3.12",
+    "mecz": "Start CUPRA FIP Finals • Tarragona"
+   },
+   {
+    "godz": "3.12",
+    "mecz": "1/8 finału: 16 par M i 16 par K"
+   },
+   {
+    "godz": "6.12",
+    "mecz": "Finały CUPRA FIP Finals"
+   },
+   {
+    "godz": "10.12",
+    "mecz": "Start Premier Padel Finals • Barcelona"
+   },
+   {
+    "godz": "13.12",
+    "mecz": "Finały w Palau Sant Jordi"
+   }
+  ],
+  "zrodlo": "Źródło: padelfip.com, palausantjordi.barcelona"
+ },
+ {
+  "type": "story",
+  "file": "2026-12-01_2040_story_pytanie",
+  "etykieta": "Pytanie dnia",
+  "tytul": "Kto wygra *Finals?*",
+  "tekst": "Premier Padel Finals • Barcelona, 10–13 grudnia. Odpowiedz w wiadomości"
+ }
+]
