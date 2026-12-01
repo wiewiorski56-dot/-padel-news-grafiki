@@ -13,6 +13,8 @@ Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: tu
 ## Rytm
 - 4 posty dziennie: ~08:40, ~12:40, ~16:40, ~20:40 (czas polski). Tematy według `plan.md`.
 - Wieczorem (slot 20:40) dodatkowo 1 relacja `story` z pytaniem dnia z planu („Odpowiedz w wiadomości” – naklejek ankiety nie da się dodać przez API).
+- Relacje-quizy (Michał zlecił 1.12): w slocie 12:40 dodatkowo relacja `story` z quizem: pytanie + `opcje` A/B/C (jedna poprawna, fakt sprawdzony w źródle), tekst „Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!”. W slocie 16:40 relacja z rozwiązaniem: ten sam spec z `"poprawna": <indeks>`, 1 zdanie wyjaśnienia + źródło. Pliki `RRRR-MM-DD_1240_quiz.jpg` i `RRRR-MM-DD_1640_quiz_odp.jpg` (oba generuj o 12:40, spec w `posty/RRRR-MM-DD/1240_quiz.json`). Tematy quizów co dzień inne: sezon, historia, przepisy, rekordy.
+- Komentarze (Michał zlecił 1.12): przy każdym slocie sprawdź nowe komentarze (Windsor `get_data`, connector instagram: media_id, comment_id, comment_text, comment_username, comment_timestamp, date_preset last_3dT) i odpowiedz przez `reply_to_comment` na te, których nie ma jeszcze w `posty/komentarze.md`. Krótko, przyjaźnie, po polsku, 1–2 zdania, maks. 1 emoji; fakty tylko sprawdzone; bez sporów i polityki. Spam, hejt, wulgaryzmy, prośby o współpracę/reklamę i sprawy prywatne – bez odpowiedzi: zanotuj w `posty/komentarze.md` jako „pominięty” i powiadom Michała. Każdą odpowiedź dopisz do `posty/komentarze.md`.
 - Sloty „Rolka” z planu: bez nagrań nie robimy rolek – zamiast tego grafika (np. „akcja/statystyka/sylwetka dnia” opisana tekstem) albo karuzela.
 - Przed publikacją sprawdź `posty/log.md`, żeby nie zdublować slotu.
 
