@@ -8,6 +8,7 @@ wynik: "pary": [{"gracz1","gracz2","sety":["6","7(5)"],"kraj1":"ESP","kraj2":"AR
 transfer: "stara": [a,b], "nowa": [a,b], "tekst"
 zapowiedz: "mecze": [{"godz","mecz"}], "turniej"
 cytat: "cytat", "autor", "kontekst"
+story: "tytul", "tekst", opcjonalnie "opcje": [A,B,C] (quiz) i "poprawna": indeks (relacja z rozwiązaniem)
 """
 import json, sys, subprocess, html, re, pathlib
 D = pathlib.Path(__file__).resolve().parent
@@ -128,11 +129,24 @@ def cytat(p):
     return frame(body + footer(p, p.get("turniej", "")))
 
 def story(p):
-    body = f'''<div style="position:absolute;left:72px;right:72px;top:620px;display:flex;flex-direction:column;gap:36px">
+    # opcjonalnie: "opcje": ["…","…","…"] (quiz A/B/C), "poprawna": indeks (relacja z rozwiązaniem)
+    opts, ok = p.get("opcje") or [], p.get("poprawna")
+    rows = ""
+    for i, o in enumerate(opts):
+        good = ok is not None and i == ok
+        dim = ok is not None and not good
+        bg, fg, bd = (LIME, NAVY, LIME) if good else ("transparent", "#FFFFFF", "rgba(255,255,255,.35)")
+        rows += (f'<div class="s" style="display:flex;align-items:center;gap:28px;padding:26px 34px;border-radius:24px;'
+                 f'border:3px solid {bd};background:{bg};color:{fg};font-size:46px;opacity:{.45 if dim else 1}">'
+                 f'<span class="h" style="font-size:58px;color:{NAVY if good else LIME}">{"ABCDEF"[i]}</span>'
+                 f'<span>{e(o)}{" ✓" if good else ""}</span></div>')
+    top, size = (470, 120) if opts else (620, 150)
+    body = f'''<div style="position:absolute;left:72px;right:72px;top:{top}px;display:flex;flex-direction:column;gap:36px">
 {pill(p, "Pytanie")}
-<div class="h i" style="font-size:150px;color:#FFFFFF">{hl(p["tytul"])}</div>
+<div class="h i" style="font-size:{p.get("rozmiar", size)}px;color:#FFFFFF">{hl(p["tytul"])}</div>
+{f'<div style="display:flex;flex-direction:column;gap:22px">{rows}</div>' if rows else ""}
 <div class="b" style="font-size:44px;line-height:1.35;color:#D5DCE8">{e(p.get("tekst",""))}</div></div>'''
-    return frame(body, h=1920, top=560)
+    return frame(body, h=1920, top=430 if opts else 560)
 
 T = {"wynik": wynik, "news": news, "transfer": transfer, "zapowiedz": zapowiedz, "cytat": cytat, "story": story}
 
