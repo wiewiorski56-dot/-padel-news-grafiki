@@ -1,0 +1,25 @@
+# padel_newspl – instrukcja prowadzenia konta
+
+Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: turnieje CUPRA FIP Tour (Bronze, Silver, Gold, Platinum), Premier Padel, wyniki, transfery, zapowiedzi. Właściciel: Michał. Wszystkie teksty po polsku.
+
+## Narzędzia
+- Grafiki: `python3 narzedzia/make.py <spec.json>` → JPG w `grafiki/`. Typy: `wynik`, `news`, `transfer`, `zapowiedz` (1080×1350) i `story` (1080×1920). Przykłady pól: `narzedzia/przyklady.json`. Wymaga google-chrome i ImageMagick (`convert`).
+- Specyfikacje postów zapisuj w `posty/RRRR-MM-DD/<slot>.json`.
+- Po wygenerowaniu: commit i push na `main`, potem sprawdź, że link działa:
+  `https://raw.githubusercontent.com/wiewiorski56-dot/-padel-news-grafiki/main/grafiki/<plik>.jpg` (kod 200).
+- Publikacja: Windsor.ai (Social Media), connector `instagram`, konto `17841452869390751` (padel_newspl). Akcje: `create_image_post`, `create_carousel_post` (2–10 JPG), `create_story`.
+- Po publikacji dopisz wiersz do `posty/log.md`: data, godzina, slot, temat, media id.
+
+## Rytm
+- 4 posty dziennie: ~08:40, ~12:40, ~16:40, ~20:40 (czas polski). Tematy według `plan.md`.
+- Wieczorem (slot 20:40) dodatkowo 1 relacja `story` z pytaniem dnia z planu („Odpowiedz w wiadomości” – naklejek ankiety nie da się dodać przez API).
+- Sloty „Rolka” z planu: bez nagrań nie robimy rolek – zamiast tego grafika (np. „akcja/statystyka/sylwetka dnia” opisana tekstem) albo karuzela.
+- Przed publikacją sprawdź `posty/log.md`, żeby nie zdublować slotu.
+
+## Zasady (obowiązkowe)
+- Fakty (wyniki, pary, daty, godziny, rankingi, transfery) tylko ze świeżo sprawdzonych źródeł, najlepiej oficjalnych: padelfip.com, premierpadel.com, oficjalne konta. Nigdy nie wymyślaj wyników ani nazwisk. Jeśli nie da się czegoś potwierdzić – wybierz inny temat (ciekawostka, przepisy, historia padla, kalendarz), zamiast zgadywać.
+- Plotki transferowe oznaczaj wyraźnie jako „plotka/nieoficjalnie” i podawaj źródło.
+- Żadnych cudzych zdjęć ani nagrań – tylko grafiki z naszych szablonów.
+- Opis posta: chwytliwy pierwszy wiersz, 2–5 zdań, pytanie do odbiorców, 6–10 hashtagów (#padel #padelpolska #padelnews #premierpadel #fiptour …). Źródło informacji na grafice (`zrodlo`).
+- Tekst na grafice krótki: tytuł do ~6 słów, opis do ~3 zdań. Obejrzyj gotowy JPG przed publikacją (czy nic się nie ucina).
+- Finals 10–13.12 Michał prowadzi razem z Claude na bieżąco – automat wtedy nie publikuje.
