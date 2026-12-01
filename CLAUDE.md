@@ -18,6 +18,7 @@ Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: tu
 - Komentarze (Michał zlecił 1.12): przy każdym slocie sprawdź nowe komentarze (Windsor `get_data`, connector instagram: media_id, comment_id, comment_text, comment_username, comment_timestamp, date_preset last_3dT) i odpowiedz przez `reply_to_comment` na te, których nie ma jeszcze w `posty/komentarze.md`. Krótko, przyjaźnie, po polsku, 1–2 zdania, maks. 1 emoji; fakty tylko sprawdzone; bez sporów i polityki. Spam, hejt, wulgaryzmy, prośby o współpracę/reklamę i sprawy prywatne – bez odpowiedzi: zanotuj w `posty/komentarze.md` jako „pominięty” i powiadom Michała. Każdą odpowiedź dopisz do `posty/komentarze.md`.
 - Sloty „Rolka” z planu: bez nagrań nie robimy rolek – zamiast tego grafika (np. „akcja/statystyka/sylwetka dnia” opisana tekstem) albo karuzela.
 - TikTok Michała (wiewiórski, Windsor connector `tiktok_organic`, Michał zlecił 1.12): wrzucamy TYLKO rolki mówione głosem Michała (te same co na @padel_newspl), do 2–3 dziennie, zawsze jako PRYWATNE/szkic – Michał publikuje je sam. Żadnych grafik ani innych treści na TikToku.
+- Rolki z głosem Michała: gotowe MP4 w `rolki/`, kolejka z datą/godziną i opisem w `posty/rolki_kolejka.json` (publikuje osobne zadanie ok. 11:40 i 18:40: `create_video_post`, `share_to_feed: true`). Montaż i obowiązkowa kontrola jakości: `narzedzia/rolki/KONTROLA.md`.
 - Przed publikacją sprawdź `posty/log.md`, żeby nie zdublować slotu.
 
 ## Zasady (obowiązkowe)

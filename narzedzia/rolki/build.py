@@ -39,8 +39,18 @@ def refine(a, s, e, pre=0.35, post=0.45):
     if st is None: st = s - pre
     return max(0, st), en
 
+def quietest(a, t0, t1):
+    """Najcichszy punkt (okna 10 ms) w przedziale [t0, t1]."""
+    best, bt, t = 9e9, (t0 + t1) / 2, t0
+    while t <= t1:
+        x = a[int(t * SR): int((t + 0.01) * SR)]
+        r = float(np.sqrt((x ** 2).mean() + 1e-12)) if len(x) else 9e9
+        if r < best: best, bt = r, t + 0.005
+        t += 0.01
+    return bt
+
 SRCW, LEAKS = {}, []
-for _t in ["0321", "0322", "0323", "0324", "0325"]:
+for _t in ["0321", "0322", "0323", "0324", "0325", "0332", "0333", "0334", "0335", "0336"]:
     _p = R / "tr" / f"{_t}.json"
     if _p.exists():
         SRCW[_t] = [w for s in json.load(open(_p)) for w in s["words"]]
@@ -88,14 +98,14 @@ def render_png(card, cap, out):
 
 def build(name, cfg, preview_only=False):
     wd = R / "build" / name; wd.mkdir(parents=True, exist_ok=True)
-    a = load_audio(cfg["tag"])
     pieces, timeline, t = [], [], 0.0
     gap = np.zeros(int(0.12 * SR), dtype=np.float32)
+    a = load_audio(cfg["tag"])
     segs = cfg["segs"]; prev_s, prev_e = -1, -1
     for k in range(len(segs) - 1):  # ciągła mowa podzielona na karty: tniemy w środku pauzy
         g = segs[k + 1]["s"] - segs[k]["e"]
         if 0 <= g < 0.6:
-            mid = (segs[k]["e"] + segs[k + 1]["s"]) / 2
+            mid = quietest(a, segs[k]["e"] - 0.12, segs[k + 1]["s"] + 0.25)
             segs[k]["_e"] = mid; segs[k + 1]["_s"] = mid
     for k, seg in enumerate(segs):
         pre, post = seg.get("pad", [0.35, 0.45])
@@ -105,8 +115,8 @@ def build(name, cfg, preview_only=False):
             pre = min(pre, (seg["s"] - segs[k-1]["e"]) / 2)
         s, e = refine(a, seg["s"], seg["e"], pre, post)
         for w in SRCW.get(cfg["tag"], []):
-            if w[0] > seg["e"] + 0.06 and w[0] < e: e = min(e, w[0] - 0.02)
-            if w[1] < seg["s"] - 0.06 and w[1] > s: s = max(s, w[1] + 0.02)
+            if w[0] > seg["e"] + 0.06 and w[0] < e: e = quietest(a, seg["e"], w[0])
+            if w[1] < seg["s"] - 0.06 and w[1] > s: s = quietest(a, w[1], seg["s"])
         if "_e" in seg: e = seg["_e"]
         if "_s" in seg: s = seg["_s"]
         if k > 0 and s < prev_e - 1e-3 and s > prev_s:
@@ -116,8 +126,22 @@ def build(name, cfg, preview_only=False):
         for w in SRCW.get(cfg["tag"], []):
             inside = w[1] > s + 0.02 and w[0] < e - 0.02
             mine = seg["s"] - 0.06 <= w[0] <= seg["e"] + 0.06
+            nb = [segs[j] for j in (k - 1, k + 1) if 0 <= j < len(segs)]
+            if any(("_s" in seg and j is segs[k-1] or "_e" in seg and j is segs[min(k+1,len(segs)-1)]) and j["s"] - 0.06 <= w[0] <= j["e"] + 0.06 for j in nb):
+                mine = True  # słowo sąsiedniego zdania z tego samego ciągłego podejścia
             if inside and not mine:
                 LEAKS.append(f"{name} wycinek {k}: przeciek słowa „{w[2].strip()}” ({w[0]:.2f}-{w[1]:.2f}) w cięciu {s:.2f}-{e:.2f}")
+        # mowa bez słów w transkrypcji (ukryte urywki)
+        W_ = [w for w in SRCW.get(cfg["tag"], []) if w[1] > s and w[0] < e]
+        t_, run_ = s, 0.0
+        while t_ < e:
+            x_ = a[int(t_ * SR): int((t_ + 0.02) * SR)]
+            loud = len(x_) and float(np.sqrt((x_ ** 2).mean() + 1e-12)) > 10 ** (-30 / 20)
+            covered = any(w[0] - 0.15 <= t_ <= w[1] + 0.15 for w in W_)
+            run_ = run_ + 0.02 if (loud and not covered) else 0.0
+            if run_ >= 0.2:
+                LEAKS.append(f"{name} wycinek {k}: nierozpoznana mowa ok. {t_ - 0.2:.2f}s źródła"); break
+            t_ += 0.02
         for edge in [x for x, f in ((s, "_s"), (e, "_e")) if f not in seg]:
             if rms_at_g(a, edge) > 10 ** (-38 / 20):
                 LEAKS.append(f"{name} wycinek {k}: cięcie w mowie przy {edge:.2f}s")

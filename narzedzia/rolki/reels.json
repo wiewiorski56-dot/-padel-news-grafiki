@@ -426,5 +426,414 @@
     "txt": "Co według Was nie gra w tej parze? Czas na zmianę? Piszcie w komentarzach!"
    }
   ]
+ },
+ "ciek6": {
+  "tag": "0332",
+  "cards": [
+   {
+    "pill": "Premier Padel • 2023",
+    "title": "*Superpibes*",
+    "size": 170
+   },
+   {
+    "pill": "Argentyna",
+    "title": "Stupaczuk & *Di Nenno*",
+    "size": 140
+   },
+   {
+    "pill": "Qatar Major 2023",
+    "title": "Pierwszy turniej *w historii*",
+    "size": 130
+   },
+   {
+    "pill": "2023",
+    "title": "Pokonali *Coello & Tapię*",
+    "sub": "KATAR • FINAŁ VALLADOLID",
+    "size": 130
+   },
+   {
+    "pill": "2023",
+    "title": "Hit *sezonu*",
+    "size": 170
+   },
+   {
+    "pill": "Stupaczuk & Di Nenno",
+    "title": "Razem *znowu?*",
+    "size": 160
+   }
+  ],
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 3.3,
+    "card": 0,
+    "txt": "Pierwszy turniej Premier Padel w historii? Wygrali go oni."
+   },
+   {
+    "s": 21.0,
+    "e": 25.2,
+    "card": 1,
+    "txt": "Franco Stupaczuk i Martín Di Nenno. W Argentynie mówią na nich Superpibes."
+   },
+   {
+    "s": 25.2,
+    "e": 30.3,
+    "card": 2,
+    "txt": "W 2023 roku wygrali Qatar Major, pierwszy w historii turniej Premier Padel."
+   },
+   {
+    "s": 42.78,
+    "e": 46.6,
+    "card": 3,
+    "txt": "W tym samym sezonie, gdy Coello i Tapia dopiero zaczynali swoją dominację,"
+   },
+   {
+    "s": 47.54,
+    "e": 52.6,
+    "card": 3,
+    "txt": "to właśnie Superpibes jako pierwsi ich pokonali. W Katarze, a potem jeszcze w finale w Valladolid."
+   },
+   {
+    "s": 73.0,
+    "e": 77.6,
+    "card": 4,
+    "txt": "Dziś grają z innymi partnerami, ale ich pojedynki z Coello i Tapią to był wtedy hit sezonu."
+   },
+   {
+    "s": 86.4,
+    "e": 88.3,
+    "card": 5,
+    "txt": "Chcielibyście, żeby znowu razem grali? Piszcie!"
+   }
+  ]
+ },
+ "ciek7": {
+  "tag": "0333",
+  "cards": [
+   {
+    "pill": "Kto lepszy?",
+    "title": "Galán–Lebrón *vs* Coello–Tapia",
+    "size": 115
+   },
+   {
+    "pill": "Galán & Lebrón",
+    "title": "3 sezony *nr 1*",
+    "sub": "PONAD 30 TYTUŁÓW",
+    "size": 160
+   },
+   {
+    "pill": "Coello & Tapia",
+    "title": "15 tytułów *w roku*",
+    "sub": "REKORD SEZONU",
+    "size": 150
+   },
+   {
+    "pill": "Coello & Tapia",
+    "title": "Ponad 40 *tytułów*",
+    "sub": "9 NA 10 MECZÓW WYGRANYCH",
+    "size": 150
+   },
+   {
+    "pill": "2026",
+    "title": "4 z 4 *Majorów*",
+    "size": 170
+   },
+   {
+    "pill": "Werdykt",
+    "title": "Przesunęli *granicę*",
+    "size": 150
+   },
+   {
+    "pill": "Kto lepszy?",
+    "title": "Wasz *typ?*",
+    "size": 170
+   }
+  ],
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 3.4,
+    "card": 0,
+    "txt": "Dwie najlepsze pary ostatnich lat. Która była bardziej dominująca?"
+   },
+   {
+    "s": 4.3,
+    "e": 9.4,
+    "card": 1,
+    "txt": "Galán i Lebrón. Trzy sezony z rzędu numer 1 świata. Ponad 30 tytułów w cztery lata."
+   },
+   {
+    "s": 25.0,
+    "e": 29.5,
+    "card": 2,
+    "txt": "Coello i Tapia. W pierwszym wspólnym roku wygrali 15 turniejów. Rekord jednego sezonu."
+   },
+   {
+    "s": 29.5,
+    "e": 33.5,
+    "card": 3,
+    "txt": "Dziś mają ponad 40 tytułów i wygrywają ponad 9 na 10 meczów."
+   },
+   {
+    "s": 34.1,
+    "e": 37.0,
+    "card": 4,
+    "txt": "W tym roku zgarnęli wszystko. Wszystkie cztery Majory."
+   },
+   {
+    "s": 39.22,
+    "e": 45.6,
+    "card": 5,
+    "txt": "Liczby mówią jasno. Galán i Lebrón byli wielcy, ale Coello i Tapia… no, oni przesunęli granicę."
+   },
+   {
+    "s": 46.2,
+    "e": 47.9,
+    "card": 6,
+    "txt": "A Waszym zdaniem kto jest lepszy?"
+   }
+  ]
+ },
+ "ciek8": {
+  "tag": "0334",
+  "cards": [
+   {
+    "pill": "Coello & Tapia",
+    "title": "Nie do *pokonania?*",
+    "size": 160
+   },
+   {
+    "pill": "Sezon 2026",
+    "title": "Ponad *90%*",
+    "sub": "WYGRANYCH MECZÓW",
+    "size": 170
+   },
+   {
+    "pill": "Brussels P2 • Finał",
+    "title": "Lebrón & *Augsburger*",
+    "size": 140
+   },
+   {
+    "pill": "Pretoria P1 • Półfinał",
+    "title": "Leal & *Guerrero*",
+    "size": 150
+   },
+   {
+    "pill": "Finals • Barcelona",
+    "title": "Kto ich *zatrzyma?*",
+    "size": 160
+   }
+  ],
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 2.7,
+    "card": 0,
+    "txt": "Czy ktoś naprawdę wierzy, że da się ich pokonać?"
+   },
+   {
+    "s": 3.6,
+    "e": 7.9,
+    "card": 1,
+    "txt": "Coello i Tapia w tym roku wygrali ponad 80 meczów i przegrali tylko kilka."
+   },
+   {
+    "s": 8.42,
+    "e": 10.6,
+    "card": 1,
+    "txt": "To ponad 90% zwycięstw."
+   },
+   {
+    "s": 11.24,
+    "e": 11.9,
+    "card": 2,
+    "txt": "Ale da się!"
+   },
+   {
+    "s": 12.5,
+    "e": 14.7,
+    "card": 2,
+    "txt": "W Brukseli w finale ograli ich Lebrón z Augsburgerem."
+   },
+   {
+    "s": 23.7,
+    "e": 25.8,
+    "card": 3,
+    "txt": "W Pretorii w półfinale Leal i Guerrero."
+   },
+   {
+    "s": 26.0,
+    "e": 27.5,
+    "card": 3,
+    "txt": "Czyli nie są z kosmosu."
+   },
+   {
+    "s": 35.4,
+    "e": 37.6,
+    "card": 4,
+    "txt": "Ale czy ktoś ich zatrzyma w Finals w Barcelonie?"
+   }
+  ]
+ },
+ "ciek9": {
+  "tag": "0335",
+  "cards": [
+   {
+    "pill": "Razem od dziecka",
+    "title": "Od 9. roku *życia*",
+    "size": 160
+   },
+   {
+    "pill": "Leal & Guerrero",
+    "title": "Javi Leal & *Fran Guerrero*",
+    "size": 125
+   },
+   {
+    "pill": "Leal & Guerrero",
+    "title": "Druga *szansa*",
+    "sub": "JUŻ JAKO ZAWODOWCY",
+    "size": 160
+   },
+   {
+    "pill": "Pretoria P1",
+    "title": "Lebrón & Augsburger *out*",
+    "size": 130
+   },
+   {
+    "pill": "Pretoria P1 • Półfinał",
+    "title": "Pokonali *Coello & Tapię*",
+    "size": 130
+   },
+   {
+    "pill": "Wasz partner",
+    "title": "Oznacz *go!*",
+    "size": 170
+   }
+  ],
+  "segs": [
+   {
+    "s": 3.5,
+    "e": 7.4,
+    "card": 0,
+    "txt": "Zaczęli grać razem jako dziewięciolatkowie i pokonali najlepszą parę świata."
+   },
+   {
+    "s": 51.54,
+    "e": 55.4,
+    "card": 1,
+    "txt": "Javi Leal i Fran Guerrero. Pierwszy raz stworzyli parę, jak mieli po dziewięć lat."
+   },
+   {
+    "s": 55.56,
+    "e": 58.6,
+    "card": 2,
+    "txt": "Teraz są razem po raz drugi, już jako zawodowcy."
+   },
+   {
+    "s": 58.82,
+    "e": 61.74,
+    "card": 3,
+    "txt": "W Pretorii najpierw wyrzucili Lebróna i Augsburgera,",
+    "pad": [
+     0.3,
+     0.04
+    ]
+   },
+   {
+    "s": 65.15,
+    "e": 67.4,
+    "card": 4,
+    "txt": "a w półfinale pokonali Coello i Tapię.",
+    "pad": [
+     0.0,
+     0.45
+    ]
+   },
+   {
+    "s": 67.78,
+    "e": 69.6,
+    "card": 4,
+    "txt": "To jedna z największych niespodzianek sezonu."
+   },
+   {
+    "s": 70.74,
+    "e": 73.0,
+    "card": 5,
+    "txt": "Też macie partnera od lat? Oznaczcie go tutaj!"
+   }
+  ]
+ },
+ "ciek10": {
+  "tag": "0336",
+  "cards": [
+   {
+    "pill": "Mexico Major",
+    "title": "Acapulco *nie przypadkiem*",
+    "size": 130
+   },
+   {
+    "pill": "1969",
+    "title": "Padel z *Meksyku*",
+    "size": 170
+   },
+   {
+    "pill": "Jak powstał padel",
+    "title": "Mniejszy kort *+ ściany*",
+    "size": 140
+   },
+   {
+    "pill": "Dziś",
+    "title": "Hiszpania & *Argentyna*",
+    "size": 140
+   },
+   {
+    "pill": "Acapulco",
+    "title": "Tam, gdzie *4 z 4*",
+    "size": 150
+   },
+   {
+    "pill": "Ciekawostka",
+    "title": "Wiedzieliście *to?*",
+    "size": 160
+   }
+  ],
+  "segs": [
+   {
+    "s": 0.0,
+    "e": 4.7,
+    "card": 0,
+    "txt": "Mexico Major w Acapulco to nie przypadek. Tam wszystko się zaczęło."
+   },
+   {
+    "s": 13.0,
+    "e": 16.1,
+    "card": 1,
+    "txt": "Padel wymyślono w 1969 roku w Meksyku."
+   },
+   {
+    "s": 39.7,
+    "e": 45.1,
+    "card": 2,
+    "txt": "Pewien Meksykanin nie miał miejsca na pełny kort tenisowy, więc zbudował mniejszy i otoczył go ścianami."
+   },
+   {
+    "s": 55.8,
+    "e": 60.9,
+    "card": 3,
+    "txt": "Potem padel trafił do Hiszpanii i Argentyny i dziś to właśnie te dwa kraje rządzą światem padla."
+   },
+   {
+    "s": 61.2,
+    "e": 66.5,
+    "card": 4,
+    "txt": "A wszystko zaczęło się w tym samym mieście, w którym przed chwilą Coello i Tapia skompletowali cztery Majory."
+   },
+   {
+    "s": 67.2,
+    "e": 69.6,
+    "card": 5,
+    "txt": "A Wy wiedzieliście, że padel jest z Meksyku?"
+   }
+  ]
  }
 }
