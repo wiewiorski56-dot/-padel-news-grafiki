@@ -16,3 +16,4 @@
 | 2026-12-02 | 12:47 | 12:40 relacja | Quiz (historia): w jakim kraju narodził się padel? (rozwiązanie o 16:40: grafiki/2026-12-02_1640_quiz_odp.jpg, odp. C Meksyk) | 18112622999628319 |
 | 2026-12-02 | 16:48 | 16:40 | Ranking FIP po Mexico Major: top 10 panów (Coello/Tapia 20 320) i pań (Triay/Brea 15 460) (karuzela 4 slajdy) | 18391332265236968 |
 | 2026-12-02 | 16:48 | 16:40 relacja | Rozwiązanie quizu (odp. C: Meksyk, Acapulco 1969) | 17982985247918765 |
+| 2026-12-02 | 18:42 | rolka | Rolka 5 (głos Michała): Bea i Paula wygrywają Meksyk (rolka5.mp4) | 18362030743168111 |
