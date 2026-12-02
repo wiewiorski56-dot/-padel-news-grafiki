@@ -12,3 +12,5 @@
 | 2026-12-01 | 20:45 | 20:40 relacja | Pytanie dnia: Kto wygra Premier Padel Finals? | 18137685334665667 |
 | 2026-12-02 | 08:47 | 08:40 | Droga mistrzów Mexico Major: Coello/Tapia i Josemaría/González od ĆF do finału (karuzela 3 slajdy) | 18105995258545871 |
 | 2026-12-02 | 11:42 | rolka | Rolka 2 (głos Michała): Jofre i Esbrí – nr 12 w finale (rolka2.mp4) | 18098597681261824 |
+| 2026-12-02 | 12:47 | 12:40 | Top 3 momenty Mexico Major: Calvo/Fernández 6-2 6-2 nad Triay/Brea, Jofre/Esbrí (nr 12) w finale, Coello/Tapia 4 z 4 Majorów (karuzela 4 slajdy) | 18065228417795141 |
+| 2026-12-02 | 12:47 | 12:40 relacja | Quiz (historia): w jakim kraju narodził się padel? (rozwiązanie o 16:40: grafiki/2026-12-02_1640_quiz_odp.jpg, odp. C Meksyk) | 18112622999628319 |
