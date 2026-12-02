@@ -11,3 +11,4 @@
 | 2026-12-01 | 20:45 | 20:40 | Zapowiedź: CUPRA FIP Finals Tarragona 3–6.12 + Premier Padel Finals Barcelona 10–13.12 | 17993049411079406 |
 | 2026-12-01 | 20:45 | 20:40 relacja | Pytanie dnia: Kto wygra Premier Padel Finals? | 18137685334665667 |
 | 2026-12-02 | 08:47 | 08:40 | Droga mistrzów Mexico Major: Coello/Tapia i Josemaría/González od ĆF do finału (karuzela 3 slajdy) | 18105995258545871 |
+| 2026-12-02 | 11:42 | rolka | Rolka 2 (głos Michała): Jofre i Esbrí – nr 12 w finale (rolka2.mp4) | 18098597681261824 |
