@@ -10,3 +10,4 @@
 | 2026-12-01 | 18:40 | rolka | Rolka 1 (głos Michała): Coello i Tapia 4 z 4 Majorów | 17915271771589503 |
 | 2026-12-01 | 20:45 | 20:40 | Zapowiedź: CUPRA FIP Finals Tarragona 3–6.12 + Premier Padel Finals Barcelona 10–13.12 | 17993049411079406 |
 | 2026-12-01 | 20:45 | 20:40 relacja | Pytanie dnia: Kto wygra Premier Padel Finals? | 18137685334665667 |
+| 2026-12-02 | 08:47 | 08:40 | Droga mistrzów Mexico Major: Coello/Tapia i Josemaría/González od ĆF do finału (karuzela 3 slajdy) | 18105995258545871 |
