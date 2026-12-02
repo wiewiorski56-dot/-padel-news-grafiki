@@ -20,3 +20,9 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - Ukryte wtrącenia (np. „czy inaczej zrobimy?”, powtórzone „Galán poszedł grać…”) wyłapuje: (1) test nierozpoznanej mowy w build.py, (2) przepisanie KAŻDEGO wycinka gotowej rolki osobno i przeczytanie go.
 - Obcięte końcówki („touru”, „84%”, „obstawiasz”) – sprawdzaj profil głośności po końcu zdania i ustaw koniec cięcia w pierwszej trwałej ciszy.
 - Obowiązkowo na końcu: przeczytaj transkrypcję każdego wycinka gotowej rolki i porównaj z napisem.
+
+## Synchronizacja napisów (zasada Michała z 2.12 – BARDZO WAŻNE)
+- Napis na ekranie MUSI odpowiadać temu, co w tej chwili słychać. Nigdy nie rozkładaj napisów równo w czasie zdania.
+- build.py: po złożeniu głosu robi transkrypcję słowo po słowie GOTOWEGO nagrania i przypina każdy fragment napisu do czasu pierwszego słowa (captions.json).
+- sync_qa.py (obowiązkowy przed publikacją): dla każdego napisu sprawdza słowa słyszane w czasie, gdy jest na ekranie; <50% zgodności = błąd. Fałszywe alarmy tylko przy przekręconych przez ASR nazwiskach – wtedy sprawdź ręcznie okno.
+- Napis ma brzmieć jak to, co mówi Michał (np. „od '02 do '14”, a nie poprawiona wersja).

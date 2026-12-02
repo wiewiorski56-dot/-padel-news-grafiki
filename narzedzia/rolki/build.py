@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Montaż rolek padel_newspl: głos Michała + karty w stylu konta + napisy."""
-import sys, json, subprocess, wave, re, pathlib, html
+import sys, json, subprocess, wave, re, pathlib, html, difflib, unicodedata
 import numpy as np
 sys.path.insert(0, "/home/claude/-padel-news-grafiki/narzedzia")
 import make as M
@@ -65,6 +65,20 @@ def rms_at_g(a, t, win=0.02):
     i = int(t * SR); x = a[max(0, i - int(win * SR) // 2): i + int(win * SR) // 2]
     return float(np.sqrt((x ** 2).mean() + 1e-12)) if len(x) else 0.0
 
+_WM = None
+def asr_words(audio48):
+    global _WM
+    if _WM is None:
+        from faster_whisper import WhisperModel
+        _WM = WhisperModel("/home/claude/dl/wsm/model", device="cpu", compute_type="int8", cpu_threads=2)
+    x = audio48[: len(audio48) // 3 * 3].reshape(-1, 3).mean(axis=1).astype(np.float32)
+    segs, _ = _WM.transcribe(x, language="pl", word_timestamps=True, condition_on_previous_text=False, beam_size=5)
+    return [(w.start, w.end, w.word.strip()) for s in segs for w in s.words]
+
+def norm_tok(w):
+    w = unicodedata.normalize("NFKD", w.lower()); w = "".join(c for c in w if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", w)
+
 def chunks(text, maxw=4, maxc=24):
     words, out, cur = text.split(), [], []
     for w in words:
@@ -110,7 +124,8 @@ def build(name, cfg, preview_only=False):
     segs = cfg["segs"]; prev_s, prev_e = -1, -1
     for k in range(len(segs) - 1):  # ciągła mowa podzielona na karty: tniemy w środku pauzy
         g = segs[k + 1]["s"] - segs[k]["e"]
-        if 0 <= g < 0.6:
+        gapwords = [w for w in SRCW.get(cfg["tag"], []) if segs[k]["e"] + 0.06 < w[0] < segs[k + 1]["s"] - 0.06]
+        if 0 <= g < 1.0 and not gapwords:
             mid = quietest(a, segs[k]["e"] - 0.12, segs[k + 1]["s"] + 0.25)
             segs[k]["_e"] = mid; segs[k + 1]["_s"] = mid
     for k, seg in enumerate(segs):
@@ -161,22 +176,44 @@ def build(name, cfg, preview_only=False):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
     total = len(audio) / SR
-    # klatki: karta + fragment napisu
-    frames = []
+    # klatki: karta + fragment napisu, czasy z rozpoznanych słów W GOTOWYM nagraniu
+    asr = asr_words(audio)
+    frames, chunk_log = [], []
     for (t0, t1, seg) in timeline:
-        cs = chunks(seg["txt"])
-        lens = [len(c) + 4 for c in cs]; tot = sum(lens)
-        tt = t0
-        for c, L in zip(cs, lens):
-            dur = (t1 - t0) * L / tot
-            frames.append((cfg["cards"][seg["card"]], c, tt, dur)); tt += dur
-    # domknij przerwy (gap) do kolejnej klatki
+        disp = seg["txt"].split()
+        toks = [norm_tok(w) for w in disp]
+        aw = [w for w in asr if t0 - 0.15 <= w[0] <= t1 + 0.1]
+        times = [None] * len(disp)
+        sm = difflib.SequenceMatcher(None, toks, [norm_tok(w[2]) for w in aw], autojunk=False)
+        for op, i1, i2, j1, j2 in sm.get_opcodes():
+            if op in ("equal", "replace") and j2 > j1:
+                for i in range(i1, i2):
+                    j = j1 + (i - i1) * (j2 - j1) // max(1, (i2 - i1))
+                    times[i] = aw[min(j, j2 - 1)][0]
+        # uzupełnij brakujące interpolacją
+        known = [(i, t) for i, t in enumerate(times) if t is not None]
+        for i in range(len(times)):
+            if times[i] is None:
+                prev = [(k, t) for k, t in known if k < i]; nxt = [(k, t) for k, t in known if k > i]
+                a_ = prev[-1] if prev else (-1, t0); b_ = nxt[0] if nxt else (len(times), t1)
+                times[i] = a_[1] + (b_[1] - a_[1]) * (i - a_[0]) / (b_[0] - a_[0])
+        for i in range(1, len(times)): times[i] = max(times[i], times[i - 1])
+        idx, pos = [], 0
+        for c in chunks(seg["txt"]):
+            n = len(c.split()); idx.append((pos, pos + n, c)); pos += n
+        for (i1, i2, c) in idx:
+            st = max(t0, times[i1] - 0.06) if i1 > 0 else t0
+            frames.append([cfg["cards"][seg["card"]], c, st, 0])
+            chunk_log.append({"t0": st, "txt": c})
     for i in range(len(frames) - 1):
-        c, cap, st, du = frames[i]
-        frames[i] = (c, cap, st, frames[i + 1][2] - st)
-    c, cap, st, du = frames[-1]; frames[-1] = (c, cap, st, total - st + 0.6)
+        frames[i][3] = max(0.04, frames[i + 1][2] - frames[i][2])
+    frames[-1][3] = total - frames[-1][2] + 0.6
+    for i in range(len(chunk_log)):
+        chunk_log[i]["t1"] = chunk_log[i + 1]["t0"] if i + 1 < len(chunk_log) else total
+    json.dump(chunk_log, open(wd / "captions.json", "w"), ensure_ascii=False)
     lst = []
     for i, (c, cap, st, du) in enumerate(frames):
+        cap = cap
         png = wd / f"f{i:03d}.png"
         render_png(c, cap, png)
         lst.append(f"file '{png}'\nduration {du:.3f}")
