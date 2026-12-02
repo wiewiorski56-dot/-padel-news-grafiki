@@ -1,0 +1,13 @@
+[
+ {"type":"news","file":"2026-12-02_0840_droga_1","etykieta":"Mexico Major","tytul":"Droga *mistrzów* z Acapulco","tekst":"Coello i Tapia oraz Josemaría i González wygrali ostatni Major sezonu. Przesuń i zobacz, kogo pokonali od ćwierćfinału do finału.","stopka":"MEXICO MAJOR 2026","zrodlo":"Źródło: padeladdict.com, analistaspadel.com"},
+ {"type":"zapowiedz","file":"2026-12-02_0840_droga_2","etykieta":"Mężczyźni","tytul":"*Coello / Tapia*","rozmiar":120,"stopka":"DROGA DO TYTUŁU","mecze":[
+   {"godz":"ĆF","mecz":"6-4 6-2 • R. VALENZUELA / X. GIL"},
+   {"godz":"PÓŁ","mecz":"7-6 6-2 • J. BAUTISTA / L. BERGAMINI"},
+   {"godz":"FINAŁ","mecz":"6-2 4-6 6-3 • I. JOFRE / J. ESBRÍ"}],
+  "zrodlo":"Źródło: padeladdict.com, analistaspadel.com"},
+ {"type":"zapowiedz","file":"2026-12-02_0840_droga_3","etykieta":"Kobiety","tytul":"*Josemaría / González*","stopka":"DROGA DO TYTUŁU","mecze":[
+   {"godz":"ĆF","mecz":"6-1 6-0 • T. ICARDO / C. JENSEN"},
+   {"godz":"PÓŁ","mecz":"6-2 6-7 6-3 • A. SÁNCHEZ / A. USTERO"},
+   {"godz":"FINAŁ","mecz":"6-4 6-3 • M. CALVO / C. FERNÁNDEZ"}],
+  "zrodlo":"Źródło: padeladdict.com, diaridetarragona.com"}
+]
