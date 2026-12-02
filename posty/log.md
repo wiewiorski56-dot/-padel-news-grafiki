@@ -17,3 +17,5 @@
 | 2026-12-02 | 16:48 | 16:40 | Ranking FIP po Mexico Major: top 10 panów (Coello/Tapia 20 320) i pań (Triay/Brea 15 460) (karuzela 4 slajdy) | 18391332265236968 |
 | 2026-12-02 | 16:48 | 16:40 relacja | Rozwiązanie quizu (odp. C: Meksyk, Acapulco 1969) | 17982985247918765 |
 | 2026-12-02 | 18:42 | rolka | Rolka 5 (głos Michała): Bea i Paula wygrywają Meksyk (rolka5.mp4) | 18362030743168111 |
+| 2026-12-02 | 20:45 | 20:40 | Zakwalifikowani do Premier Padel Finals Barcelona (Race 2026 zamknięty): pary panów, Yanguas i Guerrero bez partnera, top 16 pań (karuzela 5 slajdów) | 18474594448139606 |
+| 2026-12-02 | 20:45 | 20:40 relacja | Pytanie dnia: Kto jest nr 1 rankingu FIP? | 18100705040461959 |
