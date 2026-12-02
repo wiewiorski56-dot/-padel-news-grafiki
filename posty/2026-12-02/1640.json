@@ -1,0 +1,22 @@
+[
+ {"type":"news","file":"2026-12-02_1640_ranking_1","etykieta":"Ranking FIP","tytul":"Ranking FIP *po Meksyku*","tekst":"Coello i Tapia mają 7 440 pkt przewagi nad Galánem i Chingotto. U pań prowadzą Triay i Brea, ale mistrzynie z Acapulco – González i Josemaría – są tuż za nimi.","stopka":"RANKING FIP • TOP 10","zrodlo":"Źródło: padeladdict.com, mundipadel.com"},
+ {"type":"zapowiedz","file":"2026-12-02_1640_ranking_2","etykieta":"Mężczyźni","tytul":"Top 10 *panów*","stopka":"RANKING FIP • PO MEXICO MAJOR","zrodlo":"Źródło: padeladdict.com","mecze":[
+  {"godz":"1.","mecz":"A. COELLO / A. TAPIA • 20 320"},
+  {"godz":"3.","mecz":"A. GALÁN / F. CHINGOTTO • 12 880"},
+  {"godz":"5.","mecz":"J. LEBRÓN / L. AUGSBURGER • 8 200"},
+  {"godz":"7.","mecz":"F. STUPACZUK • 6 000"},
+  {"godz":"8.","mecz":"P. NAVARRO • 4 900"},
+  {"godz":"9.","mecz":"M. YANGUAS • 4 860"},
+  {"godz":"10.","mecz":"M. DI NENNO • 4 850"}]},
+ {"type":"zapowiedz","file":"2026-12-02_1640_ranking_3","etykieta":"Kobiety","tytul":"Top 5 *pań*","stopka":"RANKING FIP • PO MEXICO MAJOR","zrodlo":"Źródło: padeladdict.com","mecze":[
+  {"godz":"1.","mecz":"G. TRIAY / D. BREA • 15 460"},
+  {"godz":"3.","mecz":"B. GONZÁLEZ • 14 080"},
+  {"godz":"4.","mecz":"P. JOSEMARÍA • 13 180"},
+  {"godz":"5.","mecz":"A. SÁNCHEZ • 12 920"}]},
+ {"type":"zapowiedz","file":"2026-12-02_1640_ranking_4","etykieta":"Kobiety","tytul":"Miejsca *6–10*","stopka":"RANKING FIP • PO MEXICO MAJOR","zrodlo":"Źródło: padeladdict.com","mecze":[
+  {"godz":"6.","mecz":"A. USTERO • 12 720"},
+  {"godz":"7.","mecz":"C. FERNÁNDEZ • 11 570"},
+  {"godz":"8.","mecz":"M. CALVO • 9 740"},
+  {"godz":"9.","mecz":"S. ARAUJO • 5 680"},
+  {"godz":"10.","mecz":"C. JENSEN • 5 265"}]}
+]
