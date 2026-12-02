@@ -14,3 +14,5 @@
 | 2026-12-02 | 11:42 | rolka | Rolka 2 (głos Michała): Jofre i Esbrí – nr 12 w finale (rolka2.mp4) | 18098597681261824 |
 | 2026-12-02 | 12:47 | 12:40 | Top 3 momenty Mexico Major: Calvo/Fernández 6-2 6-2 nad Triay/Brea, Jofre/Esbrí (nr 12) w finale, Coello/Tapia 4 z 4 Majorów (karuzela 4 slajdy) | 18065228417795141 |
 | 2026-12-02 | 12:47 | 12:40 relacja | Quiz (historia): w jakim kraju narodził się padel? (rozwiązanie o 16:40: grafiki/2026-12-02_1640_quiz_odp.jpg, odp. C Meksyk) | 18112622999628319 |
+| 2026-12-02 | 16:48 | 16:40 | Ranking FIP po Mexico Major: top 10 panów (Coello/Tapia 20 320) i pań (Triay/Brea 15 460) (karuzela 4 slajdy) | 18391332265236968 |
+| 2026-12-02 | 16:48 | 16:40 relacja | Rozwiązanie quizu (odp. C: Meksyk, Acapulco 1969) | 17982985247918765 |
