@@ -26,3 +26,6 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - build.py: po złożeniu głosu robi transkrypcję słowo po słowie GOTOWEGO nagrania i przypina każdy fragment napisu do czasu pierwszego słowa (captions.json).
 - sync_qa.py (obowiązkowy przed publikacją): dla każdego napisu sprawdza słowa słyszane w czasie, gdy jest na ekranie; <50% zgodności = błąd. Fałszywe alarmy tylko przy przekręconych przez ASR nazwiskach – wtedy sprawdź ręcznie okno.
 - Napis ma brzmieć jak to, co mówi Michał (np. „od '02 do '14”, a nie poprawiona wersja).
+- (2.12) Dopasowanie napisów: Needleman-Wunsch z podobieństwem słów (align_nw w build.py); napis pojawia się 0,15 s przed pierwszym słowem.
+- sync_qa.py sprawdza też moment: pierwsze słowo napisu musi paść w oknie [−0,25 s, +0,7 s] od pojawienia się napisu.
+- textdiff.py: treść napisu vs to, co słychać (każdy wycinek) – napis poprawiamy pod faktyczną wypowiedź Michała (np. „A jaki jest smaczek?”, „pretendentek”, „W marcu '24”). Różnice wynikające tylko z przekręconych przez ASR nazwisk ignorujemy.

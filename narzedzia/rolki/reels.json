@@ -222,7 +222,7 @@
     "s": 60.9,
     "e": 69.4,
     "card": 2,
-    "txt": "A jaki smaczek? Rok temu Bea wygrała ten sam turniej z Claudią Fernández. Teraz w finale ograła swoją byłą partnerkę!"
+    "txt": "A jaki jest smaczek? Rok temu Bea wygrała ten sam turniej z Claudią Fernández. Teraz w finale ograła swoją byłą partnerkę!"
    },
    {
     "s": 70.5,
@@ -240,7 +240,7 @@
     "s": 102.2,
     "e": 108.5,
     "card": 4,
-    "txt": "Pamiętajcie, że jest jeszcze para Ustero i Sánchez. Jest tylu pretendentów do zwycięstwa w Barcelonie!"
+    "txt": "Pamiętajmy o tym, że jeszcze jest para Ustero i Sánchez. Jest tyle pretendentek do zwycięstwa w Barcelonie!"
    },
    {
     "s": 81.7,
@@ -313,7 +313,7 @@
     "s": 98.3,
     "e": 105.4,
     "card": 2,
-    "txt": "Mistrzostwa Świata w Katarze. Augsburger gra w finale za Argentynę. Ma seta, prowadzi 5-4 w drugim."
+    "txt": "Mistrzostwa Świata w Katarze. Augsburger gra w finale za Argentynę. Ma seta i prowadzi 5-4 w drugim."
    },
    {
     "s": 105.7,
@@ -331,7 +331,7 @@
     "s": 119.4,
     "e": 123.9,
     "card": 5,
-    "txt": "W Dubaju się odbili, zdobyli tytuł w trzech setach z Alfonso i Libaakiem,"
+    "txt": "A w Dubaju odbili się, zdobyli tytuł w trzech setach z Alfonso i Libaakiem,"
    },
    {
     "s": 124.2,
@@ -389,7 +389,7 @@
     "s": 1.6,
     "e": 4.5,
     "card": 0,
-    "txt": "Czwarta para świata. I znów bez finału!"
+    "txt": "Czwarta para świata. I znowu bez finału!"
    },
    {
     "s": 9.48,
@@ -503,7 +503,7 @@
     "s": 86.4,
     "e": 88.3,
     "card": 5,
-    "txt": "Chcielibyście, żeby znowu razem grali? Piszcie!"
+    "txt": "Czy chcielibyście, żeby znowu razem grali?"
    }
   ]
  },
@@ -560,7 +560,7 @@
     "s": 4.3,
     "e": 9.4,
     "card": 1,
-    "txt": "Galán i Lebrón. Trzy sezony z rzędu numer 1 świata. Ponad 30 tytułów w cztery lata."
+    "txt": "Galán i Lebrón. Trzy sezony z rzędu TOP 1 świata. Ponad 30 tytułów w cztery lata."
    },
    {
     "s": 25.0,
@@ -898,7 +898,7 @@
     "s": 54.9,
     "e": 66.1,
     "card": 2,
-    "txt": "W marcu 2024, w półfinale Qatar Major, Lebrón całkowicie stracił nerwy, a na korcie poleciały wyzwiska. Kilka godzin później Galán ogłosił, że kończy współpracę."
+    "txt": "W marcu '24, w półfinale Qatar Major, Lebrón całkowicie stracił nerwy, a na korcie poleciały wyzwiska. Kilka godzin później Galán ogłosił, że kończy współpracę."
    },
    {
     "s": 66.16,
@@ -996,7 +996,7 @@
     "s": 72.16,
     "e": 78.8,
     "card": 2,
-    "txt": "Agustín Tapia w 2019 roku grał z Juanem Martínem Díazem, partnerem Beli z najbardziej utytułowanej pary w historii."
+    "txt": "A Agustín Tapia w 2019 roku grał z Juanem Martínem Díazem, partnerem Beli z najbardziej utytułowanej pary w historii."
    },
    {
     "s": 79.88,
@@ -1105,12 +1105,12 @@
     "txt": "Coello i Tapia mają dziś ponad 40 tytułów i są trzecią najbardziej utytułowaną parą w historii."
    },
    {
-    "s": 54.02,
+    "s": 54.3,
     "e": 56.7,
     "card": 4,
     "txt": "Pobiją kiedyś Belę i Juana Martína? Piszcie!",
     "pad": [
-     0.05,
+     0.04,
      0.6
     ]
    }
@@ -1206,10 +1206,14 @@
     ]
    },
    {
-    "s": 60.4,
+    "s": 61.75,
     "e": 64.0,
     "card": 4,
-    "txt": "Jak myślisz, czy za kilka lat one będą numer 1?"
+    "txt": "Jak myślisz, czy za kilka lat one będą numer 1?",
+    "pad": [
+     0.05,
+     0.6
+    ]
    }
   ]
  },

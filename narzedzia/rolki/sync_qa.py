@@ -24,6 +24,12 @@ def check(name):
         hit = sum(1 for x in cw if any(sim(x, h) for h in heard)) / len(cw)
         # słowa napisu, które padają zanim napis się pojawi albo długo po jego zniknięciu
         early = [x for x in W if x[0] < c["t0"] - 0.35 and x[0] > c["t0"] - 1.5 and any(sim(x[2], y) for y in cw[:1])]
+        # moment: pierwsze słowo napisu słychać w oknie [t0-0.25, t0+0.7]
+        first = sorted([x for x in W if sim(x[2], cw[0]) and c["t0"] - 1.2 < x[0] < c["t1"]], key=lambda x: abs(x[0] - c["t0"]))
+        if first and len(cw[0]) > 2:
+            d = first[0][0] - c["t0"]
+            if d < -0.25: bad.append(f'{c["t0"]:5.1f} napis „{c["txt"]}” spóźniony o {-d:.2f}s')
+            elif d > 0.7: bad.append(f'{c["t0"]:5.1f} napis „{c["txt"]}” za wcześnie o {d:.2f}s')
         if hit < 0.5 and len(cw) >= 2:
             bad.append(f'{c["t0"]:5.1f}-{c["t1"]:5.1f} napis „{c["txt"]}” vs słychać „{" ".join(heard)}” ({hit:.0%})')
     print(f"## {name}: {len(caps)} napisów -> {'OK' if not bad else 'NIEZGODNE: ' + str(len(bad))}")

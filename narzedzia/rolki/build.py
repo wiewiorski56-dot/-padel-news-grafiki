@@ -75,6 +75,33 @@ def asr_words(audio48):
     segs, _ = _WM.transcribe(x, language="pl", word_timestamps=True, condition_on_previous_text=False, beam_size=5)
     return [(w.start, w.end, w.word.strip()) for s in segs for w in s.words]
 
+def wsim(a, b):
+    if not a or not b: return 0.0
+    if a == b: return 1.0
+    if a.isdigit() or b.isdigit(): return 1.0 if a.lstrip("0") == b.lstrip("0") else 0.0
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+def align_nw(toks, aw, gap=-0.35):
+    """Dopasowanie słów napisu do rozpoznanych słów (Needleman-Wunsch z podobieństwem)."""
+    at = [norm_tok(w[2]) for w in aw]
+    n, m = len(toks), len(at)
+    S = np.zeros((n + 1, m + 1)); P = np.zeros((n + 1, m + 1), dtype=int)
+    for i in range(1, n + 1): S[i][0] = i * gap; P[i][0] = 1
+    for j in range(1, m + 1): S[0][j] = j * gap; P[0][j] = 2
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            s = wsim(toks[i - 1], at[j - 1]); s = s * 2 - 0.6
+            opts = (S[i - 1][j - 1] + s, S[i - 1][j] + gap, S[i][j - 1] + gap)
+            k = int(np.argmax(opts)); S[i][j] = opts[k]; P[i][j] = (0, 1, 2)[k]
+    times = [None] * n; i, j = n, m
+    while i > 0 and j > 0:
+        if P[i][j] == 0:
+            if wsim(toks[i - 1], at[j - 1]) >= 0.45: times[i - 1] = aw[j - 1][0]
+            i -= 1; j -= 1
+        elif P[i][j] == 1: i -= 1
+        else: j -= 1
+    return times
+
 def norm_tok(w):
     w = unicodedata.normalize("NFKD", w.lower()); w = "".join(c for c in w if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]", "", w)
@@ -183,13 +210,7 @@ def build(name, cfg, preview_only=False):
         disp = seg["txt"].split()
         toks = [norm_tok(w) for w in disp]
         aw = [w for w in asr if t0 - 0.15 <= w[0] <= t1 + 0.1]
-        times = [None] * len(disp)
-        sm = difflib.SequenceMatcher(None, toks, [norm_tok(w[2]) for w in aw], autojunk=False)
-        for op, i1, i2, j1, j2 in sm.get_opcodes():
-            if op in ("equal", "replace") and j2 > j1:
-                for i in range(i1, i2):
-                    j = j1 + (i - i1) * (j2 - j1) // max(1, (i2 - i1))
-                    times[i] = aw[min(j, j2 - 1)][0]
+        times = align_nw(toks, aw)
         # uzupełnij brakujące interpolacją
         known = [(i, t) for i, t in enumerate(times) if t is not None]
         for i in range(len(times)):
@@ -202,7 +223,7 @@ def build(name, cfg, preview_only=False):
         for c in chunks(seg["txt"]):
             n = len(c.split()); idx.append((pos, pos + n, c)); pos += n
         for (i1, i2, c) in idx:
-            st = max(t0, times[i1] - 0.06) if i1 > 0 else t0
+            st = max(t0, times[i1] - 0.15) if i1 > 0 else t0
             frames.append([cfg["cards"][seg["card"]], c, st, 0])
             chunk_log.append({"t0": st, "txt": c})
     for i in range(len(frames) - 1):
