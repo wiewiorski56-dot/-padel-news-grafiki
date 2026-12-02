@@ -29,3 +29,11 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - (2.12) Dopasowanie napisów: Needleman-Wunsch z podobieństwem słów (align_nw w build.py); napis pojawia się 0,15 s przed pierwszym słowem.
 - sync_qa.py sprawdza też moment: pierwsze słowo napisu musi paść w oknie [−0,25 s, +0,7 s] od pojawienia się napisu.
 - textdiff.py: treść napisu vs to, co słychać (każdy wycinek) – napis poprawiamy pod faktyczną wypowiedź Michała (np. „A jaki jest smaczek?”, „pretendentek”, „W marcu '24”). Różnice wynikające tylko z przekręconych przez ASR nazwisk ignorujemy.
+
+## Hasła Michała w nagraniach (ustalone 2.12)
+- „Wytnij” / „Usuń” → usuń zdanie wypowiedziane tuż przed hasłem (od ostatniej pauzy ≥ ~0,8 s) i samo hasło; Michał po haśle powtarza całe zdanie od początku.
+- „Dobre” / „Dobra, dalej” / „Kolejny” (albo brak hasła) → zostaw to, co powiedział; samo hasło wytnij.
+- „Od nowa” → odrzuć wszystko od początku pliku (lub od ostatniego „Rolka N”) do tego miejsca.
+- „Rolka 1/2/…” na początku → numer scenariusza (kilka rolek w jednym pliku).
+- Po montażu: żadne hasło ani wycięte zdanie nie może zostać w rolce (sprawdź transkrypcją).
+- Od 2.12 Michał nagrywa też obraz (siebie, pionowo 9:16) – montaż tnie obraz i dźwięk razem, napisy zsynchronizowane z mową na dole, belka w stylu konta, wstawki graficzne w kluczowych momentach.
