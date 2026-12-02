@@ -24,7 +24,7 @@ Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: tu
 ## Zasady (obowiązkowe)
 - Fakty (wyniki, pary, daty, godziny, rankingi, transfery) tylko ze świeżo sprawdzonych źródeł, najlepiej oficjalnych: padelfip.com, premierpadel.com, oficjalne konta. Nigdy nie wymyślaj wyników ani nazwisk. Jeśli nie da się czegoś potwierdzić – wybierz inny temat (ciekawostka, przepisy, historia padla, kalendarz), zamiast zgadywać.
 - Plotki transferowe oznaczaj wyraźnie jako „plotka/nieoficjalnie” i podawaj źródło.
-- Żadnych cudzych zdjęć ani nagrań – tylko grafiki z naszych szablonów.
+- Żadnych cudzych zdjęć ani nagrań – tylko grafiki z naszych szablonów. Wyjątek (Michał zgodził się 2.12, ma Canva Pro): licencjonowane zdjęcia i klipy stockowe z Canvy (także elementy Pro) jako tło grafik i rolek – ogólne ujęcia padla (kort, rakieta, piłka, anonimowi gracze), bez rozpoznawalnych zawodników, logo i znaków marek. Na zdjęciu zawsze granatowe przyciemnienie + limonkowe akcenty (nasz styl). Wymaga podłączonego connectora Canva; jeśli go nie ma – grafiki jak dotąd z `make.py`. Zdjęć zawodników z sieci nie używamy nigdy.
 - Opis posta: chwytliwy pierwszy wiersz, 2–5 zdań, pytanie do odbiorców, 6–10 hashtagów (#padel #padelpolska #padelnews #premierpadel #fiptour …). Źródło informacji na grafice (`zrodlo`).
 - Cytaty (`cytat`) tylko dosłownie przetłumaczone z wiarygodnego źródła, z podanym autorem i źródłem – nigdy wymyślone.
 - Tekst na grafice krótki: tytuł do ~6 słów, opis do ~3 zdań. Obejrzyj gotowy JPG przed publikacją (czy nic się nie ucina).
