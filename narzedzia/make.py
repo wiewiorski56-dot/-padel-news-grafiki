@@ -19,7 +19,11 @@ def hl(s):
     return re.sub(r"\*(.+?)\*", lambda m: f'<span style="color:{LIME}">{m.group(1)}</span>', e(s))
 
 F = D / "fonts"
-FONTS = "".join(f"@font-face{{font-family:{n};src:url({F}/{f})}}" for n, f in [
+# Zakres podstawowych krojów BEZ znaków łączących (U+0300–036F): inaczej Chrome rozkłada „ć/ś/ź/ń” na literę
+# + akcent z kroju podstawowego i akcent ląduje źle albo znika. Polskie litery biorą się wtedy z wersji -ext.
+LATIN = ("U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,"
+         "U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD")
+FONTS = "".join(f"@font-face{{font-family:{n};src:url({F}/{f}){';unicode-range:' + LATIN if not n.endswith('X') else ''}}}" for n, f in [
     ("AN", "anton.woff2"), ("ANX", "anton-ext.woff2"), ("SG", "space-grotesk-700.woff2"),
     ("SGX", "space-grotesk-700-ext.woff2"), ("IN", "inter-500.woff2"), ("INX", "inter-500-ext.woff2")])
 CSS = """
