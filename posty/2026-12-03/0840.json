@@ -1,0 +1,63 @@
+[
+ {
+  "type": "news",
+  "file": "2026-12-03_0840_fipfinals_1",
+  "etykieta": "Tarragona • 3–6.12",
+  "tytul": "Start *FIP Finals*",
+  "tekst": "Wielki finał sezonu FIP: 16 par panów i 16 par pań w Palau d'Esports Catalunya. Dziś 1/8 finału, w niedzielę finały. Przesuń i zobacz rozstawienia.",
+  "stopka": "CUPRA FIP FINALS 2026",
+  "zrodlo": "Źródło: padelfip.com"
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-03_0840_fipfinals_2",
+  "etykieta": "Mężczyźni",
+  "tytul": "*Rozstawieni* panowie",
+  "stopka": "FIP FINALS • ROZSTAWIENIA",
+  "mecze": [
+   {
+    "godz": "[1]",
+    "mecz": "J. SANZ / C. NIETO"
+   },
+   {
+    "godz": "[2]",
+    "mecz": "M. GONZÁLEZ / E. ALONSO"
+   },
+   {
+    "godz": "[3]",
+    "mecz": "J. ESBRÍ / L. BERGAMINI"
+   },
+   {
+    "godz": "1/8",
+    "mecz": "[1] vs T. SANS / F. INSA • NIE PRZED 17:00"
+   }
+  ],
+  "zrodlo": "Źródło: padelfip.com, diaridetarragona.com, elneverazo.com"
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-03_0840_fipfinals_3",
+  "etykieta": "Kobiety",
+  "tytul": "*Rozstawione* panie",
+  "stopka": "FIP FINALS • ROZSTAWIENIA",
+  "mecze": [
+   {
+    "godz": "[1]",
+    "mecz": "B. CALDERA / C. GOENAGA"
+   },
+   {
+    "godz": "[4]",
+    "mecz": "C. ESCACENA / A. OSORO"
+   },
+   {
+    "godz": "BRAK",
+    "mecz": "A. SÁNCHEZ / A. USTERO – WYCOFANE"
+   },
+   {
+    "godz": "2025",
+    "mecz": "OBROŃCZYNI TYTUŁU: A. OSORO"
+   }
+  ],
+  "zrodlo": "Źródło: padelfip.com, diaridetarragona.com, elneverazo.com"
+ }
+]
