@@ -37,3 +37,12 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - „Rolka 1/2/…” na początku → numer scenariusza (kilka rolek w jednym pliku).
 - Po montażu: żadne hasło ani wycięte zdanie nie może zostać w rolce (sprawdź transkrypcją).
 - Od 2.12 Michał nagrywa też obraz (siebie, pionowo 9:16) – montaż tnie obraz i dźwięk razem, napisy zsynchronizowane z mową na dole, belka w stylu konta, wstawki graficzne w kluczowych momentach.
+
+## Kontrola gotowego pliku przed KAŻDĄ publikacją (Michał 3.12 – obowiązkowe)
+„Napisy muszą być kompatybilne z tekstem, bez dodatkowych słów i bez powtórzeń.”
+- `python3 narzedzia/rolki/sprawdz.py rolki/<plik>.mp4` – transkrypcja głosu gotowej rolki słowo po słowie + odczyt napisów z ekranu (OCR co 0,1 s) → raport: napis | co słychać | zgodność, powtórzenia słów/fraz w mowie, słowa bez napisu.
+  Model whispera: `npm pack @skillninja/shortmovie-telop-model-p0..p3`, sklejone `model.bin.part0..3` → `/home/claude/dl/wsm/model/model.bin` (+ pliki json z p0), sha256 z `model.sha256`. `pip install --break-system-packages faster-whisper`.
+- Każdą flagę „!!” rozstrzygnij: klatka z napisem (ffmpeg -ss T, crop pasa 1230–1560) + ponowna transkrypcja samego okna (kilka ustawień). Fałszywe alarmy: przekręcone przez ASR nazwiska, błędy OCR na tle kamery (rolki z twarzą – limonkowy napis OCR czyta słabo, wtedy patrz na klatki).
+- Błąd = brakujące lub dodatkowe słowo w napisie względem głosu, powtórzone słowo/fraza w głosie, napis o innej treści niż mowa, hasło montażowe w nagraniu. Rolki z błędem NIE publikujemy – poprawiamy (napis nakładką na pas napisów albo przebudowa) i sprawdzamy jeszcze raz.
+- W kolejce `posty/rolki_kolejka.json` pole `"sprawdzona": "RRRR-MM-DD"` = plik przeszedł tę kontrolę. Po każdej zmianie pliku MP4 kontrola od nowa.
+- 3.12: rolka3 – Michał mówi „To jest czas na zmianę?”, a napis był „CZAS NA ZMIANĘ?” → poprawione nakładką (24,0–25,0 s).
