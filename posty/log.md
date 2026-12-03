@@ -25,3 +25,5 @@
 | 2026-12-03 | 15:46 | rolka | Rolka 4 (głos Michała): Lebrón i Augsburger – presja (rolka4.mp4; zaległa z 11:40) | 18117782534074199 |
 | 2026-12-03 | 16:45 | 16:40 | News dnia: drabinka Premier Padel Finals Barcelona – ćwierćfinały panów i pań, Brea poza turniejem, Triay z Salazar (karuzela 3 slajdy) | 17972777355206624 |
 | 2026-12-03 | 16:45 | 16:40 relacja | Rozwiązanie quizu (odp. B: 88 cm) | 17994164427079880 |
+| 2026-12-03 | 18:48 | rolka | Rolka 3 (głos Michała): Navarro i Di Nenno – kryzys? (rolka3.mp4) | 18098615012665770 |
+| 2026-12-03 | 18:48 | tiktok prywatnie | rolka3.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
