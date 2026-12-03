@@ -1,0 +1,677 @@
+[
+ {
+  "plik": "zdjecia/augsburger_1.jpg",
+  "kto": "Leo Augsburger",
+  "rozpoznanie": "fioletowy strój Siux/Padelpoint jak na zdjęciu z jego nazwiskiem na plecach",
+  "opis": "serwis",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/nieto_yanguas_1.jpg",
+  "kto": "Coki Nieto i Mike Yanguas",
+  "rozpoznanie": "napis COKI na plecach, rakieta YANGUAS",
+  "opis": "radość/uścisk",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/yanguas_1.jpg",
+  "kto": "Mike Yanguas",
+  "rozpoznanie": "nazwisko YANGUAS na rakiecie",
+  "opis": "akcja",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_1.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska – tylko jako tło ogólne",
+  "opis": "akcja przy ziemi",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/nieto_yanguas_akcja_1.jpg",
+  "kto": null,
+  "rozpoznanie": "zielony strój pary Nieto/Yanguas, zawodnik nieoznaczony – tło ogólne/para",
+  "opis": "smecz, Rotterdam P2",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_2.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwisk – tło ogólne",
+  "opis": "radość pary",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/nieto_yanguas_2.jpg",
+  "kto": "Coki Nieto i Mike Yanguas",
+  "rozpoznanie": "napis COKI na plecach",
+  "opis": "rozmowa pary",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_3.jpg",
+  "kto": null,
+  "rozpoznanie": "zielony strój, brak nazwiska – tło ogólne",
+  "opis": "radość",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/nieto_yanguas_3.jpg",
+  "kto": "Coki Nieto i Mike Yanguas",
+  "rozpoznanie": "COKI i 'Yanguas MIKE' na koszulkach",
+  "opis": "uścisk, zejście",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_4.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwisk – tło ogólne",
+  "opis": "radość pary",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k1.jpg",
+  "kto": null,
+  "rozpoznanie": "zawodniczka bez nazwiska – tło ogólne (kobiety)",
+  "opis": "radość",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k2.jpg",
+  "kto": null,
+  "rozpoznanie": "zawodniczka bez nazwiska – tło ogólne (kobiety)",
+  "opis": "poziome",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/tapia_1.jpg",
+  "kto": "Agustín Tapia",
+  "rozpoznanie": "napis AGUSTÍN TA… na koszulce",
+  "opis": "wyskok przy siatce, Germany P2",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k3.jpg",
+  "kto": null,
+  "rozpoznanie": "zawodniczka bez nazwiska – tło ogólne (kobiety)",
+  "opis": "poziome, akcja",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k4.jpg",
+  "kto": null,
+  "rozpoznanie": "zawodniczka bez nazwiska – tło ogólne (kobiety)",
+  "opis": "poziome",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/augsburger_lebron_1.jpg",
+  "kto": "Leo Augsburger i Juan Lebrón",
+  "rozpoznanie": "stroje jak na zdjęciu z napisem LEO AUGSBURGER i jego partnerem",
+  "opis": "poziome, przybicie",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/augsburger_2.jpg",
+  "kto": "Leo Augsburger",
+  "rozpoznanie": "fioletowy strój Siux/Padelpoint",
+  "opis": "poziome, portret",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/coello_1.jpg",
+  "kto": "Arturo Coello",
+  "rozpoznanie": "czerwony strój Alpine – partner Tapii na zdjęciu tapia_coello_1",
+  "opis": "poziome, portret",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/tapia_coello_1.jpg",
+  "kto": "Agustín Tapia i Arturo Coello",
+  "rozpoznanie": "napis …GUSTÍN TAPIA na plecach + partner w tym samym stroju",
+  "opis": "rozmowa pary",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/augsburger_lebron_2.jpg",
+  "kto": "Leo Augsburger i Juan Lebrón",
+  "rozpoznanie": "napis LEO AUGSBURGER na plecach + partner",
+  "opis": "przybicie",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_5.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para w bieli, CUPRA",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/galan_chingotto_1.jpg",
+  "kto": "Ale Galán (+ partner)",
+  "rozpoznanie": "napis 'ale galán' na plecach",
+  "opis": "przybicie, poziome",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_6.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "wolej przy siatce, poziome",
+  "wymiary": "1600x1067",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/coello_tapia_2.jpg",
+  "kto": "Arturo Coello i partner",
+  "rozpoznanie": "napis …OEL[LO] na plecach",
+  "opis": "uścisk",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_7.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para leży na ziemi, radość",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_8.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "akcja, czerwony strój",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k5.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para kobiet",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k6.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "Milano P1 z góry, kobiety",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k7.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "radość, kobiety",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k8.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para kobiet, przybicie",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k9.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodniczka przy serwisie",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k10.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "radość, kobiety",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k11.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "Milano P1 z góry, kobiety",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k12.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para kobiet macha publice",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k13.jpg",
+  "kto": null,
+  "rozpoznanie": "napis …IAY na plecach (możliwe Triay) – bez pewności, tylko tło",
+  "opis": "para kobiet, przybicie",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_9.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodnik dziękuje publice",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k14.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodniczka, radość",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_10.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "akcja przy ziemi",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_11.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "radość, wskazuje",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_12.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "akcja",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_13.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para w czerni, przybicie",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_14.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodnik z piłką",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_15.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para w czerni",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_16.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zaciśnięta pięść",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/sanz_1.jpg",
+  "kto": "Jon Sanz (+ partner)",
+  "rozpoznanie": "podpis 'J Sanz' na plecach",
+  "opis": "radość pary",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_17.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodnik, kciuk",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_18.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "serwis",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/galan_chingotto_2.jpg",
+  "kto": "Ale Galán (+ partner)",
+  "rozpoznanie": "napis 'ale galán' na plecach",
+  "opis": "zejście z kortu",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_19.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "radość, pięść",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_20.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "radość, pięść",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_21.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "uścisk",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_22.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para w czerni",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/libaak_1.jpg",
+  "kto": "Tino Libaak",
+  "rozpoznanie": "napis TINO LIBAAK na plecach",
+  "opis": "akcja przy siatce",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_23.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "akcja, czerwony strój",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/galan_libaak_1.jpg",
+  "kto": "Ale Galán i Tino Libaak (rywale)",
+  "rozpoznanie": "napisy 'ale galán' i 'TINO LIBAAK'",
+  "opis": "smecz, Milano P1",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_24.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para w czerni",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/augsburger_lebron_dubaj.jpg",
+  "kto": "Leo Augsburger i Juan Lebrón",
+  "rozpoznanie": "stroje jak na zdjęciach z napisem LEO AUGSBURGER; trofeum Dubai P1",
+  "opis": "podium Dubaj P1 2026",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_25.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodnik, pięść",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k15.jpg",
+  "kto": null,
+  "rozpoznanie": "zwyciężczyni Dubai P1 2026 bez nazwiska – tylko tło",
+  "opis": "trofeum Dubaj",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k16.jpg",
+  "kto": null,
+  "rozpoznanie": "zwyciężczyni Dubai P1 2026 bez nazwiska – tylko tło",
+  "opis": "trofeum (duplikat ujęcia)",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_26.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "krzyk radości, Dubai P1",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_27.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "wolej, Dubai P1",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_28.jpg",
+  "kto": null,
+  "rozpoznanie": "4 zawodników przed meczem, bez nazwisk – tło",
+  "opis": "przed finałem Dubai P1",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_29.jpg",
+  "kto": null,
+  "rozpoznanie": "zwycięzca Dubai P1 bez nazwiska – tło",
+  "opis": "trofeum, konfetti",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k17.jpg",
+  "kto": null,
+  "rozpoznanie": "para kobiet z trofeami Dubai P1, bez nazwisk – tło",
+  "opis": "podium kobiet Dubaj",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_30.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "akcja przy ziemi",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_31.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "radość z kibicami, Meksyk",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k18.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "para kobiet przy siatce",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_32.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "krzyk radości, Meksyk",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k19.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodniczka, serce dłońmi, Acapulco",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/di_nenno_1.jpg",
+  "kto": "Martín Di Nenno",
+  "rozpoznanie": "napis DI NENNO na plecach",
+  "opis": "akcja",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_33.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "uścisk na kolanach, Meksyk",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_k20.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "zawodniczka z ręcznikiem",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/coello_3.jpg",
+  "kto": "Arturo Coello (+ partner)",
+  "rozpoznanie": "napis COELLO na plecach",
+  "opis": "radość pary",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ },
+ {
+  "plik": "zdjecia/ogolne_34.jpg",
+  "kto": null,
+  "rozpoznanie": "brak nazwiska na zdjęciu – tylko tło ogólne",
+  "opis": "uśmiech, ciemne tło",
+  "wymiary": "1280x1600",
+  "fot": "Premier Padel",
+  "zrodlo": "Greenfly (Premier Padel), przesłał Michał 3.12"
+ }
+]
