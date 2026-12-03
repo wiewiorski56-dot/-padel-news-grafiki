@@ -10,7 +10,7 @@ zapowiedz: "mecze": [{"godz","mecz"}], "turniej"
 cytat: "cytat", "autor", "kontekst"
 story: "tytul", "tekst", opcjonalnie "opcje": [A,B,C] (quiz) i "poprawna": indeks (relacja z rozwiązaniem)
 """
-import json, sys, subprocess, html, re, pathlib
+import re, pathlib, json, sys, subprocess, html
 D = pathlib.Path(__file__).resolve().parent
 NAVY, DEEP, LIME, BLUE = "#0B1F3A", "#071428", "#D7F205", "#1B4FD8"
 
@@ -51,8 +51,20 @@ def court(h=620, op=.16):
 <path d="M205 {int(h*.46)} L875 {int(h*.46)}" stroke="{LIME}" stroke-opacity=".55" stroke-width="7"/>
 </g></svg>'''
 
+PHOTO = {}  # ustawiane w render(): {"src": ścieżka/URL zdjęcia, "fot": podpis, "poz": object-position, "jasnosc": 0–1}
+
+def photo_bg(h):
+    src = PHOTO.get("src")
+    if not src: return ""
+    if not re.match(r"^(https?|file):", src): src = pathlib.Path(src).resolve().as_uri()
+    op = PHOTO.get("jasnosc", 0.72)  # ile zdjęcia widać na górze (reszta przykryta granatem pod tabelkami)
+    return f'''<img src="{e(src)}" style="position:absolute;left:0;top:0;width:1080px;height:{h}px;object-fit:cover;object-position:{e(PHOTO.get("poz","50% 20%"))}">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,{NAVY}{int((1-op)*255):02X} 0%,{NAVY}{int((1-op*0.6)*255):02X} 38%,{NAVY}EB 62%,{NAVY}F7 100%)"></div>
+<div style="position:absolute;inset:0;background:radial-gradient(120% 60% at 50% 0%,transparent 40%,{NAVY}66 100%)"></div>
+<div class="s" style="position:absolute;right:64px;top:66px;font-size:22px;color:#FFFFFF;opacity:.8;letter-spacing:1px;text-transform:uppercase">Fot. {e(PHOTO.get("fot",""))}</div>'''
+
 def frame(body, h=1350, top=620, deco=True):
-    deco_html = court(top) if deco else ""
+    deco_html = photo_bg(h) if PHOTO.get("src") else (court(top) if deco else "")
     return f'''<div style="position:relative;width:1080px;height:{h}px;background:{NAVY};overflow:hidden">
 {deco_html}
 <div style="position:absolute;left:64px;top:56px;display:flex;align-items:center;gap:14px">{ball(48, "#FFFFFF", NAVY)}<div class="s" style="font-size:32px;color:#FFFFFF">padel_newspl</div></div>
@@ -176,6 +188,10 @@ def zwyciezcy(p):
 T = {"wynik": wynik, "news": news, "transfer": transfer, "zapowiedz": zapowiedz, "cytat": cytat, "story": story, "zwyciezcy": zwyciezcy}
 
 def render(p):
+    PHOTO.clear()
+    if p.get("zdjecie"):
+        if not p.get("fot"): raise SystemExit("zdjęcie bez podpisu 'fot' (Premier Padel / PADELFIP) – nie wolno")
+        PHOTO.update(src=p["zdjecie"], fot=p["fot"], poz=p.get("zdjecie_poz", "50% 20%"), jasnosc=p.get("zdjecie_jasnosc", 0.72))
     body = T[p["type"]](p)
     w, h = (1080, 1920) if p["type"] == "story" else (1080, 1350)
     out = D.parent / "grafiki"; out.mkdir(exist_ok=True)
