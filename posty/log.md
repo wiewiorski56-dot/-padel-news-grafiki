@@ -27,3 +27,5 @@
 | 2026-12-03 | 16:45 | 16:40 relacja | Rozwiązanie quizu (odp. B: 88 cm) | 17994164427079880 |
 | 2026-12-03 | 18:48 | rolka | Rolka 3 (głos Michała): Navarro i Di Nenno – kryzys? (rolka3.mp4) | 18098615012665770 |
 | 2026-12-03 | 18:48 | tiktok prywatnie | rolka3.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
+| 2026-12-03 | 20:45 | 20:40 | Zapowiedź jutra: ćwierćfinały CUPRA FIP Finals Tarragona (pt od 10:00, 8 meczów; sob półfinały, ndz finały; YouTube FIP). Wyników 1/8 nie potwierdzono – bez par | 17989772706093980 |
+| 2026-12-03 | 20:45 | 20:40 relacja | Pytanie dnia: Kto jest Twoim ulubionym graczem? | 17952333228350719 |
