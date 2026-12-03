@@ -13,6 +13,7 @@ import sys, re, json, subprocess, tempfile, unicodedata, difflib, pathlib
 from faster_whisper import WhisperModel
 
 MODEL = "/home/claude/dl/wsm/model"
+LIME = "--lime" in sys.argv or "twarz_" in " ".join(sys.argv)
 
 def norm(w):
     w = unicodedata.normalize("NFKD", w.lower())
@@ -35,9 +36,32 @@ def transcribe(mp4, tmp):
 def ocr_captions(mp4, tmp, band=(0.60, 0.80), fps=10):
     d = pathlib.Path(tmp) / "fr"; d.mkdir()
     h0, h1 = band
-    subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-vf",
-                    f"fps={fps},crop=iw*0.9:ih*{h1-h0}:iw*0.05:ih*{h0},format=gray,"
-                    "lut=y='if(gt(val,200),0,255)'", f"{d}/%05d.png"], check=True)
+    if LIME:  # rolki z twarzą: limonkowy napis na granatowej belce – maska koloru limonki
+        subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-vf",
+                        f"fps={fps},crop=iw*0.9:ih*{h1-h0}:iw*0.05:ih*{h0}", f"{d}/%05d.png"], check=True)
+        from PIL import Image
+        import numpy as np
+        for f in d.glob("*.png"):
+            x = np.asarray(Image.open(f).convert("RGB")).astype(int)
+            out = np.full(x.shape[:2], 255, dtype="uint8")
+            navy = (x[..., 0] < 60) & (x[..., 1] < 70) & (x[..., 2] > 40) & (x[..., 2] < 120) & (x[..., 2] - x[..., 0] > 15)
+            rows = np.where(navy.sum(1) > 0.25 * x.shape[1])[0]
+            cols = np.array([])
+            if len(rows) > 10:
+                cols = np.where(navy[rows.min():rows.max() + 1].sum(0) > 0.5 * (rows.max() - rows.min() + 1))[0]
+            if len(rows) > 10 and len(cols) > 10:  # belka napisu: tekst biały lub limonkowy wewnątrz granatowego prostokąta
+                r0, r1 = rows.min(), rows.max()
+                cols = np.where(navy[r0:r1 + 1].sum(0) > 0.5 * (r1 - r0 + 1))[0]
+                c0, c1 = cols.min(), cols.max()
+                sub = x[r0:r1 + 1, c0:c1 + 1]
+                white = (sub.min(-1) > 200)
+                lime = (sub[..., 1] > 170) & (sub[..., 0] > 140) & (sub[..., 2] < 110)
+                out[r0:r1 + 1, c0:c1 + 1] = np.where(white | lime, 0, 255)
+            Image.fromarray(out).save(f)
+    else:
+        subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-vf",
+                        f"fps={fps},crop=iw*0.9:ih*{h1-h0}:iw*0.05:ih*{h0},format=gray,"
+                        "lut=y='if(gt(val,200),0,255)'", f"{d}/%05d.png"], check=True)
     out = []
     for f in sorted(d.glob("*.png")):
         t = (int(f.stem) - 1) / fps
