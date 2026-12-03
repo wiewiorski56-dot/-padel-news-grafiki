@@ -23,3 +23,5 @@
 | 2026-12-03 | 12:44 | 12:40 | Statystyka dnia: Coello/Tapia nr 1 FIP 4. sezon z rzędu (Kuwejt), 4 z 4 Majorów (zdjęcie tapia_coello_1) | 18081823634739343 |
 | 2026-12-03 | 12:44 | 12:40 relacja | Quiz (przepisy): ile mierzy siatka na środku? (rozwiązanie o 16:40: grafiki/2026-12-03_1640_quiz_odp.jpg, odp. B 88 cm) | 18255985132312387 |
 | 2026-12-03 | 15:46 | rolka | Rolka 4 (głos Michała): Lebrón i Augsburger – presja (rolka4.mp4; zaległa z 11:40) | 18117782534074199 |
+| 2026-12-03 | 16:45 | 16:40 | News dnia: drabinka Premier Padel Finals Barcelona – ćwierćfinały panów i pań, Brea poza turniejem, Triay z Salazar (karuzela 3 slajdy) | 17972777355206624 |
+| 2026-12-03 | 16:45 | 16:40 relacja | Rozwiązanie quizu (odp. B: 88 cm) | 17994164427079880 |
