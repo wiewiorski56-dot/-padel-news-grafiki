@@ -1,0 +1,13 @@
+[
+ {"type":"news","file":"2026-12-03_1640_finals_1","etykieta":"News dnia","tytul":"Finals: *znamy drabinkę*","tekst":"Rozlosowano ćwierćfinały Premier Padel Finals (10–13.12, Palau Sant Jordi). Delfi Brea nie zagra – Gemma Triay wystąpi z Ale Salazar. Coello i Tapia zaczynają od Navarro i Di Nenno.","stopka":"PREMIER PADEL FINALS","zrodlo":"Źródło: padeladdict.com, elneverazo.com","zdjecie":"zdjecia/galan_chingotto_1.jpg","fot":"Premier Padel"},
+ {"type":"zapowiedz","file":"2026-12-03_1640_finals_2","etykieta":"Mężczyźni","tytul":"Ćwierćfinały *panów*","stopka":"FINALS BARCELONA • 10–11.12","zrodlo":"Źródło: padeladdict.com, elneverazo.com","zdjecie":"zdjecia/ogolne_5.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"CZW","mecz":"COELLO / TAPIA (1) – NAVARRO / DI NENNO (6)"},
+  {"godz":"CZW","mecz":"STUPACZUK / J. SANZ (4) – GUERRERO / YANGUAS (5)"},
+  {"godz":"PT","mecz":"GALÁN / CHINGOTTO (2) – ALFONSO / LIBAAK (7)"},
+  {"godz":"PT","mecz":"LEBRÓN / AUGSBURGER (3) – ARCE / TELLO (8)"}]},
+ {"type":"zapowiedz","file":"2026-12-03_1640_finals_3","etykieta":"Kobiety","tytul":"Ćwierćfinały *pań*","stopka":"FINALS BARCELONA • 10–11.12","zrodlo":"Źródło: padeladdict.com, elneverazo.com","zdjecie":"zdjecia/ogolne_k5.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"CZW","mecz":"GONZÁLEZ / JOSEMARÍA (1) – ALONSO / GUINART (7)"},
+  {"godz":"CZW","mecz":"TRIAY / SALAZAR (4) – ORTEGA / ARAÚJO (5)"},
+  {"godz":"PT","mecz":"SÁNCHEZ / USTERO (2) – ICARDO / JENSEN (6)"},
+  {"godz":"PT","mecz":"CALVO / FERNÁNDEZ (3) – OSORO / VIRSEDA (8)"}]}
+]
