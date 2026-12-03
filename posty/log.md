@@ -20,3 +20,5 @@
 | 2026-12-02 | 20:45 | 20:40 | Zakwalifikowani do Premier Padel Finals Barcelona (Race 2026 zamknięty): pary panów, Yanguas i Guerrero bez partnera, top 16 pań (karuzela 5 slajdów) | 18474594448139606 |
 | 2026-12-02 | 20:45 | 20:40 relacja | Pytanie dnia: Kto jest nr 1 rankingu FIP? | 18100705040461959 |
 | 2026-12-03 | 08:45 | 08:40 | CUPRA FIP Finals Tarragona 3–6.12: rozstawienia (M: Sanz/Nieto, González/Alonso, Esbrí/Bergamini; K: Caldera/Goenaga, Escacena/Osoro; wycofane Sánchez/Ustero) (karuzela 3 slajdy). Wilna nie potwierdzono – pominięte | 18081847739444523 |
+| 2026-12-03 | 12:44 | 12:40 | Statystyka dnia: Coello/Tapia nr 1 FIP 4. sezon z rzędu (Kuwejt), 4 z 4 Majorów (zdjęcie tapia_coello_1) | 18081823634739343 |
+| 2026-12-03 | 12:44 | 12:40 relacja | Quiz (przepisy): ile mierzy siatka na środku? (rozwiązanie o 16:40: grafiki/2026-12-03_1640_quiz_odp.jpg, odp. B 88 cm) | 18255985132312387 |
