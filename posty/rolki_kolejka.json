@@ -71,14 +71,6 @@
   "okladka": "okladki/twarz_C.jpg"
  },
  {
-  "kiedy": "2026-12-05 15:40",
-  "plik": "twarz_S.mp4",
-  "temat": "Historia padla: padel jest z Meksyku",
-  "opis": "Padel nie wymyślili Hiszpanie! 🇲🇽\nAcapulco, 1969: Enrique Corcuera nie miał miejsca na pełny kort tenisowy, więc zbudował mniejszy – 20 na 10 metrów, otoczony murami. Potem padel trafił do Marbelli i Argentyny.\nWiedziałeś, skąd jest padel?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #acapulco #meksyk",
-  "okladka": "okladki/twarz_S2.jpg",
-  "sprawdzona": "2026-12-04"
- },
- {
   "kiedy": "2026-12-05 18:40",
   "plik": "v2/ciek7.mp4",
   "temat": "Ciekawostka: Galán–Lebrón vs Coello–Tapia",
@@ -109,14 +101,6 @@
   "tlo_zdj": "4.12: obraz z twarzą zastąpiony zdjęciami Premier Padel (twarz_zdjecia.py, plan rolki/zdj/plan_D.json); dźwięk identyczny z oryginałem; napisy, karty i belka zgodne z oryginałem (maska tekstu IoU ≥ 0,85 w każdej klatce co 0,1 s)"
  },
  {
-  "kiedy": "2026-12-06 15:40",
-  "plik": "twarz_T.mp4",
-  "temat": "Legendy: Bela – król padla",
-  "opis": "230 tytułów i 16 sezonów jako numer 1. Nikt tego nie pobił.\nFernando Belasteguín zadebiutował jako 15-latek w 1995 roku, a karierę zakończył w Mediolanie w 2024.\nCzy Coello będzie większym talentem niż Bela?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #belasteguin #bela #coello",
-  "okladka": "okladki/twarz_T2.jpg",
-  "sprawdzona": "2026-12-04"
- },
- {
   "kiedy": "2026-12-06 18:40",
   "plik": "v2/ciek1.mp4",
   "temat": "Ciekawostka: dlaczego Galán i Lebrón się rozstali",
@@ -145,14 +129,6 @@
   "okladka": "okladki/twarz_E.jpg"
  },
  {
-  "kiedy": "2026-12-07 15:40",
-  "plik": "twarz_U.mp4",
-  "temat": "Legendy: Bela i Juan Martín Díaz",
-  "opis": "22 turnieje z rzędu i rok i 9 miesięcy bez porażki.\nBelasteguín i Juan Martín Díaz – 115 tytułów razem, rekord wszech czasów. A w Valladolid polecieli na narodziny syna Juana i wrócili na mecz.\nKto lepszy: Bela i Juan czy Tapia i Coello?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #belasteguin #juanmartindiaz #tapia #coello",
-  "okladka": "okladki/twarz_U2.jpg",
-  "sprawdzona": "2026-12-04"
- },
- {
   "kiedy": "2026-12-07 18:40",
   "plik": "v2/ciek3.mp4",
   "temat": "Ciekawostka: Bela i Juan Martín Díaz – 13 lat na szczycie",
@@ -179,16 +155,6 @@
   "opis": "Dwa lata z rzędu ta sama para na szczycie 🏆\n2021 Madryt: Galán i Lebrón 6-4 6-4 z Sanyo i młodziutkim Tapią. 2022 Barcelona: 6-4 6-7 6-2 z Di Nenno i Chingotto.\nNajlepsza para w historii?\n#padel #padelpolska #padelnews #premierpadel #premierpadelfinals #barcelona #padellife #galan #lebron",
   "sprawdzona": "2026-12-03",
   "okladka": "okladki/twarz_G.jpg"
- },
- {
-  "kiedy": "2026-12-08 15:40",
-  "plik": "zdj/twarz_V.mp4",
-  "temat": "Jak to działa: Major, P1, P2, Finals",
-  "opis": "Major, P1, P2… o co w tym chodzi?\nMajor to 2000 punktów, P1 – 1000, P2 – 600, a na koniec sezonu Finals z 8 najlepszymi parami. Do rankingu liczy się 22 najlepszych wyników z 12 miesięcy.\nKtóry turniej chciałbyś zobaczyć na żywo?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #premierpadelfinals #ranking",
-  "okladka": "okladki/twarz_V3.jpg",
-  "sprawdzona": "2026-12-04",
-  "plik_stary": "twarz_V.mp4",
-  "tlo_zdj": "rolki/zdj/plan_V.json"
  },
  {
   "kiedy": "2026-12-08 18:40",
@@ -232,6 +198,40 @@
  },
  {
   "kiedy": "2026-12-14 14:40",
+  "plik": "twarz_S.mp4",
+  "temat": "Historia padla: padel jest z Meksyku",
+  "opis": "Padel nie wymyślili Hiszpanie! 🇲🇽\nAcapulco, 1969: Enrique Corcuera nie miał miejsca na pełny kort tenisowy, więc zbudował mniejszy – 20 na 10 metrów, otoczony murami. Potem padel trafił do Marbelli i Argentyny.\nWiedziałeś, skąd jest padel?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #acapulco #meksyk",
+  "okladka": "okladki/twarz_S2.jpg",
+  "sprawdzona": "2026-12-04"
+ },
+ {
+  "kiedy": "2026-12-15 14:40",
+  "plik": "zdj/twarz_V.mp4",
+  "temat": "Jak to działa: Major, P1, P2, Finals",
+  "opis": "Major, P1, P2… o co w tym chodzi?\nMajor to 2000 punktów, P1 – 1000, P2 – 600, a na koniec sezonu Finals z 8 najlepszymi parami. Do rankingu liczy się 22 najlepszych wyników z 12 miesięcy.\nKtóry turniej chciałbyś zobaczyć na żywo?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #premierpadelfinals #ranking",
+  "okladka": "okladki/twarz_V3.jpg",
+  "sprawdzona": "2026-12-04",
+  "plik_stary": "twarz_V.mp4",
+  "tlo_zdj": "rolki/zdj/plan_V.json"
+ },
+ {
+  "kiedy": "2026-12-16 14:40",
+  "plik": "twarz_T.mp4",
+  "temat": "Legendy: Bela – król padla",
+  "opis": "230 tytułów i 16 sezonów jako numer 1. Nikt tego nie pobił.\nFernando Belasteguín zadebiutował jako 15-latek w 1995 roku, a karierę zakończył w Mediolanie w 2024.\nCzy Coello będzie większym talentem niż Bela?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #belasteguin #bela #coello",
+  "okladka": "okladki/twarz_T2.jpg",
+  "sprawdzona": "2026-12-04"
+ },
+ {
+  "kiedy": "2026-12-18 14:40",
+  "plik": "twarz_U.mp4",
+  "temat": "Legendy: Bela i Juan Martín Díaz",
+  "opis": "22 turnieje z rzędu i rok i 9 miesięcy bez porażki.\nBelasteguín i Juan Martín Díaz – 115 tytułów razem, rekord wszech czasów. A w Valladolid polecieli na narodziny syna Juana i wrócili na mecz.\nKto lepszy: Bela i Juan czy Tapia i Coello?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #belasteguin #juanmartindiaz #tapia #coello",
+  "okladka": "okladki/twarz_U2.jpg",
+  "sprawdzona": "2026-12-04"
+ },
+ {
+  "kiedy": "2026-12-20 14:40",
   "plik": "twarz_W.mp4",
   "temat": "Historia: World Padel Tour kontra Premier Padel",
   "opis": "Przez dwa lata padel miał dwie ligi. Kto wygrał?\nWorld Padel Tour od 2013, Premier Padel od 2022 – za nim Katarczycy i prezes PSG. W sierpniu 2023 QSI kupiło WPT, a od 2024 mamy jeden cykl.\nDobrze, że jest jedna liga?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #worldpadeltour #qatarmajor",
@@ -239,7 +239,7 @@
   "sprawdzona": "2026-12-04"
  },
  {
-  "kiedy": "2026-12-16 14:40",
+  "kiedy": "2026-12-22 14:40",
   "plik": "twarz_P.mp4",
   "temat": "Przepisy: 3 zasady, których nie znasz",
   "opis": "Grasz w padla? Te 3 zasady zna niewielu.\nPasek na nadgarstku jest obowiązkowy, nad siatką możesz zagrać po stronie rywala (gdy piłka wraca na jego stronę), a z kortu wybiec – tylko jeśli są wyjścia.\nChcesz więcej takich przepisów?\n#padel #padelpolska #padelnews #przepisypadla #padelrules #padellife",
