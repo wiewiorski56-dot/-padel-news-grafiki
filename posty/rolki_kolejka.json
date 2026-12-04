@@ -63,16 +63,6 @@
     "okladka": "okladki/ciek9.jpg"
   },
   {
-    "kiedy": "2026-12-05 11:40",
-    "plik": "v2/ciek10.mp4",
-    "temat": "Ciekawostka: padel z Meksyku",
-    "opis": "Wszystko zaczęło się w Meksyku 🇲🇽\n\nPadel wymyślono w 1969 roku w Meksyku – na mniejszym korcie otoczonym ścianami. Dziś rządzą nim Hiszpania i Argentyna.\n\nWiedzieliście? 👇\n\n#padel #padelpolska #padelnews #premierpadel #padellife #ciekawostka #historiapadla",
-    "sprawdzona": "2026-12-04",
-    "plik_stary": "ciek10.mp4",
-    "tlo_v2": "zdjęcia w tle (tlo.py), dźwięk bez zmian, OCR napisów i kart zgodny z oryginałem 110/110",
-    "okladka": "okladki/ciek10.jpg"
-  },
-  {
     "kiedy": "2026-12-05 14:40",
     "plik": "twarz_C.mp4",
     "temat": "Tapia – dwa tytuły Finals",
@@ -99,6 +89,16 @@
     "plik_stary": "ciek8.mp4",
     "tlo_v2": "zdjęcia w tle (tlo.py), dźwięk bez zmian, OCR napisów i kart zgodny z oryginałem 88/88",
     "okladka": "okladki/ciek8.jpg"
+  },
+  {
+    "kiedy": "2026-12-06 14:40",
+    "plik": "zdj/twarz_D.mp4",
+    "temat": "Galán – 3 tytuły Finals",
+    "opis": "Najwięcej tytułów Finals z wielkiej czwórki? Galán.\nTrzy razy mistrz: 2019 z Pablo Limą, 2021 i 2022 z Juanem Lebrónem. Teraz z Fede Chingotto mają 7 tytułów w sezonie.\nCzwarty tytuł w Barcelonie?\n#padel #padelpolska #padelnews #premierpadel #premierpadelfinals #barcelona #padellife #galan",
+    "sprawdzona": "2026-12-04",
+    "okladka": "okladki/twarz_D.jpg",
+    "plik_stary": "twarz_D.mp4",
+    "tlo_zdj": "4.12: obraz z twarzą zastąpiony zdjęciami Premier Padel (twarz_zdjecia.py, plan rolki/zdj/plan_D.json); dźwięk identyczny z oryginałem; napisy, karty i belka zgodne z oryginałem (maska tekstu IoU ≥ 0,85 w każdej klatce co 0,1 s)"
   },
   {
     "kiedy": "2026-12-06 18:40",
@@ -175,5 +175,25 @@
     "plik_stary": "rolka2b.mp4",
     "tlo_v2": "zdjęcia w tle (tlo.py), dźwięk bez zmian, OCR napisów i kart zgodny z oryginałem 124/132 (8 fałszywych alarmów OCR – klatki identyczne)",
     "okladka": "okladki/rolka2b.jpg"
+  },
+  {
+    "kiedy": "2026-12-09 14:40",
+    "plik": "zdj/twarz_F.mp4",
+    "temat": "Kto zatrzyma Coello i Tapię?",
+    "opis": "Da się ich zatrzymać? Jutro startuje Finals!\nGalán i Chingotto wygrali z nimi 4 finały z rzędu wiosną, Lebrón i Augsburger ograli ich w Brukseli. A w Finals liczy się jeden mecz.\nA Ty kogo obstawiasz?\n#padel #padelpolska #padelnews #premierpadel #premierpadelfinals #barcelona #padellife",
+    "sprawdzona": "2026-12-04",
+    "okladka": "okladki/twarz_F.jpg",
+    "plik_stary": "twarz_F.mp4",
+    "tlo_zdj": "4.12: obraz z twarzą zastąpiony zdjęciami Premier Padel (twarz_zdjecia.py, plan rolki/zdj/plan_F.json); dźwięk identyczny z oryginałem; napisy, karty i belka zgodne z oryginałem (maska tekstu IoU ≥ 0,85 w każdej klatce co 0,1 s)"
+  },
+  {
+    "kiedy": "2026-12-09 15:40",
+    "plik": "zdj/twarz_I.mp4",
+    "temat": "Historia Finals 2025: finał o włos",
+    "opis": "Rok temu w finale zabrakło dosłownie kilku piłek.\nCoello i Tapia – Galán i Chingotto 6-7 6-3 7-6, ponad 15 tysięcy kibiców w Palau Sant Jordi. Jutro startują Finals 2026!\nBędzie powtórka? Obstawiajcie w komentarzach!\n#padel #padelpolska #padelnews #premierpadel #premierpadelfinals #barcelona #padellife #coello #tapia",
+    "sprawdzona": "2026-12-04",
+    "okladka": "okladki/twarz_I.jpg",
+    "plik_stary": "twarz_I.mp4",
+    "tlo_zdj": "4.12: obraz z twarzą zastąpiony zdjęciami Premier Padel (twarz_zdjecia.py, plan rolki/zdj/plan_I.json); dźwięk identyczny z oryginałem; napisy, karty i belka zgodne z oryginałem (maska tekstu IoU ≥ 0,85 w każdej klatce co 0,1 s)"
   }
 ]

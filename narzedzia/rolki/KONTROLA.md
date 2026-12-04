@@ -56,3 +56,8 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - Zdjęcia `ogolne_*` zawsze rozmyte (bez `:ostre`). `:ostre` tylko dla zdjęcia zawodnika z pola `kto`, o którym jest dana karta – sprawdź klatki, czy ostre zdjęcie nie stoi pod kartą o kimś innym (np. Coello pod kartą „Tapia i Díaz”).
 - Kontrola po zmianie tła: `python3 narzedzia/rolki/porownaj_ocr.py rolki/<plik>.mp4 rolki/v2/<plik>.mp4` – OCR napisów i kart co 0,5 s w obu wersjach (tylko jasny tekst) musi być zgodny (≥ 85% podobieństwa każdego odczytu); plus obejrzenie klatek. Dźwięk się nie zmienia, więc sprawdz.py daje ten sam wynik co dla oryginału.
 - W kolejce: `"plik": "v2/<plik>.mp4"`, `"plik_stary"` = oryginał (do ewentualnego powrotu).
+
+## Rolki z twarzą na tle zdjęć (Michał zlecił 4.12)
+- `python3 narzedzia/rolki/twarz_zdjecia.py rolki/twarz_X.mp4 rolki/zdj/twarz_X.mp4 rolki/zdj/plan_X.json` – głos bez zmian, zamiast obrazu z kamery zdjęcia (plan: od której sekundy które zdjęcie, `poz` = środek kadru, `ciemnosc`). Z oryginału przenoszone są belka, pola napisów i karty (ciemne piksele -> czysty granat), pasek postępu, @padel_newspl i „FOT. PREMIER PADEL” rysowane od nowa.
+- Kontrola: dźwięk identyczny (cmp ścieżki audio) + maska tekstu napisów/kart/belki zgodna z oryginałem w każdej klatce co 0,1 s; porownaj_ocr.py się tu nie nadaje (czyta tło zdjęć).
+- 4.12: D, F, I przerobione; ciek10 („padel z Meksyku”) usunięta całkowicie na prośbę Michała.
