@@ -1,0 +1,141 @@
+[
+ {
+  "type": "news",
+  "file": "2026-12-04_0840_wyniki_1",
+  "etykieta": "Tarragona • czwartek",
+  "tytul": "Rozstawieni *bez wpadek*",
+  "tekst": "Faworyci CUPRA FIP Finals przeszli 1/8 finału: Sanz i Nieto, González i Alonso, Caldera i Goenaga, Osoro i Escacena. Trzy tie-breaki dały Roglanowi i Aragónowi ćwierćfinał. Przesuń po wszystkie wyniki.",
+  "stopka": "FIP FINALS • 1/8 FINAŁU",
+  "zrodlo": "Źródło: elneverazo.com, diaridetarragona.com",
+  "zdjecie": "zdjecia/sanz_1.jpg",
+  "fot": "Premier Padel"
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-04_0840_wyniki_2",
+  "etykieta": "Mężczyźni",
+  "tytul": "Wyniki *panów*",
+  "stopka": "FIP FINALS • 1/8 FINAŁU",
+  "zrodlo": "Źródło: elneverazo.com, diaridetarragona.com",
+  "zdjecie": "zdjecia/ogolne_7.jpg",
+  "fot": "Premier Padel",
+  "mecze": [
+   {
+    "godz": "2:0",
+    "mecz": "SANZ / NIETO",
+    "pod": "6-4 6-0  vs SANS / INSA"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "GONZÁLEZ / ALONSO",
+    "pod": "6-3 6-3  vs PINEDA / FERNÁNDEZ"
+   },
+   {
+    "godz": "2:1",
+    "mecz": "ESBRÍ / BERGAMINI",
+    "pod": "4-6 6-3 7-5  vs MONTIEL / SANTIGOSA"
+   },
+   {
+    "godz": "2:1",
+    "mecz": "ROGLAN / ARAGÓN",
+    "pod": "7-6 6-7 7-6  vs M. GONZÁLEZ / D. GARCÍA"
+   }
+  ]
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-04_0840_wyniki_3",
+  "etykieta": "Mężczyźni",
+  "tytul": "Wyniki *panów*",
+  "stopka": "FIP FINALS • 1/8 FINAŁU",
+  "zrodlo": "Źródło: elneverazo.com, padelmagazine.fr",
+  "zdjecie": "zdjecia/ogolne_8.jpg",
+  "fot": "Premier Padel",
+  "mecze": [
+   {
+    "godz": "2:0",
+    "mecz": "SÁNCHEZ BLASCO / MOURIÑO",
+    "pod": "6-2 6-4  vs ABBATE / J. GARCÍA"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "GEENS / GUICHARD",
+    "pod": "6-3 7-5  vs BARAHONA / PIOTTO"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "HERNÁNDEZ / CASTAÑO",
+    "pod": "6-3 6-4  vs RODRÍGUEZ / P. GARCÍA"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "SINTES / ZAMORA",
+    "pod": "7-6 7-6  vs DOMÍNGUEZ / ORTEGA"
+   }
+  ]
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-04_0840_wyniki_4",
+  "etykieta": "Kobiety",
+  "tytul": "Wyniki *pań*",
+  "stopka": "FIP FINALS • 1/8 FINAŁU",
+  "zrodlo": "Źródło: elneverazo.com, diaridetarragona.com",
+  "zdjecie": "zdjecia/ogolne_k7.jpg",
+  "fot": "Premier Padel",
+  "mecze": [
+   {
+    "godz": "2:0",
+    "mecz": "CALDERA / GOENAGA",
+    "pod": "6-3 7-6  vs VANO / CASTILLÓN"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "OSORO / ESCACENA",
+    "pod": "6-4 6-1  vs SANTOS / NAVARRO"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "SAINZ / MANQUILLO",
+    "pod": "6-2 6-2  vs PORTILLA / VERA"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "VELASCO / EUGENIO",
+    "pod": "6-3 6-1  vs DOMÍNGUEZ / BELLVER"
+   }
+  ]
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-04_0840_wyniki_5",
+  "etykieta": "Kobiety",
+  "tytul": "Wyniki *pań*",
+  "stopka": "FIP FINALS • 1/8 FINAŁU",
+  "zrodlo": "Źródło: elneverazo.com, diaridetarragona.com",
+  "zdjecie": "zdjecia/ogolne_k8.jpg",
+  "fot": "Premier Padel",
+  "mecze": [
+   {
+    "godz": "2:0",
+    "mecz": "IGLESIAS / MONTES",
+    "pod": "6-3 6-3  vs GUIMET / GALLARDO"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "FASSIO / BIDAHORRIA",
+    "pod": "6-2 7-5  vs LÓPEZ / MARTÍNEZ"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "MARCHETTI / BORRERO",
+    "pod": "6-2 7-6  vs A. LÓPEZ / C. FASSIO"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "PÉREZ / LOBO",
+    "pod": "6-2 7-5  vs CASTELLÓ / RODRÍGUEZ"
+   }
+  ]
+ }
+]

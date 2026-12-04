@@ -6,7 +6,7 @@ W polu "tytul" słowa w *gwiazdkach* są podświetlane na limonkowo.
 Pola wspólne: "etykieta" (mała pigułka), "stopka" (pasek na dole, np. "MEXICO MAJOR • FINAŁ"), "zrodlo".
 wynik: "pary": [{"gracz1","gracz2","sety":["6","7(5)"],"kraj1":"ESP","kraj2":"ARG","rozstawienie":"1"}, ...], "zwyciezca": 0
 transfer: "stara": [a,b], "nowa": [a,b], "tekst"
-zapowiedz: "mecze": [{"godz","mecz"}], "turniej"
+zapowiedz: "mecze": [{"godz","mecz", opcjonalnie "pod" (2. linia, mniejsza)}], "turniej"
 cytat: "cytat", "autor", "kontekst"
 story: "tytul", "tekst", opcjonalnie "opcje": [A,B,C] (quiz) i "poprawna": indeks (relacja z rozwiązaniem)
 """
@@ -128,7 +128,7 @@ def transfer(p):
 def zapowiedz(p):
     rows = "".join(f'''<div style="display:flex;gap:28px;align-items:center;padding:20px 28px;border-radius:16px;background:#14294A">
 <div class="h" style="width:150px;font-size:52px;color:{LIME}">{e(m["godz"])}</div>
-<div class="h" style="font-size:44px;color:#FFFFFF;line-height:1.05">{e(m["mecz"])}</div></div>''' for m in p["mecze"])
+<div style="display:flex;flex-direction:column;gap:4px"><div class="h" style="font-size:44px;color:#FFFFFF;line-height:1.05">{e(m["mecz"])}</div>{f'<div class="h" style="font-size:34px;color:#AFC0DA;line-height:1.05">{e(m["pod"])}</div>' if m.get("pod") else ""}</div></div>''' for m in p["mecze"])
     body = f'''<div style="position:absolute;left:64px;right:64px;bottom:136px;display:flex;flex-direction:column;gap:22px">
 {pill(p, "Zapowiedź")}
 <div class="h i" style="font-size:124px;color:#FFFFFF">{hl(p["tytul"])}</div>
