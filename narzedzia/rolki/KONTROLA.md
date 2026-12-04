@@ -49,3 +49,10 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - 3.12 – przegląd całej kolejki (4–9.12), poprawione: ciek6 („I to właśnie Superpibes” – brakowało „I”), ciek10 („wymyślili” zamiast „wymyślono”), ciek8 („nie są to z kosmosu”, „w finałach” zamiast „w Finals”), ciek1 (usunięte dodatkowe „jeszcze” z napisu), ciek2 (wycięty zdublowany fragment „po… rok później” po łączeniu ujęć w 29,5 s + napis „w roku 2022”).
 - Narzędzia: `popraw_napis.py <rolka> <sekunda> "<napis>"` – podmiana jednego napisu nakładką (typ z kartami); `napisy_twarz.py` – arkusz kolejnych napisów z rolek z twarzą do obejrzenia.
 - Uwaga: ASR (whisper small) myli się zwłaszcza na początku okna (dopisuje „I”) – każdą wątpliwość sprawdzaj kilkoma oknami z różnym przesunięciem i profilem energii (10 ms); poprawiaj tylko to, co wychodzi konsekwentnie.
+
+## Tło ze zdjęć w rolkach z kartami (Michał zlecił 4.12)
+- Rolki z kartami na granatowym tle (`ciek*`, `rolka*`) dostają ruchome tło ze zdjęć: `python3 narzedzia/rolki/tlo.py rolki/<plik>.mp4 rolki/v2/<plik>.mp4 zdj1.jpg[:ostre] zdj2.jpg …`.
+  Granat (#091D39) wycinany kluczem koloru, pod spód zdjęcia z powolnym zoomem, granatowym przyciemnieniem i przejściem przy każdej zmianie karty; podpis „FOT. PREMIER PADEL”; dźwięk kopiowany 1:1.
+- Zdjęcia `ogolne_*` zawsze rozmyte (bez `:ostre`). `:ostre` tylko dla zdjęcia zawodnika z pola `kto`, o którym jest dana karta – sprawdź klatki, czy ostre zdjęcie nie stoi pod kartą o kimś innym (np. Coello pod kartą „Tapia i Díaz”).
+- Kontrola po zmianie tła: `python3 narzedzia/rolki/porownaj_ocr.py rolki/<plik>.mp4 rolki/v2/<plik>.mp4` – OCR napisów i kart co 0,5 s w obu wersjach (tylko jasny tekst) musi być zgodny (≥ 85% podobieństwa każdego odczytu); plus obejrzenie klatek. Dźwięk się nie zmienia, więc sprawdz.py daje ten sam wynik co dla oryginału.
+- W kolejce: `"plik": "v2/<plik>.mp4"`, `"plik_stary"` = oryginał (do ewentualnego powrotu).
