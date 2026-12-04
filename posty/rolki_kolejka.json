@@ -182,11 +182,13 @@
  },
  {
   "kiedy": "2026-12-08 15:40",
-  "plik": "twarz_V.mp4",
+  "plik": "zdj/twarz_V.mp4",
   "temat": "Jak to działa: Major, P1, P2, Finals",
   "opis": "Major, P1, P2… o co w tym chodzi?\nMajor to 2000 punktów, P1 – 1000, P2 – 600, a na koniec sezonu Finals z 8 najlepszymi parami. Do rankingu liczy się 22 najlepszych wyników z 12 miesięcy.\nKtóry turniej chciałbyś zobaczyć na żywo?\n#padel #padelpolska #padelnews #premierpadel #historiapadla #padellife #premierpadelfinals #ranking",
-  "okladka": "okladki/twarz_V2.jpg",
-  "sprawdzona": "2026-12-04"
+  "okladka": "okladki/twarz_V3.jpg",
+  "sprawdzona": "2026-12-04",
+  "plik_stary": "twarz_V.mp4",
+  "tlo_zdj": "rolki/zdj/plan_V.json"
  },
  {
   "kiedy": "2026-12-08 18:40",
