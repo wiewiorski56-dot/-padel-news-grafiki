@@ -36,3 +36,5 @@
 | 2026-12-04 | 14:45 | tiktok prywatnie | twarz_A.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
 | 2026-12-04 | 16:45 | 16:40 | Sezon 2027: zmiany Premier Padel/FIP (21 turniejów w rankingu, więcej pkt za pierwsze rundy, czołówka poza FIP Gold/Silver/Bronze) – źródło premierpadel.com 10.06.2026; plotek transferowych na 2027 nie dało się potwierdzić (karuzela 2 slajdy; ogolne_30 + ogolne_26) | 17910222195424710 |
 | 2026-12-04 | 16:45 | 16:40 relacja | Rozwiązanie quizu (odp. B: 44 tytuły Ari/Paula) | 18035521535681658 |
+| 2026-12-04 | 20:43 | 20:40 | Zapowiedź jutra: półfinały CUPRA FIP Finals Tarragona (sob od 12:00, 4 mecze; pewny SF Sánchez Blasco/Mouriño vs M. González/E. Alonso; ndz finały od 12:00). Pozostałych 6 wyników QF nie dało się potwierdzić – bez par (ogolne_13) | 18122354045096316 |
+| 2026-12-04 | 20:43 | 20:40 relacja | Pytanie dnia: Víbora czy bandeja? (ogolne_6) | 18202152289386540 |
