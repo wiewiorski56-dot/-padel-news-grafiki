@@ -61,3 +61,9 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - `python3 narzedzia/rolki/twarz_zdjecia.py rolki/twarz_X.mp4 rolki/zdj/twarz_X.mp4 rolki/zdj/plan_X.json` – głos bez zmian, zamiast obrazu z kamery zdjęcia (plan: od której sekundy które zdjęcie, `poz` = środek kadru, `ciemnosc`). Z oryginału przenoszone są belka, pola napisów i karty (ciemne piksele -> czysty granat), pasek postępu, @padel_newspl i „FOT. PREMIER PADEL” rysowane od nowa.
 - Kontrola: dźwięk identyczny (cmp ścieżki audio) + maska tekstu napisów/kart/belki zgodna z oryginałem w każdej klatce co 0,1 s; porownaj_ocr.py się tu nie nadaje (czyta tło zdjęć).
 - 4.12: D, F, I przerobione; ciek10 („padel z Meksyku”) usunięta całkowicie na prośbę Michała.
+
+## Słowa-komendy Michała w nagraniach (Michał wyjaśnił 4.12)
+- ZOSTAW (dobre ujęcie, nie wchodzi do rolki): „Dobre”, „Dobra”, „OK”, „Tak”, „Idziemy dalej”, „Kolejny”, „Zostaw”, „Git”.
+- WYTNIJ (złe ujęcie / koniec): „Wytnij”, „Usuń”, „Stop”, „Jeszcze raz”, „Wyjdź”, „No i tyle” (= zakończenie, cięcie).
+- Same komendy nigdy nie trafiają do rolki.
+- Każde NOWE słowo, które może być komendą (a nie ma go na liście) – zawsze zapytaj Michała przed montażem, nie zgaduj.
