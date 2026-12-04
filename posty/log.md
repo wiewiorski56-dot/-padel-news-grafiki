@@ -29,3 +29,4 @@
 | 2026-12-03 | 18:48 | tiktok prywatnie | rolka3.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
 | 2026-12-03 | 20:45 | 20:40 | Zapowiedź jutra: ćwierćfinały CUPRA FIP Finals Tarragona (pt od 10:00, 8 meczów; sob półfinały, ndz finały; YouTube FIP). Wyników 1/8 nie potwierdzono – bez par | 17989772706093980 |
 | 2026-12-03 | 20:45 | 20:40 relacja | Pytanie dnia: Kto jest Twoim ulubionym graczem? | 17952333228350719 |
+| 2026-12-04 | 08:45 | 08:40 | Wyniki 1/8 CUPRA FIP Finals Tarragona (czwartek): 8 meczów panów i 8 pań, rozstawieni bez wpadek, Roglan/Aragón po 3 tie-breakach (karuzela 5 slajdów; sanz_1 + ogolne_7/8/k7/k8) | 18353550085265551 |
