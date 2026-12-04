@@ -32,3 +32,5 @@
 | 2026-12-04 | 08:45 | 08:40 | Wyniki 1/8 CUPRA FIP Finals Tarragona (czwartek): 8 meczów panów i 8 pań, rozstawieni bez wpadek, Roglan/Aragón po 3 tie-breakach (karuzela 5 slajdów; sanz_1 + ogolne_7/8/k7/k8) | 18353550085265551 |
 | 2026-12-04 | 12:43 | 12:40 | Ciekawostka dnia: Coello/Tapia 27 finałów z rzędu, serię przerwali Leal/Guerrero 7-5 7-5 w SF Pretoria P1 (zdjęcie coello_3) | 18134129354490365 |
 | 2026-12-04 | 12:43 | 12:40 relacja | Quiz (rekordy): ile tytułów razem Ari Sánchez i Paula Josemaría? (rozwiązanie o 16:40: grafiki/2026-12-04_1640_quiz_odp.jpg, odp. B 44) | 17867848911693867 |
+| 2026-12-04 | 14:45 | rolka | Rolka z twarzą (głos Michała): Finals Barcelona – co musisz wiedzieć (twarz_A.mp4; zaległa z 3.12 14:40; sprawdz.py – flagi tylko OCR/ASR) | 18183284146447612 |
+| 2026-12-04 | 14:45 | tiktok prywatnie | twarz_A.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
