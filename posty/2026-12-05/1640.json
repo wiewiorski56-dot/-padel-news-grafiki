@@ -1,0 +1,15 @@
+[
+ {"type":"news","file":"2026-12-05_1640_sylwetka_1","etykieta":"Sylwetka tygodnia","tytul":"Leo *Augsburger*","tekst":"22-letni Argentyńczyk z Posadas, 1,90 m wzrostu, gra po lewej stronie kortu. Ze szkoły odszedł w wieku 14 lat, żeby postawić wszystko na padel. Dziś tworzy parę z Juanem Lebrónem.","stopka":"SYLWETKA GRACZA • 2026","zrodlo":"padel-magazine.co.uk, padelspeak.com","zdjecie":"zdjecia/augsburger_3.jpg","fot":"Premier Padel"},
+ {"type":"zapowiedz","file":"2026-12-05_1640_sylwetka_2","etykieta":"Karta zawodnika","tytul":"Augsburger *w liczbach*","stopka":"SYLWETKA GRACZA • 2026","zrodlo":"padelspeak.com (ranking 23.11.2026)","zdjecie":"zdjecia/augsburger_1.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"ur.","mecz":"11.08.2004","pod":"Posadas, Misiones (ARG)"},
+  {"godz":"190","mecz":"CM WZROSTU","pod":"lewa strona kortu"},
+  {"godz":"nr 6","mecz":"RANKING FIP","pod":"8483 pkt"},
+  {"godz":"2024","mecz":"MISTRZ ŚWIATA","pod":"z reprezentacją Argentyny"}
+ ]},
+ {"type":"zapowiedz","file":"2026-12-05_1640_sylwetka_3","etykieta":"Sezon 2026","tytul":"Dwa tytuły *z Lebrónem*","stopka":"PREMIER PADEL • 2026","zrodlo":"padelfip.com, infobae.com, wikipedia","zdjecie":"zdjecia/augsburger_lebron_dubaj.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"🏆","mecz":"BRUKSELA P2","pod":"2-6 6-3 6-3 vs TAPIA / COELLO"},
+  {"godz":"🏆","mecz":"DUBAJ P1","pod":"7-6 5-7 6-3 vs LIBAAK / ALFONSO"},
+  {"godz":"F","mecz":"CANCÚN P2","pod":"finał przegrany z Tapią / Coello"},
+  {"godz":"F","mecz":"MÁLAGA P1","pod":"finał przegrany z Tapią / Coello"}
+ ]}
+]
