@@ -1,0 +1,13 @@
+[
+ {"type":"zapowiedz","file":"2026-12-05_2040_finaly_panowie","etykieta":"Tarragona • niedziela 6.12","tytul":"Jutro *finały*","stopka":"FIP FINALS • TARRAGONA","zrodlo":"Źródło: studypadel.com, padelmagazine.fr","zdjecie":"zdjecia/ogolne_24.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"FINAŁ","mecz":"MOURIÑO / SÁNCHEZ BLASCO","pod":"vs ESBRÍ / BERGAMINI"},
+  {"godz":"SF","mecz":"MOURIÑO / SÁNCHEZ BLASCO","pod":"4-6 6-2 6-4 z M. GONZÁLEZ / E. ALONSO"},
+  {"godz":"SF","mecz":"ESBRÍ / BERGAMINI","pod":"6-4 4-6 6-2 z ARAGÓN / ROGLAN"},
+  {"godz":"NDZ","mecz":"PO FINALE PAŃ","pod":"transmisja: YouTube FIP"}]},
+ {"type":"zapowiedz","file":"2026-12-05_2040_finaly_panie","etykieta":"Tarragona • niedziela 6.12","tytul":"Finał *pań*","stopka":"FIP FINALS • TARRAGONA","zrodlo":"Źródło: studypadel.com, actu-padel.com","zdjecie":"zdjecia/ogolne_k18.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"FINAŁ","mecz":"CALDERA / GOENAGA","pod":"vs VELASCO / EUGENIO"},
+  {"godz":"SF","mecz":"CALDERA / GOENAGA","pod":"6-2 6-1 z FASSIO / BIDAHORRIA"},
+  {"godz":"SF","mecz":"VELASCO / EUGENIO","pod":"7-6 6-4 z IGLESIAS / MONTES"},
+  {"godz":"12:00","mecz":"NIEDZIELA 6.12","pod":"otwiera dzień finałów"}]},
+ {"type":"story","file":"2026-12-05_2040_story_pytanie","etykieta":"Pytanie dnia","tytul":"Gdzie wymyślono *padel*?","tekst":"Wiesz, w jakim kraju i mieście narodził się padel? Odpowiedz w wiadomości","zdjecie":"zdjecia/ogolne_10.jpg","fot":"Premier Padel"}
+]
