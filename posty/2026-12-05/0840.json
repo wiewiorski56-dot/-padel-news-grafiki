@@ -1,0 +1,109 @@
+[
+ {
+  "type": "news",
+  "file": "2026-12-05_0840_qf_1",
+  "etykieta": "Tarragona • piątek",
+  "tytul": "Sanz i Nieto *za burtą!*",
+  "tekst": "Roglan i Aragón wyrzucili z CUPRA FIP Finals rozstawionych z jedynką Jona Sanza i Cokiego Nieto – 6-4, 6-4. W półfinałach pań grają m.in. Caldera i Goenaga. Przesuń po wszystkie wyniki.",
+  "stopka": "FIP FINALS • ĆWIERĆFINAŁY",
+  "zrodlo": "Źródło: elneverazo.com, analistaspadel.com",
+  "zdjecie": "zdjecia/ogolne_k11.jpg",
+  "fot": "Premier Padel"
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-05_0840_qf_2",
+  "etykieta": "Mężczyźni",
+  "tytul": "Ćwierćfinały *panów*",
+  "stopka": "FIP FINALS • ĆWIERĆFINAŁY",
+  "zrodlo": "Źródło: elneverazo.com, analistaspadel.com",
+  "zdjecie": "zdjecia/ogolne_14.jpg",
+  "fot": "Premier Padel",
+  "mecze": [
+   {
+    "godz": "2:0",
+    "mecz": "ROGLAN / ARAGÓN",
+    "pod": "6-4 6-4  vs SANZ / NIETO (1)"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "ESBRÍ / BERGAMINI (3)",
+    "pod": "7-6 6-3  vs SINTES / ZAMORA"
+   },
+   {
+    "godz": "2:1",
+    "mecz": "GONZÁLEZ / ALONSO (2)",
+    "pod": "4-6 6-2 6-2  vs GEENS / GUICHARD"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "SÁNCHEZ BLASCO / MOURIÑO",
+    "pod": "6-2 6-1  vs HERNÁNDEZ / CASTAÑO"
+   }
+  ]
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-05_0840_qf_3",
+  "etykieta": "Kobiety",
+  "tytul": "Ćwierćfinały *pań*",
+  "stopka": "FIP FINALS • ĆWIERĆFINAŁY",
+  "zrodlo": "Źródło: elneverazo.com, analistaspadel.com",
+  "zdjecie": "zdjecia/ogolne_k9.jpg",
+  "fot": "Premier Padel",
+  "mecze": [
+   {
+    "godz": "2:1",
+    "mecz": "CALDERA / GOENAGA (1)",
+    "pod": "4-6 6-3 6-2  vs PÉREZ / LOBO"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "FASSIO / BIDAHORRIA",
+    "pod": "6-3 6-3  vs OSORO / ESCACENA"
+   },
+   {
+    "godz": "2:0",
+    "mecz": "VELASCO / EUGENIO",
+    "pod": "6-0 6-3  vs SAINZ / MANQUILLO"
+   },
+   {
+    "godz": "2:1",
+    "mecz": "IGLESIAS / MONTES",
+    "pod": "6-1 5-7 6-3  vs BORRERO / MARCHETTI"
+   }
+  ]
+ },
+ {
+  "type": "zapowiedz",
+  "file": "2026-12-05_0840_qf_4",
+  "etykieta": "Dziś • sobota 5.12",
+  "tytul": "Dziś *półfinały*",
+  "stopka": "FIP FINALS • PÓŁFINAŁY",
+  "zrodlo": "Źródło: elneverazo.com",
+  "zdjecie": "zdjecia/ogolne_28.jpg",
+  "fot": "Premier Padel",
+  "mecze": [
+   {
+    "godz": "SF",
+    "mecz": "ROGLAN / ARAGÓN",
+    "pod": "vs ESBRÍ / BERGAMINI"
+   },
+   {
+    "godz": "SF",
+    "mecz": "GONZÁLEZ / ALONSO",
+    "pod": "vs SÁNCHEZ BLASCO / MOURIÑO"
+   },
+   {
+    "godz": "SF",
+    "mecz": "FASSIO / BIDAHORRIA",
+    "pod": "vs CALDERA / GOENAGA"
+   },
+   {
+    "godz": "SF",
+    "mecz": "VELASCO / EUGENIO",
+    "pod": "vs IGLESIAS / MONTES"
+   }
+  ]
+ }
+]
