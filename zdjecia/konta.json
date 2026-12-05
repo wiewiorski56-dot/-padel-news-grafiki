@@ -1,0 +1,5 @@
+{
+  "_opis": "Zweryfikowane konta Instagram do oznaczania (user_tags). Dopisuj tylko z potwierdzonym źródłem (oficjalny profil, osadzony post IG w artykule padelfip/premierpadel/Padel Addict).",
+  "Premier Padel": {"login": "premierpadel", "zrodlo": "oficjalne konto organizatora"},
+  "Jon Sanz": {"login": "jonsanzz", "zrodlo": "osadzone posty IG w artykułach padeladdict.com (2023, 2026)"}
+}
