@@ -67,3 +67,6 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - WYTNIJ (złe ujęcie / koniec): „Wytnij”, „Usuń”, „Stop”, „Jeszcze raz”, „Wyjdź”, „No i tyle” (= zakończenie, cięcie).
 - Same komendy nigdy nie trafiają do rolki.
 - Każde NOWE słowo, które może być komendą (a nie ma go na liście) – zawsze zapytaj Michała przed montażem, nie zgaduj.
+
+## Muzyka (Michał zlecił 5.12)
+- Każda rolka, która idzie na profil, MUSI mieć podkład muzyczny pod głosem (sam głos to za mało). Rolki z twarzą: `finish.py` (music_vol 0.16). Gotowe MP4 bez muzyki: `python3 /home/claude/rolki/add_music.py wej.mp4 wyj.mp4` (bed.wav z duckingiem pod głos).
