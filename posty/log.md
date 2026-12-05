@@ -42,3 +42,5 @@
 | 2026-12-05 | 11:43 | rolka | Rolka z twarzą (głos Michała): Sezon 2026 – Coello i Tapia, sezon rekordów (twarz_sez01.mp4; sprawdz.py – flagi tylko OCR/ASR) | 18135700364496516 |
 | 2026-12-05 | 11:43 | tiktok prywatnie | twarz_sez01.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
 | 2026-12-05 | 11:43 | youtube prywatnie | twarz_sez01.mp4 → YouTube (prywatnie) | SX0eCfoj9is |
+| 2026-12-05 | 12:45 | 12:40 | Statystyka dnia: 7:7 – González/Josemaría (Mexico Major, 6-4 6-3 z Calvo/Fernández) zrównały się z Triay/Brea na 7 tytułów w sezonie (premierpadel.com; ogolne_k10) | 18357040645287900 |
+| 2026-12-05 | 12:45 | 12:40 relacja | Quiz (sezon): która to edycja Premier Padel Finals? (rozwiązanie o 16:40: grafiki/2026-12-05_1640_quiz_odp.jpg, odp. C trzecia; padelfip.com) | 17941319607408674 |
