@@ -44,3 +44,5 @@
 | 2026-12-05 | 11:43 | youtube prywatnie | twarz_sez01.mp4 → YouTube (prywatnie) | SX0eCfoj9is |
 | 2026-12-05 | 12:45 | 12:40 | Statystyka dnia: 7:7 – González/Josemaría (Mexico Major, 6-4 6-3 z Calvo/Fernández) zrównały się z Triay/Brea na 7 tytułów w sezonie (premierpadel.com; ogolne_k10) | 18357040645287900 |
 | 2026-12-05 | 12:45 | 12:40 relacja | Quiz (sezon): która to edycja Premier Padel Finals? (rozwiązanie o 16:40: grafiki/2026-12-05_1640_quiz_odp.jpg, odp. C trzecia; padelfip.com) | 17941319607408674 |
+| 2026-12-05 | 16:44 | 16:40 | Sylwetka tygodnia: Leo Augsburger (ur. 11.08.2004 Posadas, 1,90 m, lewa strona, nr 6 FIP; 2026 z Lebrónem: Brussels P2 i Dubai P1, finały Cancún i Málaga) – karuzela 3 slajdy (augsburger_3, augsburger_1, augsburger_lebron_dubaj) | 18023008232959726 |
+| 2026-12-05 | 16:44 | 16:40 relacja | Rozwiązanie quizu (odp. C: trzecia edycja Premier Padel Finals) | 18119960153605376 |
