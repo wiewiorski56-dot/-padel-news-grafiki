@@ -46,3 +46,5 @@
 | 2026-12-05 | 12:45 | 12:40 relacja | Quiz (sezon): która to edycja Premier Padel Finals? (rozwiązanie o 16:40: grafiki/2026-12-05_1640_quiz_odp.jpg, odp. C trzecia; padelfip.com) | 17941319607408674 |
 | 2026-12-05 | 16:44 | 16:40 | Sylwetka tygodnia: Leo Augsburger (ur. 11.08.2004 Posadas, 1,90 m, lewa strona, nr 6 FIP; 2026 z Lebrónem: Brussels P2 i Dubai P1, finały Cancún i Málaga) – karuzela 3 slajdy (augsburger_3, augsburger_1, augsburger_lebron_dubaj) | 18023008232959726 |
 | 2026-12-05 | 16:44 | 16:40 relacja | Rozwiązanie quizu (odp. C: trzecia edycja Premier Padel Finals) | 18119960153605376 |
+| 2026-12-05 | 20:44 | 20:40 | Zapowiedź finałów CUPRA FIP Finals Tarragona (ndz 6.12 od 12:00): panowie Mouriño/Sánchez Blasco vs Esbrí/Bergamini, panie Caldera/Goenaga vs Velasco/Eugenio + wyniki SF (studypadel.com, padelmagazine.fr, actu-padel.com) – karuzela 2 slajdy (ogolne_24, ogolne_k18) | 18151333291565877 |
+| 2026-12-05 | 20:44 | 20:40 relacja | Pytanie dnia: Gdzie wymyślono padel? (ogolne_10) | 18008312844008465 |
