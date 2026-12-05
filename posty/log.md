@@ -39,3 +39,7 @@
 | 2026-12-04 | 20:43 | 20:40 | Zapowiedź jutra: półfinały CUPRA FIP Finals Tarragona (sob od 12:00, 4 mecze; pewny SF Sánchez Blasco/Mouriño vs M. González/E. Alonso; ndz finały od 12:00). Pozostałych 6 wyników QF nie dało się potwierdzić – bez par (ogolne_13) | 18122354045096316 |
 | 2026-12-04 | 20:43 | 20:40 relacja | Pytanie dnia: Víbora czy bandeja? (ogolne_6) | 18202152289386540 |
 | 2026-12-05 | 08:44 | 08:40 | Wyniki ćwierćfinałów CUPRA FIP Finals Tarragona: Roglan/Aragón eliminują Sanza/Nieto 6-4 6-4; komplet QF panów i pań + dzisiejsze półfinały (karuzela 4 slajdy; ogolne_k11/14/k9/28) | 18131615174486560 |
+
+| 2026-12-05 | 11:43 | rolka | Rolka z twarzą (głos Michała): Sezon 2026 – Coello i Tapia, sezon rekordów (twarz_sez01.mp4; sprawdz.py – flagi tylko OCR/ASR) | 18135700364496516 |
+| 2026-12-05 | 11:43 | tiktok prywatnie | twarz_sez01.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
+| 2026-12-05 | 11:43 | youtube prywatnie | twarz_sez01.mp4 → YouTube (prywatnie) | SX0eCfoj9is |
