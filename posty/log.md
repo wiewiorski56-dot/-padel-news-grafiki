@@ -53,3 +53,5 @@
 | 2026-12-06 | 11:44 | rolka | Rolka z twarzą (głos Michała): Sezon 2026 – Galán i Chingotto, wieczni rywale (twarz_sez02.mp4, okładka okladki/sez02.jpg, oznaczenie @premierpadel; sprawdz.py – brak flag „!!”, różnice tylko OCR/ASR); nowe konto 17841435865691733 | 17919693816493588 |
 | 2026-12-06 | 11:44 | tiktok prywatnie | twarz_sez02.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
 | 2026-12-06 | 11:44 | youtube prywatnie | twarz_sez02.mp4 → YouTube (prywatnie) | x8u-PnERsmE |
+| 2026-12-06 | 12:45 | 12:40 | Finały FIP w liczbach: CUPRA FIP Finals Tarragona – 90 tys. € puli, 16 par w drabince (15 + dzika karta), 225 pkt dla mistrzów (135 finaliści, 70 SF), 4 dni / 2 korty (vibrandopadel.com, studypadel.com; ogolne_34; bez oznaczeń – brak zweryfikowanych kont) | 17959875087268346 |
+| 2026-12-06 | 12:45 | 12:40 relacja | Quiz (przepisy): na jakiej wysokości uderza się piłkę przy serwisie? (rozwiązanie o 16:40: grafiki/2026-12-06_1640_quiz_odp.jpg, odp. B pas lub niżej; przepisy FIP reg. 6) | 18345744844274234 |
