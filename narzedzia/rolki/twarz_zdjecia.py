@@ -143,25 +143,29 @@ def main():
     segs = []
     for k, s in enumerate(plan):
         a = s["od"]; b = plan[k + 1]["od"] if k + 1 < len(plan) else d
-        segs.append((a, b, load_bg(s["zdj"], s.get("poz", 0.5)), s.get("ciemnosc", 0.22)))
+        segs.append((a, b, load_bg(s["zdj"], s.get("poz", 0.5)) if s.get("zdj") else None, s.get("ciemnosc", 0.22)))
     XF = 0.4
-    def bg_at(t):
+    def bg_at(t, orig):
+        """Zwraca (klatka, waga zdjęcia 0–1). Segment z "zdj": null = oryginalne ujęcie twarzy."""
         def render(seg, t):
             a, b, img, dark = seg
+            if img is None:
+                return orig.astype(np.float32), 0.0
             p = (t - a) / max(b - a, 0.1)
             z = 1.0 + 0.10 * p if segs.index(seg) % 2 == 0 else 1.10 - 0.10 * p
             BH, BW = img.shape[:2]
             cw, ch = int(BW / 1.12 * (1.12 / z)), int(BH / 1.12 * (1.12 / z))
             ox, oy = (BW - cw) // 2, (BH - ch) // 2
             fr = cv2.resize(img[oy:oy + ch, ox:ox + cw], (W, H)).astype(np.float32)
-            return fr * (1 - dark) + NAVY * dark
+            return fr * (1 - dark) + NAVY * dark, 1.0
         for k, seg in enumerate(segs):
             if seg[0] <= t < seg[1] or k == len(segs) - 1:
-                f = render(seg, t)
+                f, w = render(seg, t)
                 if k + 1 < len(segs) and t > seg[1] - XF:
                     al = (t - (seg[1] - XF)) / XF
-                    f = f * (1 - al) + render(segs[k + 1], t) * al
-                return f
+                    f2, w2 = render(segs[k + 1], t)
+                    f = f * (1 - al) + f2 * al; w = w * (1 - al) + w2 * al
+                return f, w
     # górny gradient (czytelność belki) i dolny
     grad = np.ones((H, 1), np.float32) * 0
     ys = np.arange(H)
@@ -169,21 +173,22 @@ def main():
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                             "-i", "-", "-i", src, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
                             "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", "-shortest", out + ".tmp.mp4"], stdin=subprocess.PIPE)
-    topw = np.ones((300, 1), np.float32)
-    topw[235:, 0] = np.linspace(1, 0, 65)
+    topw = np.ones((340, 1), np.float32)
+    topw[235:, 0] = np.linspace(1, 0, 105)
     for k, a in enumerate(frames(src)):
         if k >= n:
             break
         t = k / FPS
-        f = bg_at(t)
-        f = f * (1 - grad[..., None]) + NAVY * grad[..., None]
+        f, wph = bg_at(t, a)
+        g = grad * wph
+        f = f * (1 - g[..., None]) + NAVY * g[..., None]
         # belka: do 235 całość, niżej tylko tekst
-        top = clean(a[:300])
-        r = a[:300].astype(np.float32)
+        top = clean(a[:340])
+        r = a[:340].astype(np.float32)
         txt = np.clip((r.mean(axis=2) - 120) / 80, 0, 1)
         lime = ((r[..., 0] > 150) & (r[..., 1] > 180) & (r[..., 2] < 110)).astype(np.float32)
-        al = np.maximum(topw, np.maximum(txt, lime) * (np.arange(300)[:, None] < 262))
-        f[:300] = top * al[..., None] + f[:300] * (1 - al[..., None])
+        al = np.maximum(topw, np.maximum(txt, lime) * (np.arange(340)[:, None] < 330))
+        f[:340] = top * al[..., None] + f[:340] * (1 - al[..., None])
         # karta
         if cards[k] is not None:
             alpha, img = cards[k]
@@ -203,9 +208,11 @@ def main():
         enc.stdin.write(np.clip(f, 0, 255).astype(np.uint8).tobytes())
     enc.stdin.close(); enc.wait()
     FONT = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+    ph = [(a, b) for (a, b, img, _) in segs if img is not None]
+    en = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in ph) or "0"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".tmp.mp4", "-vf",
-                    f"drawtext=fontfile={FONT}:text='@odkryj_padel':fontsize=30:fontcolor=white@0.9:x=w-tw-42:y=1818,"
-                    f"drawtext=fontfile={FONT}:text='FOT. PREMIER PADEL':fontsize=22:fontcolor=white@0.75:x=44:y=1824",
+                    f"drawtext=fontfile={FONT}:text='@odkryj_padel':fontsize=30:fontcolor=white@0.9:x=w-tw-42:y=1818:enable='{en}',"
+                    f"drawtext=fontfile={FONT}:text='FOT. PREMIER PADEL':fontsize=22:fontcolor=white@0.75:x=44:y=1824:enable='{en}'",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
     subprocess.run(["rm", "-f", out + ".tmp.mp4"])
     print(out, f"{d:.1f}s", "klatki z kartą:", sum(1 for c in cards if c))
