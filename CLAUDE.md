@@ -1,6 +1,6 @@
 # padel_newspl – instrukcja prowadzenia konta
 
-Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: turnieje CUPRA FIP Tour (Bronze, Silver, Gold, Platinum), Premier Padel, wyniki, transfery, zapowiedzi. Właściciel: Michał. Wszystkie teksty po polsku.
+Konto Instagram **odkryj_padel** (Odkryj Padel, dawniej @padel_newspl; od 6.12 na koncie ID 17841435865691733) – światowy padel po polsku: turnieje CUPRA FIP Tour (Bronze, Silver, Gold, Platinum), Premier Padel, wyniki, transfery, zapowiedzi. Właściciel: Michał. Wszystkie teksty po polsku.
 
 ## Narzędzia
 - Grafiki: `python3 narzedzia/make.py <spec.json>` → JPG w `grafiki/`. Typy: `wynik`, `news`, `transfer`, `zapowiedz`, `cytat`, `zwyciezcy` (1080×1350) i `story` (1080×1920). Styl: granat + limonka, wąskie pochylone nagłówki; w `tytul`/`cytat` 1–3 kluczowe słowa w *gwiazdkach* (limonkowe podświetlenie). Nazwiska w wynikach w formie „A. TAPIA”, kraje kodem (ESP, ARG), opcjonalnie rozstawienie i tie-break jako "7(5)". `stopka` = pasek na dole (np. „MEXICO MAJOR • FINAŁ”). Przykłady pól: `narzedzia/przyklady.json`. Wymaga google-chrome i ImageMagick (`convert`).
@@ -8,7 +8,7 @@ Konto Instagram **@padel_newspl** (Padel News) – światowy padel po polsku: tu
 - Specyfikacje postów zapisuj w `posty/RRRR-MM-DD/<slot>.json`.
 - Po wygenerowaniu: commit i push na `main`, potem sprawdź, że link działa:
   `https://raw.githubusercontent.com/wiewiorski56-dot/-padel-news-grafiki/main/grafiki/<plik>.jpg` (kod 200).
-- Publikacja: Windsor.ai (Social Media), connector `instagram`, konto `17841452869390751` (padel_newspl). Akcje: `create_image_post`, `create_carousel_post` (2–10 JPG), `create_story`.
+- Publikacja: Windsor.ai (Social Media), connector `instagram`, konto `17841435865691733` (nowy profil odkryj_padel, od 6.12). UWAGA (Michał zlecił 6.12): stare konto `17841452869390751` (dawne padel_newspl/odkryj_padel, teraz nazwa rakietomat) NIE jest już naszym profilem padlowym – nigdy nic tam nie publikuj ani nie czytaj komentarzy; jeśli prompt zadania podaje stare ID, i tak używaj `17841435865691733`. Akcje: `create_image_post`, `create_carousel_post` (2–10 JPG), `create_story`.
 - Po publikacji dopisz wiersz do `posty/log.md`: data, godzina, slot, temat, media id.
 
 ## Rytm
