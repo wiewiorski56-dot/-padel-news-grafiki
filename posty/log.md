@@ -61,3 +61,5 @@
 | 2026-12-06 | 18:45 | tiktok prywatnie | twarz_sez03.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
 | 2026-12-06 | 18:45 | youtube | twarz_sez03.mp4 – pominięta: limit 1/dzień wykorzystany (twarz_sez02 wrzucona 6.12) | – |
 | 2026-12-06 | 19:50 | rolka (poprawka) | twarz_sez03.mp4 ponownie – poprawiony montaż ("Lebrón" z ujęcia do kamery); poprzednia wersja 18142867243635527 zarchiwizowana przez Michała | 17917024422595620 |
+| 2026-12-06 | 20:44 | 20:40 | Zapowiedź tygodnia: Premier Padel Finals Barcelona 10–13.12 – harmonogram (QF czw 13:00/17:00 i pt 13:00, SF sob 11:00, finały ndz 11:00), ćwierćfinały panów i pań, Salazar w ostatnim sezonie (premierpadel.com, estadiolimpic.barcelona, padeladdict.com, latribuna.hn) – karuzela 4 slajdy (hala_finals2025_1, ogolne_33, coello_tapia_finals2025_1, ogolne_k21; oznaczenie @premierpadel na 1. slajdzie) | 18034135826688003 |
+| 2026-12-06 | 20:44 | 20:40 relacja | Pytanie dnia: Oglądasz Finals? Na kogo stawiasz? (ogolne_15) | 18179155009489563 |
