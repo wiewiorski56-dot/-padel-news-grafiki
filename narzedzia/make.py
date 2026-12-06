@@ -67,7 +67,7 @@ def frame(body, h=1350, top=620, deco=True):
     deco_html = photo_bg(h) if PHOTO.get("src") else (court(top) if deco else "")
     return f'''<div style="position:relative;width:1080px;height:{h}px;background:{NAVY};overflow:hidden">
 {deco_html}
-<div style="position:absolute;left:64px;top:56px;display:flex;align-items:center;gap:14px">{ball(48, "#FFFFFF", NAVY)}<div class="s" style="font-size:32px;color:#FFFFFF">padel_newspl</div></div>
+<div style="position:absolute;left:64px;top:56px;display:flex;align-items:center;gap:14px">{ball(48, "#FFFFFF", NAVY)}<div class="s" style="font-size:32px;color:#FFFFFF">odkryj_padel</div></div>
 {body}</div>'''
 
 def footer(p, default=""):
