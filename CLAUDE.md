@@ -29,6 +29,13 @@ Konto Instagram **odkryj_padel** (Odkryj Padel, dawniej @padel_newspl; od 6.12 n
 - Relacja ze zdjęciem dnia (Michał zlecił 5.12): codziennie 1 relacja ze zdjęciem zawodnika z `zdjecia/` (granat + limonka, podpis „Fot. …”, krótki tekst lub pytanie) z oznaczeniem osób ze zdjęcia; nie powtarzaj zdjęcia częściej niż raz na 2 tygodnie. Po Finals (od 14.12) dodatkowo posty „zdjęcie + pytanie do odbiorców” z tych zdjęć, z oznaczeniami.
 - Powiadomienia i podsumowania dla Michała (Michał zlecił 3.12): NIE informuj go o publikacji postów, karuzel, grafik ani relacji – widzi je sam. Informuj (push) tylko o opublikowanych rolkach z jego głosem lub twarzą (która rolka, media id) oraz o sprawach wymagających jego uwagi (pominięte komentarze, błędy, nieudana publikacja).
 
+## Kierunek rozwoju (Michał ustalił 6.12)
+- Do Finals wykorzystujemy to, co już nagrane. W trakcie Finals (10–13.12) i po nich Michał nagrywa więcej i częściej pokazuje się w rolkach.
+- Rolki z twarzą/głosem Michała mają 3–10× większy zasięg niż grafiki – po Finals przesuwamy proporcje w ich stronę.
+- Pierwsze 2 sekundy każdej rolki = mocny hak (liczba, teza, pytanie), bez wstępu. Przy scenariuszach do nagrań zawsze proponuj Michałowi gotowe pierwsze zdanie.
+- Główny format na nagrania: „to, czego nie ma nikt inny” – perspektywa trenera i fizjoterapeuty (np. co dany zawodnik robi inaczej, urazy okiem fizjo) oraz polski padel (kluby, turnieje, gracze).
+- TikTok i YouTube Shorts: te same rolki, wrzucane prywatnie – Michał publikuje je sam.
+
 ## Zasady (obowiązkowe)
 - Fakty (wyniki, pary, daty, godziny, rankingi, transfery) tylko ze świeżo sprawdzonych źródeł, najlepiej oficjalnych: padelfip.com, premierpadel.com, oficjalne konta. Nigdy nie wymyślaj wyników ani nazwisk. Jeśli nie da się czegoś potwierdzić – wybierz inny temat (ciekawostka, przepisy, historia padla, kalendarz), zamiast zgadywać.
 - Plotki transferowe oznaczaj wyraźnie jako „plotka/nieoficjalnie” i podawaj źródło.
