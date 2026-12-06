@@ -60,3 +60,4 @@
 | 2026-12-06 | 18:45 | rolka | Rolka z twarzą (głos Michała): Sezon 2026 – Lebrón i Augsburger, trzecia siła (twarz_sez03.mp4, okładka okladki/sez03.jpg, oznaczenie @premierpadel; sprawdz.py – flagi „!!” tylko szum OCR przy przejściach kart, klatki sprawdzone: „31 LAT I BYŁY”, „WYGRALI Z GALÁNEM I” zgodne z głosem); konto 17841435865691733 (odkryj_padel) | 18142867243635527 |
 | 2026-12-06 | 18:45 | tiktok prywatnie | twarz_sez03.mp4 – NIE wrzucona: TikTok odmówił (brak uprawnienia do publikacji wideo, trzeba ponownie połączyć konto w Windsor) | – |
 | 2026-12-06 | 18:45 | youtube | twarz_sez03.mp4 – pominięta: limit 1/dzień wykorzystany (twarz_sez02 wrzucona 6.12) | – |
+| 2026-12-06 | 19:50 | rolka (poprawka) | twarz_sez03.mp4 ponownie – poprawiony montaż ("Lebrón" z ujęcia do kamery); poprzednia wersja 18142867243635527 zarchiwizowana przez Michała | 17917024422595620 |
