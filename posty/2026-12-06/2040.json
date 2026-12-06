@@ -1,0 +1,19 @@
+[
+ {"type":"news","file":"2026-12-06_2040_finals_1","etykieta":"Zapowiedź tygodnia","tytul":"Tydzień *Finals*","tekst":"Od czwartku 10.12 Palau Sant Jordi w Barcelonie gości Premier Padel Finals: 8 najlepszych par panów i 8 par pań sezonu. Wszystkie mecze na jednym korcie centralnym.","stopka":"PREMIER PADEL FINALS • 10–13.12","zrodlo":"Źródło: premierpadel.com","zdjecie":"zdjecia/hala_finals2025_1.jpg","fot":"Premier Padel"},
+ {"type":"zapowiedz","file":"2026-12-06_2040_finals_2","etykieta":"Harmonogram","tytul":"Plan *4 dni*","stopka":"FINALS BARCELONA • 10–13.12","zrodlo":"Źródło: estadiolimpic.barcelona","zdjecie":"zdjecia/ogolne_33.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"13:00","mecz":"CZWARTEK 10.12","pod":"ćwierćfinały (sesje 13:00 i 17:00)"},
+  {"godz":"13:00","mecz":"PIĄTEK 11.12","pod":"ćwierćfinały"},
+  {"godz":"11:00","mecz":"SOBOTA 12.12","pod":"półfinały"},
+  {"godz":"11:00","mecz":"NIEDZIELA 13.12","pod":"finały"}]},
+ {"type":"zapowiedz","file":"2026-12-06_2040_finals_3","etykieta":"Mężczyźni","tytul":"Ćwierćfinały *panów*","stopka":"FINALS BARCELONA • 10–11.12","zrodlo":"Źródło: padeladdict.com, latribuna.hn","zdjecie":"zdjecia/coello_tapia_finals2025_1.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"CZW","mecz":"COELLO / TAPIA (1) – NAVARRO / DI NENNO (6)"},
+  {"godz":"CZW","mecz":"STUPACZUK / J. SANZ (4) – GUERRERO / YANGUAS (5)"},
+  {"godz":"PT","mecz":"GALÁN / CHINGOTTO (2) – ALFONSO / LIBAAK (7)"},
+  {"godz":"PT","mecz":"LEBRÓN / AUGSBURGER (3) – ARCE / TELLO (8)"}]},
+ {"type":"zapowiedz","file":"2026-12-06_2040_finals_4","etykieta":"Kobiety","tytul":"Ćwierćfinały *pań*","stopka":"FINALS BARCELONA • 10–11.12","zrodlo":"Źródło: padeladdict.com, latribuna.hn","zdjecie":"zdjecia/ogolne_k21.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"CZW","mecz":"GONZÁLEZ / JOSEMARÍA (1) – ALONSO / GUINART (7)"},
+  {"godz":"CZW","mecz":"TRIAY / SALAZAR (4) – ORTEGA / ARAÚJO (5)"},
+  {"godz":"PT","mecz":"SÁNCHEZ / USTERO (2) – ICARDO / JENSEN (6)"},
+  {"godz":"PT","mecz":"CALVO / FERNÁNDEZ (3) – OSORO / VIRSEDA (8)"}]},
+ {"type":"story","file":"2026-12-06_2040_story_pytanie","etykieta":"Pytanie dnia","tytul":"Oglądasz *Finals*?","tekst":"Będziesz oglądać Premier Padel Finals w Barcelonie (10–13.12)? Na kogo stawiasz? Odpowiedz w wiadomości","zdjecie":"zdjecia/ogolne_15.jpg","fot":"Premier Padel"}
+]
