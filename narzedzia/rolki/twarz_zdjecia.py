@@ -9,7 +9,7 @@ Z oryginału przenoszone są tylko elementy graficzne (wszystkie nieprzezroczyst
 - pole napisu nad limonkową kreską (wykrywane w każdej klatce),
 - karty ze statystykami (prostokąt 44–1035 × 360–1289; tylko w pełni widoczne klatki, przejście dorabiane),
 Ciemne piksele w belce/napisie/karcie są zastępowane czystym granatem (żeby nie prześwitywała twarz).
-Pasek postępu, @padel_newspl i „FOT. PREMIER PADEL” rysowane od nowa. Dźwięk kopiowany 1:1.
+Pasek postępu, @odkryj_padel i „FOT. PREMIER PADEL” rysowane od nowa. Dźwięk kopiowany 1:1.
 """
 import sys, json, subprocess
 import numpy as np, cv2
@@ -204,7 +204,7 @@ def main():
     enc.stdin.close(); enc.wait()
     FONT = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".tmp.mp4", "-vf",
-                    f"drawtext=fontfile={FONT}:text='@padel_newspl':fontsize=30:fontcolor=white@0.9:x=w-tw-42:y=1818,"
+                    f"drawtext=fontfile={FONT}:text='@odkryj_padel':fontsize=30:fontcolor=white@0.9:x=w-tw-42:y=1818,"
                     f"drawtext=fontfile={FONT}:text='FOT. PREMIER PADEL':fontsize=22:fontcolor=white@0.75:x=44:y=1824",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
     subprocess.run(["rm", "-f", out + ".tmp.mp4"])

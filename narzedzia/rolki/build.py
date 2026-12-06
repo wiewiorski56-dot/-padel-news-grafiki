@@ -132,7 +132,7 @@ def card_html(card, cap):
 {sub_html}</div>
 <div style="position:absolute;left:60px;right:60px;top:1230px;height:330px;display:flex;align-items:center;justify-content:center">
 <div class="cap">{html.escape(cap)}</div></div>
-<div style="position:absolute;left:0;right:0;bottom:120px;text-align:center" class="s"><span style="font-size:34px;color:#8FA0BC">@padel_newspl</span></div>'''
+<div style="position:absolute;left:0;right:0;bottom:120px;text-align:center" class="s"><span style="font-size:34px;color:#8FA0BC">@odkryj_padel</span></div>'''
     return M.frame(body, h=1920, top=560)
 
 def render_png(card, cap, out):
