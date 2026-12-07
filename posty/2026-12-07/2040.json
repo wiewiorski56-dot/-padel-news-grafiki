@@ -1,0 +1,10 @@
+[
+ {"type":"news","file":"2026-12-07_2040_tydzien_1","etykieta":"Co przed nami","tytul":"Tydzień *Finals*","tekst":"Od czwartku do niedzieli Palau Sant Jordi zamyka sezon Premier Padel. Bez grup: od razu ćwierćfinały. Plan gier na każdy dzień ogłaszany jest wieczorem dzień wcześniej.","stopka":"FINALS BARCELONA • 10–13.12","zrodlo":"Źródło: premierpadel.com, padelspeak.com","zdjecie":"zdjecia/ogolne_30.jpg","fot":"Premier Padel"},
+ {"type":"zapowiedz","file":"2026-12-07_2040_tydzien_2","etykieta":"Panowie • sobota 12.12","tytul":"Możliwe *półfinały*","stopka":"1 I 2 MOGĄ SIĘ SPOTKAĆ TYLKO W FINALE","zrodlo":"Źródło: padelspeak.com","zdjecie":"zdjecia/galan_lebron_coello_tapia_riyad.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"SF1","mecz":"COELLO/TAPIA albo NAVARRO/DI NENNO","pod":"vs STUPACZUK/SANZ albo GUERRERO/YANGUAS"},
+  {"godz":"SF2","mecz":"LEBRÓN/AUGSBURGER albo ARCE/TELLO","pod":"vs GALÁN/CHINGOTTO albo ALFONSO/LIBAAK"}]},
+ {"type":"zapowiedz","file":"2026-12-07_2040_tydzien_3","etykieta":"Panie • sobota 12.12","tytul":"Możliwe *półfinały*","stopka":"1 I 2 MOGĄ SIĘ SPOTKAĆ TYLKO W FINALE","zrodlo":"Źródło: padelspeak.com","zdjecie":"zdjecia/sanchez_ustero_1.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"SF1","mecz":"JOSEMARÍA/GONZÁLEZ albo ALONSO/GUINART","pod":"vs TRIAY/SALAZAR albo ORTEGA/ARAÚJO"},
+  {"godz":"SF2","mecz":"CALVO/FERNÁNDEZ albo OSORO/VIRSEDA","pod":"vs SÁNCHEZ/USTERO albo ICARDO/JENSEN"}]},
+ {"type":"story","file":"2026-12-07_2040_story_pytanie","etykieta":"Pytanie dnia","tytul":"Kto wygra *Finals*?","tekst":"Kto zostanie mistrzem Finals wśród mężczyzn: Coello/Tapia, Galán/Chingotto, a może ktoś z drugiego szeregu? Odpowiedz w wiadomości","zdjecie":"zdjecia/ogolne_26.jpg","fot":"Premier Padel"}
+]
