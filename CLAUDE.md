@@ -34,6 +34,7 @@ Konto Instagram **odkryj_padel** (Odkryj Padel, dawniej @padel_newspl; od 6.12 n
 - Rolki z twarzą/głosem Michała mają 3–10× większy zasięg niż grafiki – po Finals przesuwamy proporcje w ich stronę.
 - Pierwsze 2 sekundy każdej rolki = mocny hak (liczba, teza, pytanie), bez wstępu. Przy scenariuszach do nagrań zawsze proponuj Michałowi gotowe pierwsze zdanie.
 - Główny format na nagrania: „to, czego nie ma nikt inny” – perspektywa trenera i fizjoterapeuty (np. co dany zawodnik robi inaczej, urazy okiem fizjo) oraz polski padel (kluby, turnieje, gracze).
+- Rolki do nowych odbiorców (Michał zlecił 7.12): każdą rolkę na Instagramie publikuj jako rolkę testową – `create_video_post` z `"trial_params": {"graduation_strategy": "SS_PERFORMANCE"}` (Instagram pokazuje ją najpierw tylko osobom, które nas NIE obserwują, a jeśli dobrze idzie – sam udostępnia obserwującym). Jeśli Instagram odrzuci rolkę testową (np. konto jeszcze nieuprawnione), opublikuj ją normalnie i zanotuj to w `posty/log.md` oraz powiadom Michała. W logu przy rolce dopisz „testowa”. Posty i karuzele docierają do nowych osób przez oznaczenia, współtwórców (`collaborators`) i hashtagi.
 - TikTok i YouTube Shorts: te same rolki, wrzucane prywatnie – Michał publikuje je sam.
 
 ## Zasady (obowiązkowe)
