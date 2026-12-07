@@ -1,0 +1,15 @@
+[
+ {"type":"news","file":"2026-12-07_1640_format_1","etykieta":"Jak działa Finals","tytul":"Tylko *8 par*","tekst":"W Finals grają po 8 par panów i pań – 16 najlepszych zawodników i zawodniczek Race 2026. Bez grup i eliminacji: od razu ćwierćfinały, wszystko na jednym korcie centralnym Palau Sant Jordi.","stopka":"FINALS • 10–13.12","zrodlo":"Źródło: premierpadel.com, padeladdict.com","zdjecie":"zdjecia/finals2025_final_pary_1.jpg","fot":"Premier Padel"},
+ {"type":"zapowiedz","file":"2026-12-07_1640_format_2","etykieta":"Format","tytul":"Puchar *w 4 dni*","stopka":"FINALS • 10–13.12","zrodlo":"Źródło: padeladdict.com, estadiolimpic.barcelona","zdjecie":"zdjecia/ogolne_12.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"CZW","mecz":"ĆWIERĆFINAŁY","pod":"4 mecze, od 13:00"},
+  {"godz":"PT","mecz":"ĆWIERĆFINAŁY","pod":"4 mecze, od 13:00"},
+  {"godz":"SOB","mecz":"PÓŁFINAŁY","pod":"od 11:00"},
+  {"godz":"NDZ","mecz":"MECZE O 3. MIEJSCE I FINAŁY","pod":"od 11:00"}]},
+ {"type":"zapowiedz","file":"2026-12-07_1640_format_3","etykieta":"Ranking FIP","tytul":"Punkty *do zdobycia*","stopka":"FINALS BARCELONA • PUNKTY FIP","zrodlo":"Źródło: padeladdict.com","zdjecie":"zdjecia/ogolne_k12.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"1500","mecz":"MISTRZOWIE"},
+  {"godz":"900","mecz":"FINALIŚCI"},
+  {"godz":"600","mecz":"3. MIEJSCE"},
+  {"godz":"400","mecz":"4. MIEJSCE"},
+  {"godz":"270","mecz":"PORAŻKA W ĆWIERĆFINALE"}]},
+ {"type":"news","file":"2026-12-07_1640_format_4","etykieta":"Stawka","tytul":"Pula *600 tys. €*","tekst":"Tyle według oficjalnych dokumentów turnieju wynosi pula nagród Finals. Dla Ale Salazar to ostatni zawodowy turniej w karierze. Transmisja za darmo w Red Bull TV.","stopka":"PREMIER PADEL FINALS • BARCELONA","zrodlo":"Źródło: padeladdict.com","zdjecie":"zdjecia/coello_tapia_trofeum_finals2025.jpg","fot":"Premier Padel"}
+]
