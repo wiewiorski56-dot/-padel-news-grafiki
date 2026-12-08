@@ -1,0 +1,14 @@
+[
+ {"type":"news","file":"2026-12-08_0840_drabinka_1","etykieta":"Finals Barcelona • 10–13.12","tytul":"Kto z kim i *o której*","tekst":"Znamy kolejność ćwierćfinałów Finals w Palau Sant Jordi. W czwartek otwierają Josemaría i González, wieczorem Coello i Tapia. W piątek na koniec Galán i Chingotto.","stopka":"GODZINY CZASU POLSKIEGO","zrodlo":"Źródło: padeladdict.com, padelstar.es","zdjecie":"zdjecia/tapia_coello_1.jpg","fot":"Premier Padel"},
+ {"type":"zapowiedz","file":"2026-12-08_0840_drabinka_2","etykieta":"Czwartek 10.12","tytul":"Dzień *1*: ćwierćfinały","stopka":"CZWARTKOWI ZWYCIĘZCY GRAJĄ W SF","zrodlo":"Źródło: padeladdict.com, padelstar.es","zdjecie":"zdjecia/stupaczuk_sanz_1.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"13:00","mecz":"JOSEMARÍA / GONZÁLEZ (1) – ALONSO / GUINART","pod":"panie"},
+  {"godz":"PO NIM","mecz":"STUPACZUK / J. SANZ (4) – GUERRERO / YANGUAS","pod":"panowie"},
+  {"godz":"17:00","mecz":"TRIAY / SALAZAR (4) – ORTEGA / ARAÚJO","pod":"panie • nie wcześniej niż 17:00"},
+  {"godz":"PO NIM","mecz":"COELLO / TAPIA (1) – NAVARRO / DI NENNO","pod":"panowie"}]},
+ {"type":"zapowiedz","file":"2026-12-08_0840_drabinka_3","etykieta":"Piątek 11.12","tytul":"Dzień *2*: ćwierćfinały","stopka":"PIĄTKOWI ZWYCIĘZCY GRAJĄ W SF","zrodlo":"Źródło: padeladdict.com, padelstar.es","zdjecie":"zdjecia/galan_chingotto_2.jpg","fot":"Premier Padel","mecze":[
+  {"godz":"13:00","mecz":"SÁNCHEZ / USTERO (2) – ICARDO / JENSEN","pod":"panie"},
+  {"godz":"PO NIM","mecz":"LEBRÓN / AUGSBURGER (3) – ARCE / TELLO","pod":"panowie"},
+  {"godz":"17:00","mecz":"CALVO / FERNÁNDEZ (3) – OSORO / VIRSEDA","pod":"panie • nie wcześniej niż 17:00"},
+  {"godz":"PO NIM","mecz":"GALÁN / CHINGOTTO (2) – ALFONSO / LIBAAK","pod":"panowie"}]},
+ {"type":"story","file":"2026-12-08_0840_story_zdjecie","etykieta":"Zdjęcie dnia","tytul":"Paquito i *Di Nenno*","tekst":"W czwartek wieczorem na start Finals trafiają na Coello i Tapię. Dadzą radę numerom 1? Odpowiedz w wiadomości","zdjecie":"zdjecia/navarro_dinenno_1.jpg","fot":"Premier Padel"}
+]
