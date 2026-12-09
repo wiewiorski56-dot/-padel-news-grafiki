@@ -102,3 +102,4 @@
 | 2026-12-08 | 18:43 | youtube | twarz_sez08.mp4 – pominięta: limit 1/dzień wykorzystany (twarz_sez06 wrzucona 8.12) | – |
 | 2026-12-08 | 20:43 | 20:40 | News dnia: Galán wraca na Finals – wyleczył uraz palca prawej dłoni (Mediolan), nie grał od października, zagra z Chingotto, QF pt 11.12 z Alfonso/Libaakiem (flashscore.es, padelhoy.es, padeladdict.com) – grafika news (galan_1; @premierpadel – brak zweryfikowanych kont zawodników); konto 17841435865691733 | 18121903709520299 |
 | 2026-12-08 | 20:43 | 20:40 relacja | Pytanie dnia: Kto wygra Finals wśród kobiet? (ogolne_k15, tekst bez nazwisk – na zdjęciu twarz) | 18081064127768713 |
+| 2026-12-09 | 08:41 | 08:40 relacja | Zdjęcie dnia: Lebrón i Augsburger – w pt 11.12 QF Finals z Arce/Tello (augsburger_lebron_3, Fot. Premier Padel, @premierpadel – brak zweryfikowanych kont zawodników); komentarze: brak nowych | 18191939404418688 |
