@@ -240,7 +240,9 @@
   "tlo_zdj": "4.12: obraz z twarzą zastąpiony zdjęciami Premier Padel (twarz_zdjecia.py, plan rolki/zdj/plan_F.json); dźwięk identyczny z oryginałem; napisy, karty i belka zgodne z oryginałem (maska tekstu IoU ≥ 0,85 w każdej klatce co 0,1 s)",
   "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)",
   "plik_publikacja": "obs/twarz_F.mp4",
-  "uwaga_finals": "10.12 Michał: po jednej rolce Finals dziennie w trakcie Finals (F 10.12, G 11.12, I 12.12); publikacja ręczna przez send_later, wersja z planszą Obserwuj i znakiem @odkryj_padel"
+  "uwaga_finals": "10.12 Michał: po jednej rolce Finals dziennie w trakcie Finals (F 10.12, G 11.12, I 12.12); publikacja ręczna przez send_later, wersja z planszą Obserwuj i znakiem @odkryj_padel",
+  "media_id": "17946242427393404",
+  "opublikowana": "2026-12-10 16:36 (normalnie, nie testowa)"
  },
  {
   "kiedy": "2026-12-17 14:40",
