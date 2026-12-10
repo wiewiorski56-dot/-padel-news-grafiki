@@ -206,16 +206,18 @@
   "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)"
  },
  {
-  "kiedy": "2026-12-14 14:40",
+  "kiedy": "2026-12-11 14:40",
   "plik": "twarz_G.mp4",
   "temat": "Historia Finals 2021–2022: era Galána i Lebróna",
   "opis": "Dwa lata z rzędu ta sama para na szczycie 🏆\n2021 Madryt: Galán i Lebrón 6-4 6-4 z Sanyo i młodziutkim Tapią. 2022 Barcelona: 6-4 6-7 6-2 z Di Nenno i Chingotto.\nNajlepsza para w historii?\nObserwuj @odkryj_padel, żeby nie przegapić 👉\n#padel #padelpolska #padelnews #premierpadel #premierpadelfinals #barcelona #padellife #galan #lebron",
   "sprawdzona": "2026-12-03",
   "okladka": "okladki/twarz_G.jpg",
-  "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)"
+  "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)",
+  "plik_publikacja": "obs/twarz_G.mp4",
+  "uwaga_finals": "10.12 Michał: po jednej rolce Finals dziennie w trakcie Finals (F 10.12, G 11.12, I 12.12); publikacja ręczna przez send_later, wersja z planszą Obserwuj i znakiem @odkryj_padel"
  },
  {
-  "kiedy": "2026-12-15 14:40",
+  "kiedy": "2026-12-12 14:40",
   "plik": "zdj/twarz_I.mp4",
   "temat": "Historia Finals 2025: finał o włos",
   "opis": "Rok temu w finale zabrakło dosłownie kilku piłek.\nCoello i Tapia – Galán i Chingotto 6-7 6-3 7-6, ponad 15 tysięcy kibiców w Palau Sant Jordi. Jutro startują Finals 2026!\nBędzie powtórka? Obstawiajcie w komentarzach!\nObserwuj @odkryj_padel, żeby nie przegapić 👉\n#padel #padelpolska #padelnews #premierpadel #premierpadelfinals #barcelona #padellife #coello #tapia",
@@ -223,10 +225,12 @@
   "okladka": "okladki/twarz_I.jpg",
   "plik_stary": "twarz_I.mp4",
   "tlo_zdj": "4.12: obraz z twarzą zastąpiony zdjęciami Premier Padel (twarz_zdjecia.py, plan rolki/zdj/plan_I.json); dźwięk identyczny z oryginałem; napisy, karty i belka zgodne z oryginałem (maska tekstu IoU ≥ 0,85 w każdej klatce co 0,1 s)",
-  "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)"
+  "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)",
+  "plik_publikacja": "obs/twarz_I.mp4",
+  "uwaga_finals": "10.12 Michał: po jednej rolce Finals dziennie w trakcie Finals (F 10.12, G 11.12, I 12.12); publikacja ręczna przez send_later, wersja z planszą Obserwuj i znakiem @odkryj_padel"
  },
  {
-  "kiedy": "2026-12-16 14:40",
+  "kiedy": "2026-12-10 18:40",
   "plik": "zdj/twarz_F.mp4",
   "temat": "Kto zatrzyma Coello i Tapię?",
   "opis": "Da się ich zatrzymać? Jutro startuje Finals!\nGalán i Chingotto wygrali z nimi 4 finały z rzędu wiosną, Lebrón i Augsburger ograli ich w Brukseli. A w Finals liczy się jeden mecz.\nA Ty kogo obstawiasz?\nObserwuj @odkryj_padel, żeby nie przegapić 👉\n#padel #padelpolska #padelnews #premierpadel #premierpadelfinals #barcelona #padellife",
@@ -234,7 +238,9 @@
   "okladka": "okladki/twarz_F.jpg",
   "plik_stary": "twarz_F.mp4",
   "tlo_zdj": "4.12: obraz z twarzą zastąpiony zdjęciami Premier Padel (twarz_zdjecia.py, plan rolki/zdj/plan_F.json); dźwięk identyczny z oryginałem; napisy, karty i belka zgodne z oryginałem (maska tekstu IoU ≥ 0,85 w każdej klatce co 0,1 s)",
-  "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)"
+  "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)",
+  "plik_publikacja": "obs/twarz_F.mp4",
+  "uwaga_finals": "10.12 Michał: po jednej rolce Finals dziennie w trakcie Finals (F 10.12, G 11.12, I 12.12); publikacja ręczna przez send_later, wersja z planszą Obserwuj i znakiem @odkryj_padel"
  },
  {
   "kiedy": "2026-12-17 14:40",
