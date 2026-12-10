@@ -171,7 +171,7 @@ def main():
     ys = np.arange(H)
     grad[:, 0] = np.clip((380 - ys) / 140, 0, 1) * 0.9 + np.clip((ys - 1700) / 220, 0, 1) * 0.6
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                            "-i", "-", "-i", src, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+                            "-i", "-", "-i", src, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "15",
                             "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", "-shortest", out + ".tmp.mp4"], stdin=subprocess.PIPE)
     topw = np.ones((340, 1), np.float32)
     topw[235:, 0] = np.linspace(1, 0, 105)
@@ -213,7 +213,7 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".tmp.mp4", "-vf",
                     f"drawtext=fontfile={FONT}:text='@odkryj_padel':fontsize=30:fontcolor=white@0.9:x=w-tw-42:y=1818:enable='{en}',"
                     f"drawtext=fontfile={FONT}:text='FOT. PREMIER PADEL':fontsize=22:fontcolor=white@0.75:x=44:y=1824:enable='{en}'",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
     subprocess.run(["rm", "-f", out + ".tmp.mp4"])
     print(out, f"{d:.1f}s", "klatki z kartą:", sum(1 for c in cards if c))
 

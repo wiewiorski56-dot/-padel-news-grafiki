@@ -70,3 +70,7 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 
 ## Muzyka (Michał zlecił 5.12)
 - Każda rolka, która idzie na profil, MUSI mieć podkład muzyczny pod głosem (sam głos to za mało). Rolki z twarzą: `finish.py` (music_vol 0.16). Gotowe MP4 bez muzyki: `python3 /home/claude/rolki/add_music.py wej.mp4 wyj.mp4` (bed.wav z duckingiem pod głos).
+
+## Obraz z kamery Michała – bez zmian (Michał 10.12)
+- NIE zmieniamy kolorów ani jakości nagrań Michała: bez filtra `grade` (krzywe, kontrast, nasycenie, balans) w face_reels.json, bez przybliżeń (`"zoom": [1.0, 1.0]`).
+- Kodowanie wysokiej jakości: części crf 12, pliki pośrednie i końcowe crf 15 (face.py, finish.py, twarz_zdjecia.py, obserwuj.py). Źródło to ~10 Mb/s – rolka nie może wyglądać gorzej niż oryginał.
