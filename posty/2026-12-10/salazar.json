@@ -1,0 +1,25 @@
+[
+ {
+  "type": "news",
+  "file": "2026-12-10_salazar_koniec",
+  "etykieta": "Finals • koniec kariery",
+  "tytul": "Salazar *kończy karierę*",
+  "tekst": "Gemma Triay doznała kontuzji i skreczowała w pierwszym secie z Ortegą i Araújo. Tak zakończyło się 26 sezonów Ale Salazar – czterokrotnej nr 1 świata.",
+  "stopka": "FINALS BARCELONA • ĆWIERĆFINAŁ",
+  "zrodlo": "Źródło: EFE",
+  "zdjecie": "zdjecia/ogolne_k11.jpg",
+  "fot": "Premier Padel",
+  "zdjecie_poz": "0% 30%",
+  "zdjecie_jasnosc": 0.3
+ },
+ {
+  "type": "story",
+  "file": "2026-12-10_story_wynik_qf_salazar",
+  "etykieta": "Finals • ćwierćfinał",
+  "tytul": "Ortega i Araújo *w półfinale*",
+  "tekst": "Krecz Gemmy Triay (kontuzja) w pierwszym secie. To był ostatni mecz w karierze Ale Salazar. W półfinale: Josemaría i González. Źródło: EFE",
+  "zdjecie": "zdjecia/ogolne_k11.jpg",
+  "fot": "Premier Padel",
+  "zdjecie_poz": "0% 30%"
+ }
+]
