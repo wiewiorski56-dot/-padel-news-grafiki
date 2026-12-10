@@ -47,3 +47,5 @@ Konto Instagram **odkryj_padel** (Odkryj Padel, dawniej @padel_newspl; od 6.12 n
 - Cytaty (`cytat`) tylko dosłownie przetłumaczone z wiarygodnego źródła, z podanym autorem i źródłem – nigdy wymyślone.
 - Tekst na grafice krótki: tytuł do ~6 słów, opis do ~3 zdań. Obejrzyj gotowy JPG przed publikacją (czy nic się nie ucina).
 - Finals 10–13.12 Michał prowadzi razem z Claude na bieżąco – automat wtedy nie publikuje.
+- Wyniki na relacji (Michał zlecił 10.12): po KAŻDYM meczu Finals (i kolejnych turniejów) od razu relacja z wynikiem – zawsze, bez wyjątków; sprawdzaj wyniki co ~30–45 min w trakcie sesji meczowych.
+- Podsumowania dnia (Michał zlecił 10.12): Michał nagrywa wieczorem rolkę-podsumowanie dnia Finals; montaż w nocy/rano, publikacja RANO następnego dnia (~9:40, normalnie, nie testowo): 11.12 – czwartek, 12.12 – piątek, 13.12 – sobota (niedziela – 14.12 rano).
