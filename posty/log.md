@@ -129,3 +129,5 @@
 | 2026-12-10 | 16:36 | rolka (normalna – Finals) | Rolka z twarzą (głos Michała): Kto zatrzyma Coello i Tapię? (obs/twarz_F.mp4 – Obserwuj + znak @odkryj_padel; okładka okladki/twarz_F.jpg, @premierpadel; BEZ trial – Michał: rolki Finals na profil); wcześniej niż 18:40, zamiast testowej o Galánie | 17946242427393404 |
 | 2026-12-10 | 16:39 | rolka (normalna – Finals) | Galán – 3 tytuły Finals ponownie, NORMALNIE na profil (Michał: zamiast rolki F; F 17946242427393404 do usunięcia ręcznie w aplikacji – API bez uprawnienia; testowa wersja D 18652436983009379 zostaje) | 18091658663308685 |
 | 2026-12-10 | 17:58 | Finals relacja – wynik | QF mężczyzn: Stupaczuk/Sanz – Guerrero/Yanguas 6-2 6-4 (studypadel.com) – story (stupaczuk_sanz_1, @jonsanzz, @premierpadel) | 18122012156087925 |
+| 2026-12-10 | 20:13 | Finals post | Koniec kariery Ale Salazar: krecz Triay (kontuzja) w 1. secie QF z Ortegą/Araújo; 26 sezonów, 4× nr 1, 52 tytuły WPT (EFE/infobae) – news (ogolne_k11 przyciemnione, @premierpadel) | 17932915527184303 |
+| 2026-12-10 | 20:13 | Finals relacja – wynik | QF kobiet: Ortega/Araújo w SF po kreczu Triay; SF z Josemaría/González (EFE) | 18123901511086062 |
