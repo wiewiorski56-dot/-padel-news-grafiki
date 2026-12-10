@@ -242,7 +242,7 @@
   "plik_publikacja": "obs/twarz_F.mp4",
   "uwaga_finals": "10.12 Michał: po jednej rolce Finals dziennie w trakcie Finals (F 10.12, G 11.12, I 12.12); publikacja ręczna przez send_later, wersja z planszą Obserwuj i znakiem @odkryj_padel",
   "media_id": "17946242427393404",
-  "opublikowana": "2026-12-10 16:36 (normalnie, nie testowa)"
+  "uwaga_usun": "10.12 16:38 Michał: usunąć z profilu (API nie usuwa – Michał ręcznie); do ponownej publikacji później"
  },
  {
   "kiedy": "2026-12-17 14:40",
@@ -256,7 +256,8 @@
   "zaakceptowana": "2026-12-06 (Michał: wszystkie bez akceptacji)",
   "media_id": "18652436983009379",
   "opublikowana": "2026-12-10 15:58",
-  "plik_publikacja": "obs/twarz_D.mp4"
+  "plik_publikacja": "obs/twarz_D.mp4",
+  "media_id_profil": "18091658663308685"
  },
  {
   "kiedy": "2026-12-18 14:40",
