@@ -131,3 +131,4 @@
 | 2026-12-10 | 17:58 | Finals relacja – wynik | QF mężczyzn: Stupaczuk/Sanz – Guerrero/Yanguas 6-2 6-4 (studypadel.com) – story (stupaczuk_sanz_1, @jonsanzz, @premierpadel) | 18122012156087925 |
 | 2026-12-10 | 20:13 | Finals post | Koniec kariery Ale Salazar: krecz Triay (kontuzja) w 1. secie QF z Ortegą/Araújo; 26 sezonów, 4× nr 1, 52 tytuły WPT (EFE/infobae) – news (ogolne_k11 przyciemnione, @premierpadel) | 17932915527184303 |
 | 2026-12-10 | 20:13 | Finals relacja – wynik | QF kobiet: Ortega/Araújo w SF po kreczu Triay; SF z Josemaría/González (EFE) | 18123901511086062 |
+| 2026-12-10 | 20:43 | Finals relacja – wynik | QF: Coello/Tapia – Navarro/Di Nenno 6-1 6-2 (studypadel.com) – story (tapia_coello_1, @premierpadel) | 18086085719711146 |
