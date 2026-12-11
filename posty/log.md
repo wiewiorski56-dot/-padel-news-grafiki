@@ -134,3 +134,4 @@
 | 2026-12-10 | 20:43 | Finals relacja – wynik | QF: Coello/Tapia – Navarro/Di Nenno 6-1 6-2 (studypadel.com) – story (tapia_coello_1, @premierpadel) | 18086085719711146 |
 | 2026-12-11 | 09:41 | rolka 09:40 | Podsumowanie 1. dnia Finals (twarz_pods1.mp4) – testowa MANUAL, przypomnienie o udostępnieniu 10:41 | 18137065753685471 |
 | 2026-12-11 | 12:41 | rolka 12:40 | Niespodzianki Finals (twarz_niesp.mp4) – testowa MANUAL, przypomnienie 13:41 | 17970094809203312 |
+| 2026-12-11 | 14:42 | rolka 14:40 | Era Galána i Lebróna 2021–22 (obs/twarz_G.mp4) – testowa MANUAL, przypomnienie 15:42 | 18139511159507827 |
