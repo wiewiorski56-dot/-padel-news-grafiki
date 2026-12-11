@@ -136,3 +136,4 @@
 | 2026-12-11 | 12:41 | rolka 12:40 | Niespodzianki Finals (twarz_niesp.mp4) – testowa MANUAL, przypomnienie 13:41 | 17970094809203312 |
 | 2026-12-11 | 14:42 | rolka 14:40 | Era Galána i Lebróna 2021–22 (obs/twarz_G.mp4) – testowa MANUAL, przypomnienie 15:42 | 18139511159507827 |
 | 2026-12-11 | 19:00 | Finals relacja – wynik | QF kobiet: Icardo/Jensen – Sánchez/Ustero 6-4 3-6 6-4, 2h27 (EFE/infobae) – story (sanchez_ustero_1, @premierpadel) | 18101198738411249 |
+| 2026-12-11 | 19:38 | Finals relacja – wynik | QF: Lebrón/Augsburger – Arce/Tello 6-4 7-6(3), 1h39 (EFE/infobae) – story (augsburger_lebron_1, @premierpadel) | 18139256893708095 |
