@@ -74,3 +74,8 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 ## Obraz z kamery Michała – bez zmian (Michał 10.12)
 - NIE zmieniamy kolorów ani jakości nagrań Michała: bez filtra `grade` (krzywe, kontrast, nasycenie, balans) w face_reels.json, bez przybliżeń (`"zoom": [1.0, 1.0]`).
 - Kodowanie wysokiej jakości: części crf 12, pliki pośrednie i końcowe crf 15 (face.py, finish.py, twarz_zdjecia.py, obserwuj.py). Źródło to ~10 Mb/s – rolka nie może wyglądać gorzej niż oryginał.
+
+## Podsumowania dnia z twarzą Michała (Michał 11.12)
+- Twarz tylko na początku (hak) i na końcu – resztę zasłaniają zdjęcia zawodników, o których mowa.
+- Napisy dosłownie tak, jak Michał mówi (poprawiamy tylko nazwiska i literówki), inaczej rozjeżdżają się z mową.
+- Więcej plansz z faktami (wyniki, bilanse, rekordy, tytuły, statystyki), każda ze sprawdzonym źródłem.
