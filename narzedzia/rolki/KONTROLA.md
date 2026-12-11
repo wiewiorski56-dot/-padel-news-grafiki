@@ -76,6 +76,6 @@ Michał nagrywa głos (DJI, pliki .mov) według scenariusza, z powtórkami. Obra
 - Kodowanie wysokiej jakości: części crf 12, pliki pośrednie i końcowe crf 15 (face.py, finish.py, twarz_zdjecia.py, obserwuj.py). Źródło to ~10 Mb/s – rolka nie może wyglądać gorzej niż oryginał.
 
 ## Podsumowania dnia z twarzą Michała (Michał 11.12)
-- Twarz tylko na początku (hak) i na końcu – resztę zasłaniają zdjęcia zawodników, o których mowa.
+- Twarz tylko na początku (hak) – resztę zasłaniają zdjęcia zawodników, o których mowa. Końcowe „obserwuj” Michała wycinamy, zamiast niego animowana plansza: narzedzia/rolki/outro.py (zamiast obserwuj.py).
 - Napisy dosłownie tak, jak Michał mówi (poprawiamy tylko nazwiska i literówki), inaczej rozjeżdżają się z mową.
 - Więcej plansz z faktami (wyniki, bilanse, rekordy, tytuły, statystyki), każda ze sprawdzonym źródłem.
