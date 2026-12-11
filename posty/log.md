@@ -138,3 +138,4 @@
 | 2026-12-11 | 19:00 | Finals relacja – wynik | QF kobiet: Icardo/Jensen – Sánchez/Ustero 6-4 3-6 6-4, 2h27 (EFE/infobae) – story (sanchez_ustero_1, @premierpadel) | 18101198738411249 |
 | 2026-12-11 | 19:38 | Finals relacja – wynik | QF: Lebrón/Augsburger – Arce/Tello 6-4 7-6(3), 1h39 (EFE/infobae) – story (augsburger_lebron_1, @premierpadel) | 18139256893708095 |
 | 2026-12-11 | 20:19 | Finals relacja – wynik | QF kobiet: Calvo/Fernández – Osoro/Virseda 6-1 6-0, 1h08; SF z Icardo/Jensen (EFE/infobae) – story (calvo_fernandez_2, @premierpadel) | 17921736297259479 |
+| 2026-12-11 | 21:38 | Finals relacja – wynik | QF: Galán/Chingotto – Alfonso/Libaak 6-0 6-2, ~1h; SF z Lebrón/Augsburger (EFE/infobae) – story (galan_chingotto_1, @premierpadel) | 18122820613995565 |
