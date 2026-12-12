@@ -142,3 +142,4 @@
 | 2026-12-12 | 09:43 | rolka 09:40 | Podsumowanie 2. dnia Finals – piątek (twarz_pods2.mp4, v3) – testowa MANUAL, @premierpadel, przypomnienie o udostępnieniu ~10:43 | 17968055418215607 |
 | 2026-12-12 | 14:36 | Finals relacja – wynik | SF kobiet: Josemaría/González – Ortega/Araújo 7-5 6-1, 1h38, z 1-4 w 1. secie (EFE/infobae) – story (josemaria_gonzalez_1, @premierpadel) | 17909560485355745 |
 | 2026-12-12 | 14:41 | rolka 14:40 | Finał 2025 o włos (obs/twarz_I.mp4) – testowa MANUAL, @premierpadel, opis z półfinałami, przypomnienie ~15:41 | 17942488338128370 |
+| 2026-12-12 | 16:40 | rolka na żywo | Półfinał Coello/Tapia – Stupaczuk/Sanz „Mecz sezonu?” (twarz_sf1.mp4) – NORMALNA (Michał: nie testowa), @premierpadel | 18095169236236965 |
