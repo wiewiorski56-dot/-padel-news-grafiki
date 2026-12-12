@@ -145,3 +145,4 @@
 | 2026-12-12 | 16:40 | rolka na żywo | Półfinał Coello/Tapia – Stupaczuk/Sanz „Mecz sezonu?” (twarz_sf1.mp4) – NORMALNA (Michał: nie testowa), @premierpadel | 18095169236236965 |
 | 2026-12-12 | 17:08 | Finals relacja – wynik | SF: Coello/Tapia – Stupaczuk/Sanz 7-5 3-6 7-5, 2h26, obronili 3 piłki meczowe (EFE/infobae) – story (tapia_coello_1, @premierpadel) | 18389402713234826 |
 | 2026-12-12 | 19:14 | Finals relacja – wynik | SF kobiet: Calvo/Fernández – Icardo/Jensen 6-3 6-3, 1h40; finał z Josemaría/González (EFE/infobae) – story (calvo_fernandez_3, @premierpadel) | 17938739172146334 |
+| 2026-12-12 | 21:55 | Finals relacja – wynik | SF: Lebrón/Augsburger – Galán/Chingotto 4-6 6-4 6-2; finał z Coello/Tapia (El Nacional, MisionesOnline) – story (lebron_augsburger_1, @premierpadel) | 18165165538569986 |
