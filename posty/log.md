@@ -140,3 +140,4 @@
 | 2026-12-11 | 20:19 | Finals relacja – wynik | QF kobiet: Calvo/Fernández – Osoro/Virseda 6-1 6-0, 1h08; SF z Icardo/Jensen (EFE/infobae) – story (calvo_fernandez_2, @premierpadel) | 17921736297259479 |
 | 2026-12-11 | 21:38 | Finals relacja – wynik | QF: Galán/Chingotto – Alfonso/Libaak 6-0 6-2, ~1h; SF z Lebrón/Augsburger (EFE/infobae) – story (galan_chingotto_1, @premierpadel) | 18122820613995565 |
 | 2026-12-12 | 09:43 | rolka 09:40 | Podsumowanie 2. dnia Finals – piątek (twarz_pods2.mp4, v3) – testowa MANUAL, @premierpadel, przypomnienie o udostępnieniu ~10:43 | 17968055418215607 |
+| 2026-12-12 | 14:36 | Finals relacja – wynik | SF kobiet: Josemaría/González – Ortega/Araújo 7-5 6-1, 1h38, z 1-4 w 1. secie (EFE/infobae) – story (josemaria_gonzalez_1, @premierpadel) | 17909560485355745 |
