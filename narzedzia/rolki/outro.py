@@ -15,7 +15,10 @@ LIME, NAVY = "0xD7F205", "0x0E1F3D"
 d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]))
 tmp = tempfile.mkdtemp()
 last = os.path.join(tmp, "last.png")
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.1", "-i", src, "-frames:v", "1", last], check=True)
+for off in (0.1, 0.3, 0.6, 1.0):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0, d - off):.3f}", "-i", src, "-frames:v", "1", last])
+    if os.path.exists(last) and os.path.getsize(last) > 0:
+        break
 
 
 def ease(t0, dur=0.45):  # 0→1 w czasie [t0, t0+dur], wygładzone
