@@ -147,3 +147,4 @@
 | 2026-12-12 | 19:14 | Finals relacja – wynik | SF kobiet: Calvo/Fernández – Icardo/Jensen 6-3 6-3, 1h40; finał z Josemaría/González (EFE/infobae) – story (calvo_fernandez_3, @premierpadel) | 17938739172146334 |
 | 2026-12-12 | 21:55 | Finals relacja – wynik | SF: Lebrón/Augsburger – Galán/Chingotto 4-6 6-4 6-2; finał z Coello/Tapia (El Nacional, MisionesOnline) – story (lebron_augsburger_1, @premierpadel) | 18165165538569986 |
 | 2026-12-13 | 17:00 | rolka na żywo | Pożegnanie Galána z sezonem (twarz_gal3.mp4) – NORMALNA, @premierpadel | 17917467051568762 |
+| 2026-12-13 | 17:08 | rolka na żywo – poprawka | gal3 v2: zdjęcia od początku (v1 17917467051568762 miała na starcie ujęcie pokoju – Michał usuwa w aplikacji) | 18146396089623827 |
