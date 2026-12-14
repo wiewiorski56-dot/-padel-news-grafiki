@@ -17,3 +17,13 @@
 - Co działa: hak = konkretna liczba + zwrot akcji („po 27 finałach z rzędu w końcu odpadli”) i najpopularniejsi zawodnicy (Coello/Tapia, Guerrero). Co nie: haki ogólne („Numer 1 świata, ale to nie był spacer”, „Nowa para, która…”) – ok. 4 s oglądania.
 - Wnioski: 1) jedna mocna rolka robi cały dzień (1 rolka ≈ 100× zasięg grafiki); 2) temat i pierwsze zdanie ważniejsze niż liczba rolek; 3) grafiki służą tylko obecnym obserwującym.
 - Co zmieniamy: na Finals (Michał na żywo) haki z wynikiem/zwrotem akcji w 1. zdaniu („Coello i Tapia przegrali seta…”), rolki z meczów panów top 4 i niespodzianek; po Finals przy pisaniu scenariuszy unikać ogólnych otwarć bez liczby. Propozycja do decyzji Michała (wysłana): po Finals grafiki w feedzie 2 → 1 dziennie (wieczorne wyniki/news), uwolniony czas na rolki.
+
+## 2026-12-14
+- Dane Windsor (media bez cache, profil do 14.12 niepełny). Zasięg profilu: 10.12 – 538, 11.12 – 795, 12.12 – 1200 (+17 obserwujących – rekord dnia), 13.12 – 348, 14.12 – 352 (do wieczora). Obserwujący: 322 (295 w dniu 9.12 → +27 w Finals).
+- Najlepsza rolka Finals: podsumowanie piątku (12.12 09:40, testowa MANUAL), hak „Para nr 2 świata za burtą, a Galán wraca i oddaje tylko dwa gemy” – 983 wyśw., zasięg 850, śr. 19,2 s, przewija 47%. To ona zrobiła rekordowy dzień 12.12.
+- Rolka „Finał Finals” (14.12 10:30, normalna), hak „9 porażek z Coello i Tapią w tym roku… a ten najważniejszy mecz wygrali” – 365 wyśw. w ~10 h, śr. 20,0 s (najdłuższe oglądanie w historii konta), przewija 47%.
+- Średnio: „Mecz sezonu?” SF na żywo (12.12) – 279 wyśw., 11,8 s, 65%; pożegnanie Galána v2 (13.12) – 253 wyśw., 12,1 s, 56%. Słabo: retrospektywa „Finał 2025 o włos” (12.12) – 151 wyśw., 4,3 s, przewija 74%.
+- Grafiki: karuzela mistrzów 14.12 – 37 wyśw., zasięg 13, 2 polubienia (bez zmian: ~10–15 osób). Udostępnienia wszędzie 0, zapisy 0–1.
+- Co działa: 1) hak = liczba + zwrot akcji (oba najlepsze haki dają ~20 s oglądania i <50% przewijających); 2) świeże wyniki/podsumowania dnia > historia sprzed roku; 3) najwięcej obserwujących przyszło w dniu najlepszej rolki – rolka testowa do nieznajomych konwertuje.
+- Co nie: retrospektywy bez stawki „na dziś”, grafiki w feedzie (zasięg ~13), brak udostępnień – w opisach nie prosimy o wysłanie znajomemu.
+- Co zmieniamy od jutra: po Finals nie ma bieżących meczów – rolki z perspektywą trenera/fizjo z liczbą w 1. zdaniu (np. „50 winnerów Augsburgera w finale – co robi inaczej?”), bez wstępów historycznych; w opisach rolek dodać „Wyślij to znajomemu, z którym grasz”; grafiki w feedzie jako pytania do odbiorców (A/B/C), by zbierać komentarze. Propozycję zmiany liczby grafik (2 → 1 dziennie) ponownie do decyzji Michała.
