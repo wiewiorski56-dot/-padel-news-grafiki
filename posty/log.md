@@ -151,3 +151,4 @@
 | 2026-12-13 | 20:40 | Finals relacja – na żywo | Finał: Coello/Tapia wygrywają 2. seta, 1:1, zaraz 3. set (relacja Michała na żywo) – story (tapia_4, @premierpadel) | 18031098146931333 |
 | 2026-12-14 | 08:42 | 08:40 relacja | Zdjęcie dnia: Lebrón i Augsburger mistrzami Finals 2026 (finał 7-5 6-7 7-6 z Coello/Tapią – El Nacional, Padel Addict; lebron_augsburger_4, Fot. Premier Padel, @premierpadel); komentarze: 1 nieobsłużony w pliku, ale już odpowiedział Michał (konto) | 18140587960780661 |
 | 2026-12-14 | 09:12 | Finals relacja – wynik | Finał kobiet: Josemaría/González – Calvo/Fernández 6-4 6-2, 1h37 (EFE) – story (josemaria_gonzalez_1, @premierpadel); finał mężczyzn już w relacji 08:42 | 18655891036047368 |
+| 2026-12-14 | 10:30 | rolka z twarzą | Finał Finals: Lebrón/Augsburger mistrzami (twarz_fin.mp4, crf 17 – limit 100 MB GitHub) – NORMALNA, @premierpadel | 18162774265512698 |
