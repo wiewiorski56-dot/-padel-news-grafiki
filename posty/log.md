@@ -154,3 +154,4 @@
 | 2026-12-14 | 10:30 | rolka z twarzą | Finał Finals: Lebrón/Augsburger mistrzami (twarz_fin.mp4, crf 17 – limit 100 MB GitHub) – NORMALNA, @premierpadel | 18162774265512698 |
 | 2026-12-14 | 12:42 | 12:40 karuzela | Mistrzowie Finals 2026: Lebrón/Augsburger – Coello/Tapia 7-5 6-7 7-6 (Padel Addict, El Nacional) + Josemaría/González – Calvo/Fernández 6-4 6-2 (EFE); zwyciezcy ×2 (augsburger_lebron_3, gonzalez_bea_1), @premierpadel; komentarze: brak nowych (cache Windsor ~4 h) | 18002416716101115 |
 | 2026-12-14 | 12:42 | 12:40 relacja | Quiz (historia Finals): kto wygrał Finals 2025 wśród kobiet? (rozwiązanie o 16:40: grafiki/2026-12-14_1640_quiz_odp.jpg, odp. B González/Fernández – pokonały Brea/Triay; Soccerway/Flashscore) | 17870800464680613 |
+| 2026-12-14 | 16:41 | 16:40 relacja | Rozwiązanie quizu (Finals 2025 kobiet): B González/Fernández (Soccerway/Flashscore); komentarze: brak nowych | 18134842711862078 |
