@@ -160,3 +160,4 @@
 | 2026-12-15 | 08:42 | 08:40 relacja | Zdjęcie dnia: Tello i Arce postraszyli mistrzów (QF Finals: Lebrón/Augsburger – Arce/Tello 6-4 7-6(3), EFE/infobae); pytanie o czarnego konia 2027 (tello_arce_2, Fot. Premier Padel, @premierpadel); komentarze: brak nowych | 17960136681275405 |
 | 2026-12-15 | 12:43 | 12:40 post | Zmiany 2027 (premierpadel.com 10.06.2026): 21 turniejów do rankingu zamiast 22, więcej pkt za wczesne rundy (QF Major 380 zam. 360), top 4 bez FIP Gold; pytanie A/B/C w opisie (ogolne_12, @premierpadel) | 17888000370628994 |
 | 2026-12-15 | 12:43 | 12:40 relacja | Quiz (przepisy): ile metrów ma kort? (rozwiązanie o 16:40: grafiki/2026-12-15_1640_quiz_odp.jpg, odp. B 10 × 20 m – Reglamento FIP); komentarze: brak nowych (cache Windsor ~4 h) | 18422880061095010 |
+| 2026-12-15 | 16:40 | 16:40 relacja | Rozwiązanie quizu (przepisy): B 10 × 20 m (Reglamento FIP); komentarze: brak nowych | 18024189065738867 |
