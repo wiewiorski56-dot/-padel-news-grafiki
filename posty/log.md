@@ -157,3 +157,4 @@
 | 2026-12-14 | 16:41 | 16:40 relacja | Rozwiązanie quizu (Finals 2025 kobiet): B González/Fernández (Soccerway/Flashscore); komentarze: brak nowych | 18134842711862078 |
 | 2026-12-14 | 20:42 | 20:40 post | Pytanie: najlepszy mecz Finals 2026? A SF Coello/Tapia – Stupaczuk/Sanz 7-5 3-6 7-5 (3 obronione MP), B finał 7-5 6-7 7-6, C SF Josemaría/González z 1-4 (EFE, Padel Addict); news na sanz_1, @jonsanzz, @premierpadel | 17887943568529787 |
 | 2026-12-14 | 20:42 | 20:40 relacja | Pytanie dnia: co oglądamy po sezonie? A analizy trenera/fizjo, B polski padel, C historia i rekordy (ogolne_31); komentarze: brak nowych (cache Windsor ~4 h); analiza w posty/analiza.md | 18097493339497135 |
+| 2026-12-15 | 08:42 | 08:40 relacja | Zdjęcie dnia: Tello i Arce postraszyli mistrzów (QF Finals: Lebrón/Augsburger – Arce/Tello 6-4 7-6(3), EFE/infobae); pytanie o czarnego konia 2027 (tello_arce_2, Fot. Premier Padel, @premierpadel); komentarze: brak nowych | 17960136681275405 |
