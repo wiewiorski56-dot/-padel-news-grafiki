@@ -61,13 +61,13 @@ def photo_bg(h):
     return f'''<img src="{e(src)}" style="position:absolute;left:0;top:0;width:1080px;height:{h}px;object-fit:cover;object-position:{e(PHOTO.get("poz","50% 20%"))}">
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,{NAVY}{int((1-op)*255):02X} 0%,{NAVY}{int((1-op*0.6)*255):02X} 38%,{NAVY}EB 62%,{NAVY}F7 100%)"></div>
 <div style="position:absolute;inset:0;background:radial-gradient(120% 60% at 50% 0%,transparent 40%,{NAVY}66 100%)"></div>
-<div class="s" style="position:absolute;right:64px;top:66px;font-size:22px;color:#FFFFFF;opacity:.8;letter-spacing:1px;text-transform:uppercase">Fot. {e(PHOTO.get("fot",""))}</div>'''
+<div class="s" style="position:absolute;right:64px;{'bottom:300px' if h == 1920 else 'top:66px'};font-size:22px;color:#FFFFFF;opacity:.8;letter-spacing:1px;text-transform:uppercase">Fot. {e(PHOTO.get("fot",""))}</div>'''
 
 def frame(body, h=1350, top=620, deco=True):
     deco_html = photo_bg(h) if PHOTO.get("src") else (court(top) if deco else "")
     return f'''<div style="position:relative;width:1080px;height:{h}px;background:{NAVY};overflow:hidden">
 {deco_html}
-<div style="position:absolute;left:64px;top:56px;display:flex;align-items:center;gap:14px">{ball(48, "#FFFFFF", NAVY)}<div class="s" style="font-size:32px;color:#FFFFFF">odkryj_padel</div></div>
+<div style="position:absolute;left:64px;{'bottom:286px' if h == 1920 else 'top:56px'};display:flex;align-items:center;gap:14px">{ball(48, "#FFFFFF", NAVY)}<div class="s" style="font-size:32px;color:#FFFFFF">odkryj_padel</div></div>
 {body}</div>'''
 
 def footer(p, default=""):

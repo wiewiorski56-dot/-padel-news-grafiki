@@ -4,6 +4,7 @@ Konto Instagram **odkryj_padel** (Odkryj Padel, dawniej @padel_newspl; od 6.12 n
 
 ## Narzędzia
 - Grafiki: `python3 narzedzia/make.py <spec.json>` → JPG w `grafiki/`. Typy: `wynik`, `news`, `transfer`, `zapowiedz`, `cytat`, `zwyciezcy` (1080×1350) i `story` (1080×1920). Styl: granat + limonka, wąskie pochylone nagłówki; w `tytul`/`cytat` 1–3 kluczowe słowa w *gwiazdkach* (limonkowe podświetlenie). Nazwiska w wynikach w formie „A. TAPIA”, kraje kodem (ESP, ARG), opcjonalnie rozstawienie i tie-break jako "7(5)". `stopka` = pasek na dole (np. „MEXICO MAJOR • FINAŁ”). Przykłady pól: `narzedzia/przyklady.json`. Wymaga google-chrome i ImageMagick (`convert`).
+- Relacje (story, Michał 15.12 po uwadze odbiorcy): logo „odkryj_padel” i podpis „Fot. …” są na DOLE grafiki (ok. 300 px od dołu), bo u góry zasłania je pasek Instagrama z nazwą profilu. make.py robi to automatycznie dla typu `story` – nie przenoś ich z powrotem na górę.
 - `zwyciezcy` (wielki napis ZWYCIĘZCY, nazwiska zwycięzców na limonkowo, wynik w setach „2 6-2 / 4-6 / 6-3 1”, pokonani) – używaj do mistrzów turniejów i wygranych finałów; pola: `zwyciezcy` [2 nazwiska], `przegrani` [2], `sety` z perspektywy zwycięzców, `stopka`, opcjonalnie `naglowek` (np. „MISTRZOWIE”).
 - Specyfikacje postów zapisuj w `posty/RRRR-MM-DD/<slot>.json`.
 - Po wygenerowaniu: commit i push na `main`, potem sprawdź, że link działa:
