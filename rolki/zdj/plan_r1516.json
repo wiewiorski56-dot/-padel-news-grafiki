@@ -1,0 +1,34 @@
+[
+ {
+  "od": 0,
+  "zdj": null
+ },
+ {
+  "od": 2.3,
+  "zdj": "zdjecia/tapia_3.jpg"
+ },
+ {
+  "od": 4.5,
+  "zdj": "zdjecia/augsburger_3.jpg"
+ },
+ {
+  "od": 13.4,
+  "zdj": "zdjecia/tapia_4.jpg"
+ },
+ {
+  "od": 20.5,
+  "zdj": "zdjecia/lebron_3.jpg"
+ },
+ {
+  "od": 26.9,
+  "zdj": null
+ },
+ {
+  "od": 31.0,
+  "zdj": "zdjecia/lebron_augsburger_3.jpg"
+ },
+ {
+  "od": 36.1,
+  "zdj": null
+ }
+]
