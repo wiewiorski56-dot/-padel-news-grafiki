@@ -161,3 +161,5 @@
 | 2026-12-15 | 12:43 | 12:40 post | Zmiany 2027 (premierpadel.com 10.06.2026): 21 turniejów do rankingu zamiast 22, więcej pkt za wczesne rundy (QF Major 380 zam. 360), top 4 bez FIP Gold; pytanie A/B/C w opisie (ogolne_12, @premierpadel) | 17888000370628994 |
 | 2026-12-15 | 12:43 | 12:40 relacja | Quiz (przepisy): ile metrów ma kort? (rozwiązanie o 16:40: grafiki/2026-12-15_1640_quiz_odp.jpg, odp. B 10 × 20 m – Reglamento FIP); komentarze: brak nowych (cache Windsor ~4 h) | 18422880061095010 |
 | 2026-12-15 | 16:40 | 16:40 relacja | Rozwiązanie quizu (przepisy): B 10 × 20 m (Reglamento FIP); komentarze: brak nowych | 18024189065738867 |
+| 2026-12-15 | 20:42 | 20:40 post | Tello i Arce się rozstają (Padel Addict 9/15.12: Finals ostatnim turniejem; Arce z Lealem w 2027, Tello nieoficjalnie z Campagnolo); pytanie A/B/C w opisie (tello_arce_1, @premierpadel) | 18113497316251490 |
+| 2026-12-15 | 20:42 | 20:40 relacja | Pytanie dnia: która nowa para namiesza w 2027? A Yanguas/Goñi, B Arce/Leal, C Tello/Campagnolo (nieoficjalnie) (Padel Addict; ogolne_29); komentarze: brak nowych (cache Windsor ~4 h); analiza w posty/analiza.md | 18118240919132883 |

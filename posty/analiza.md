@@ -27,3 +27,12 @@
 - Co działa: 1) hak = liczba + zwrot akcji (oba najlepsze haki dają ~20 s oglądania i <50% przewijających); 2) świeże wyniki/podsumowania dnia > historia sprzed roku; 3) najwięcej obserwujących przyszło w dniu najlepszej rolki – rolka testowa do nieznajomych konwertuje.
 - Co nie: retrospektywy bez stawki „na dziś”, grafiki w feedzie (zasięg ~13), brak udostępnień – w opisach nie prosimy o wysłanie znajomemu.
 - Co zmieniamy od jutra: po Finals nie ma bieżących meczów – rolki z perspektywą trenera/fizjo z liczbą w 1. zdaniu (np. „50 winnerów Augsburgera w finale – co robi inaczej?”), bez wstępów historycznych; w opisach rolek dodać „Wyślij to znajomemu, z którym grasz”; grafiki w feedzie jako pytania do odbiorców (A/B/C), by zbierać komentarze. Propozycję zmiany liczby grafik (2 → 1 dziennie) ponownie do decyzji Michała.
+
+## 2026-12-15
+- Dane Windsor (media bez cache, profil 15.12 niepełny). Zasięg profilu: 12.12 – 1200, 13.12 – 348, 14.12 – 509, 15.12 – 134 (do wieczora). Obserwujący: 321 (−1 vs 322 wczoraj); nowi: 14.12 +1, 15.12 0.
+- Rolka „Finał Finals” (14.12, normalna) urosła do 561 wyśw., zasięg 455, śr. 23,3 s (rekord konta), przewija 44,6%, 6 udostępnień (pierwsze udostępnienia w historii), 12 polubień.
+- Pożegnanie Galána v2 (13.12): 258 wyśw., 12,0 s, 57% – bez zmian.
+- Grafiki: 15.12 12:40 „Zmiany 2027” (pytanie A/B/C) – 58 wyśw., zasięg 24, 3 polubienia, 0 komentarzy; 14.12 20:40 „Najlepszy mecz Finals?” – 47 wyśw., zasięg 20, 0 komentarzy; karuzela mistrzów – 62 wyśw., zasięg 19. Pytania A/B/C podniosły zasięg grafik z ~13 do ~20–24, ale nie dały ani jednego komentarza.
+- Co działa: rolka z twarzą o świeżym wyniku z hakiem liczba + zwrot akcji (23 s oglądania, 6 udostępnień); odpowiedź na pytanie „co dalej” (rywalizacja 2027) w końcówce rolki.
+- Co nie: dzień bez rolki = zasięg profilu ~130 (10× mniej niż w dzień dobrej rolki) i 0 nowych obserwujących; pytania w grafikach nie generują komentarzy przy ~20 osobach zasięgu.
+- Co zmieniamy jutro: kolejka rolek jest pusta – bez nagrań Michała konto stoi. Tematy na najbliższe rolki z gotowym hakiem: „Tello i Arce się rozstają – po ćwierćfinale, w którym urwali mistrzom seta do tie-breaka” oraz „Yanguas i Goñi: nowa para 2027 – co to zmienia w top 4?”. Grafiki: dalej pytania A/B/C, ale krótsze (1 pytanie, 3 krótkie odpowiedzi) i wiązać je z tematem rolki dnia. Propozycja do Michała (push): nagrać 2–3 rolki o transferach 2027.
