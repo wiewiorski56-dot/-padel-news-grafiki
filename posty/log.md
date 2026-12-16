@@ -163,3 +163,4 @@
 | 2026-12-15 | 16:40 | 16:40 relacja | Rozwiązanie quizu (przepisy): B 10 × 20 m (Reglamento FIP); komentarze: brak nowych | 18024189065738867 |
 | 2026-12-15 | 20:42 | 20:40 post | Tello i Arce się rozstają (Padel Addict 9/15.12: Finals ostatnim turniejem; Arce z Lealem w 2027, Tello nieoficjalnie z Campagnolo); pytanie A/B/C w opisie (tello_arce_1, @premierpadel) | 18113497316251490 |
 | 2026-12-15 | 20:42 | 20:40 relacja | Pytanie dnia: która nowa para namiesza w 2027? A Yanguas/Goñi, B Arce/Leal, C Tello/Campagnolo (nieoficjalnie) (Padel Addict; ogolne_29); komentarze: brak nowych (cache Windsor ~4 h); analiza w posty/analiza.md | 18118240919132883 |
+| 2026-12-16 | 08:42 | 08:40 relacja | Zdjęcie dnia: Yanguas i Coki się rozstają – w 2027 Yanguas z Goñim (potwierdzone), Coki nieoficjalnie z Guerrero (Padel Addict 15.12); pytanie, która para zajdzie dalej (nieto_yanguas_3, Fot. Premier Padel, @premierpadel); komentarze: brak nowych | 18142190797651422 |
