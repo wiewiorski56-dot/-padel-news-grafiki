@@ -36,3 +36,11 @@
 - Co działa: rolka z twarzą o świeżym wyniku z hakiem liczba + zwrot akcji (23 s oglądania, 6 udostępnień); odpowiedź na pytanie „co dalej” (rywalizacja 2027) w końcówce rolki.
 - Co nie: dzień bez rolki = zasięg profilu ~130 (10× mniej niż w dzień dobrej rolki) i 0 nowych obserwujących; pytania w grafikach nie generują komentarzy przy ~20 osobach zasięgu.
 - Co zmieniamy jutro: kolejka rolek jest pusta – bez nagrań Michała konto stoi. Tematy na najbliższe rolki z gotowym hakiem: „Tello i Arce się rozstają – po ćwierćfinale, w którym urwali mistrzom seta do tie-breaka” oraz „Yanguas i Goñi: nowa para 2027 – co to zmienia w top 4?”. Grafiki: dalej pytania A/B/C, ale krótsze (1 pytanie, 3 krótkie odpowiedzi) i wiązać je z tematem rolki dnia. Propozycja do Michała (push): nagrać 2–3 rolki o transferach 2027.
+
+## 2026-12-16
+- Dane Windsor (media bez cache, profil 16.12 niepełny). Zasięg profilu: 13.12 – 348, 14.12 – 509, 15.12 – 157, 16.12 – 88 (do wieczora). Obserwujący: 321 (bez zmian); nowi: 15.12 +2, 16.12 0.
+- Rolka „Finał Finals” (14.12) – 570 wyśw., zasięg 461, śr. 23,0 s, przewija 44,7%, 6 udostępnień – praktycznie przestała rosnąć (+9 wyśw. w dobę).
+- Grafiki: 15.12 12:40 „Zmiany 2027” – 81 wyśw., zasięg 38 (najlepsza grafika po Finals), 3 polubienia; 15.12 20:40 „Tello i Arce” – 41 wyśw., zasięg 20; 16.12 12:40 „Pary 2027” – 37 wyśw., zasięg 12 po 9 h. Komentarze pod pytaniami A/B/C: 0 (już 5. grafika z rzędu bez komentarza).
+- Co działa: temat „zasady/ranking 2027” dał grafice 2× większy zasięg niż transfery – konkretne liczby (380 zamiast 360 pkt) lepsze niż listy nazwisk.
+- Co nie: trzeci dzień bez rolki – zasięg profilu spadł z ~500 do ~90 dziennie; pytania A/B/C w opisach nie zbierają komentarzy przy zasięgu ~20 osób; długa lista 6 par (16.12) – najsłabszy zasięg.
+- Co zmieniamy jutro: grafiki z jedną wielką liczbą w tytule (jak dziś „17 448 widzów”) zamiast list nazwisk; pytanie w opisie jedno, otwarte i proste (np. „gdzie pojechałbyś na turniej?”), bez wariantów A/B/C. Bez nowych rolek Michała zasięg nie wróci – kolejka rolek nadal pusta (propozycja nagrań wysłana 15.12, bez zmian zasad).
