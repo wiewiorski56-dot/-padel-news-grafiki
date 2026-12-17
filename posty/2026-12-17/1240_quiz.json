@@ -1,0 +1,31 @@
+[
+ {
+  "type": "story",
+  "file": "2026-12-17_1240_quiz",
+  "etykieta": "Quiz • sezon",
+  "tytul": "Gdzie był *pierwszy* Premier Padel w UK?",
+  "opcje": [
+   "Manchester",
+   "Londyn",
+   "Liverpool"
+  ],
+  "tekst": "Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!",
+  "zdjecie": "zdjecia/ogolne_10.jpg",
+  "fot": "Premier Padel"
+ },
+ {
+  "type": "story",
+  "file": "2026-12-17_1640_quiz_odp",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Gdzie był *pierwszy* Premier Padel w UK?",
+  "opcje": [
+   "Manchester",
+   "Londyn",
+   "Liverpool"
+  ],
+  "poprawna": 1,
+  "tekst": "Sierpień 2026: P1 w hali Olympia. Źródło: The Padel Paper",
+  "zdjecie": "zdjecia/ogolne_10.jpg",
+  "fot": "Premier Padel"
+ }
+]
