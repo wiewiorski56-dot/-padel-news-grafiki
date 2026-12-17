@@ -169,3 +169,4 @@
 | 2026-12-16 | 16:41 | 16:40 relacja | Rozwiązanie quizu (rekordy): C ok. 16 lat, Belasteguín nr 1 2002–2017 (Wikipedia; belasteguin_2, @premierpadel); komentarze: brak nowych | 18128752411905967 |
 | 2026-12-16 | 20:47 | 20:40 post | Rekord 17 448 widzów jednego dnia na Finals, >56 tys. w tygodniu; sezon 2026: 25 turniejów, 17 krajów, 788 zawodników (padelfip.com 14.12, Demócrata 14.12); pytanie otwarte w opisie (ogolne_9, @premierpadel) | 18410366704203701 |
 | 2026-12-16 | 20:47 | 20:40 relacja | Pytanie dnia: padel na igrzyskach? A tak, w 2032, B tak, później, C nie (FIP: spełnia wymogi – Demócrata; ogolne_k12, @premierpadel); komentarze: brak nowych (cache Windsor ~4 h); analiza w posty/analiza.md | 18124504547094427 |
+| 2026-12-17 | 08:42 | 08:40 relacja | Zdjęcie dnia: Libaak i Alfonso zostają razem w 2027 (Padel Addict 15.12); pytanie, czy wejdą do top 4 (libaak_2, Fot. Premier Padel, @premierpadel); komentarze: brak nowych | 18132960751856331 |
