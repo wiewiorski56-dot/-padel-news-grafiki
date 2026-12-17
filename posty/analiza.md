@@ -44,3 +44,10 @@
 - Co działa: temat „zasady/ranking 2027” dał grafice 2× większy zasięg niż transfery – konkretne liczby (380 zamiast 360 pkt) lepsze niż listy nazwisk.
 - Co nie: trzeci dzień bez rolki – zasięg profilu spadł z ~500 do ~90 dziennie; pytania A/B/C w opisach nie zbierają komentarzy przy zasięgu ~20 osób; długa lista 6 par (16.12) – najsłabszy zasięg.
 - Co zmieniamy jutro: grafiki z jedną wielką liczbą w tytule (jak dziś „17 448 widzów”) zamiast list nazwisk; pytanie w opisie jedno, otwarte i proste (np. „gdzie pojechałbyś na turniej?”), bez wariantów A/B/C. Bez nowych rolek Michała zasięg nie wróci – kolejka rolek nadal pusta (propozycja nagrań wysłana 15.12, bez zmian zasad).
+
+## 2026-12-17
+- Dane Windsor (media bez cache, profil 17.12 niepełny). Zasięg profilu: 14.12 – 509, 15.12 – 157, 16.12 – 124, 17.12 – 110 (do wieczora). Obserwujący: 317 (−4 vs 321 wczoraj; nowi: 16.12 +1, 17.12 0 – odpływ przewyższa przyrost).
+- Grafiki: 15.12 12:40 „Zmiany 2027” – 82 wyśw., zasięg 38, 3 polubienia (nadal najlepsza po Finals); 16.12 12:40 „Pary 2027” – 51 wyśw., zasięg 19; 16.12 20:40 „17 448 widzów” – 32 wyśw., zasięg 20, 0 polubień; 17.12 12:40 „Kalendarz 2027” – 36 wyśw., zasięg 15 po 9 h, 2 polubienia. Udostępnienia i zapisy: 0 we wszystkich. Komentarze: 0 (7. grafika z rzędu).
+- Co działa: tematy z twardą zmianą „dla nas” (zasady/ranking 2027) – 2× zasięg innych grafik; posty 12:40 mają więcej wyśw. niż 20:40 (82/51/36 vs 48/32).
+- Co nie: „jedna wielka liczba” w tytule (17 448 widzów) nie podniosła zasięgu – 20 osób, 0 polubień; pytania otwarte w opisie też bez komentarzy. Przy zasięgu ~15–20 osób forma grafiki prawie nie ma znaczenia – ogranicza ją brak rolek (4. dzień bez rolki, zasięg profilu ~110–125).
+- Co zmieniamy jutro: tematy praktyczne/„dla grającego” (przepisy, zmiany, które dotyczą kibica lub amatora) zamiast statystyk widowni; dziś test: post „40 mln graczy” + relacja „Od kiedy grasz w padla?” – sprawdzić jutro, czy pytanie o własną grę daje odpowiedzi w DM/komentarzach. Bez nowych nagrań Michała trend spadkowy obserwujących się utrzyma (propozycja nagrań wysłana 15.12, bez zmian zasad).
