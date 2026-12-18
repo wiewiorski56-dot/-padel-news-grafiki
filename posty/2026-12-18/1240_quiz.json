@@ -1,0 +1,31 @@
+[
+ {
+  "type": "story",
+  "etykieta": "Quiz • historia",
+  "tytul": "Kiedy były *pierwsze* MŚ w padlu?",
+  "opcje": [
+   "1992",
+   "1998",
+   "2005"
+  ],
+  "zdjecie": "zdjecia/ogolne_28.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-18_1240_quiz",
+  "tekst": "Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!"
+ },
+ {
+  "type": "story",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Kiedy były *pierwsze* MŚ w padlu?",
+  "opcje": [
+   "1992",
+   "1998",
+   "2005"
+  ],
+  "zdjecie": "zdjecia/ogolne_28.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-18_1640_quiz_odp",
+  "poprawna": 0,
+  "tekst": "1992, Hiszpania: Madryt i Sewilla. Źródło: padelfip.com"
+ }
+]
