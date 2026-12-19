@@ -1,0 +1,31 @@
+[
+ {
+  "type": "story",
+  "etykieta": "Quiz • przepisy",
+  "tytul": "Kiedy gra się *Star Point*?",
+  "opcje": [
+   "Przy 1. równowadze",
+   "Przy 2. równowadze",
+   "Przy 3. równowadze"
+  ],
+  "zdjecie": "zdjecia/ogolne_18.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-19_1240_quiz",
+  "tekst": "Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!"
+ },
+ {
+  "type": "story",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Kiedy gra się *Star Point*?",
+  "opcje": [
+   "Przy 1. równowadze",
+   "Przy 2. równowadze",
+   "Przy 3. równowadze"
+  ],
+  "zdjecie": "zdjecia/ogolne_18.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-19_1640_quiz_odp",
+  "poprawna": 2,
+  "tekst": "Dwie niewykorzystane przewagi i przy trzeciej równowadze jeden punkt decyduje o gemie. Źródło: padelfip.com"
+ }
+]
