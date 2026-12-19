@@ -59,3 +59,13 @@
 - Co działa: rolka podniosła zasięg dnia mimo przeciętnego wyniku (141 osób = 7–10 grafik); temat dla grających + „Wyślij to znajomemu” dał pierwsze udostępnienie grafiki po Finals (jedno – za mało, żeby przesądzać).
 - Co nie: hak historyczny bez liczby („Koniec najlepszej pary świata”) – 67% przewija, wobec 45% przy haku liczba + zwrot akcji („9 porażek…”); pytanie „od kiedy grasz?” nie dało komentarzy pod postem.
 - Co zmieniamy jutro: 19.12 11:40 idzie rolka z twarzą „Akcja roku”, pierwsza publikowana normalnie po decyzji Michała z 18.12 – porównać z „Finał Finals” (normalna: 23 s, 45%) po tym samym czasie; post 12:40 na inny temat niż rolka; w opisach grafik dalej „Wyślij to znajomemu” i tematy dla grających. Zasad nie zmieniamy.
+
+## 2026-12-19
+- Dane Windsor (media i profil z cache, 19.12 niepełny). Zasięg profilu: 16.12 – 124, 17.12 – 143, 18.12 – 237, 19.12 – 512 (do wieczora; najwięcej od Finals). Obserwujący: 321 (+3 vs 318 wczoraj); nowi wg Windsor: 18.12 +2, 19.12 0 (dane niepełne).
+- Rolka z twarzą „Akcja roku” (19.12 11:45, normalna) – 463 wyśw., zasięg 402 po ok. 9 h, śr. 12,7 s, przewija 47,8%, 5 polubień, 1 zapis, 0 udostępnień. Dla porównania „Finał Finals” po ~10 h: 365 wyśw., śr. 20,0 s, 47%.
+- Rolki z samym głosem: „Bela i Díaz” (19.12 14:43, normalna) – 149 wyśw., zasięg 125 po ok. 6 h, śr. 5,2 s, przewija 69,5%; „Galán i Lebrón” (18.12, testowa) – 181/146, 9,3 s, 65,8%. Obie 0 polubień.
+- Grafiki: 18.12 20:40 „Padla nie ma na liście MKOl” – 97 wyśw., zasięg 46 (najlepsza grafika po Finals); 19.12 12:40 „Red Bull TV w Polsce” – 50/25, 3 polubienia po ok. 8 h; 17.12 „40 mln” – 60/22; 16.12 „Pary 2027” – 62/21; 17.12 „Kalendarz” – 48/21; 18.12 „Serwis” – 42/18, 1 udostępnienie; 16.12 „17 448” – 34/21. Komentarze: 0 (cache ~4 h).
+- Co działa: 1) twarz Michała + świeże wydarzenie – ok. 3× zasięg rolek z samym głosem; 2) świeży news o dużej stawce (igrzyska) – 2× zasięg innych grafik; 3) publikacja normalna nie zaszkodziła (48% przewijających jak w „Finał Finals”).
+- Co nie: historia z samym głosem – prawie 70% przewija, średnio 5 s oglądania; rolka „Akcja roku” oglądana krócej niż „Finał Finals” (12,7 vs 20 s) i bez udostępnień.
+- Co zmieniamy jutro: wieczorem dalej świeży news z wyraźną stawką w tytule (dziś test: rozstanie González/Josemaría, pierwszy raz z oznaczeniem obu zawodniczek – jutro sprawdzić zasięg i udostępnienia); post 12:40 na inny temat niż rolka 11:40 „Porażka Coello i Tapii”. Zasad nie zmieniamy.
+- Propozycja do Michała (push): kolejka rolek kończy się 22.12 – nagrać 2–3 z twarzą; pierwszy temat: rozstanie González/Josemaría, hak „8 tytułów, wygrane Finals i… koniec”.
