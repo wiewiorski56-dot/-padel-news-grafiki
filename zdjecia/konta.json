@@ -1,5 +1,19 @@
 {
-  "_opis": "Zweryfikowane konta Instagram do oznaczania (user_tags). Dopisuj tylko z potwierdzonym źródłem (oficjalny profil, osadzony post IG w artykule padelfip/premierpadel/Padel Addict).",
-  "Premier Padel": {"login": "premierpadel", "zrodlo": "oficjalne konto organizatora"},
-  "Jon Sanz": {"login": "jonsanzz", "zrodlo": "osadzone posty IG w artykułach padeladdict.com (2023, 2026)"}
+ "_opis": "Zweryfikowane konta Instagram do oznaczania (user_tags). Dopisuj tylko z potwierdzonym źródłem (oficjalny profil, osadzony post IG w artykule padelfip/premierpadel/Padel Addict).",
+ "Premier Padel": {
+  "login": "premierpadel",
+  "zrodlo": "oficjalne konto organizatora"
+ },
+ "Jon Sanz": {
+  "login": "jonsanzz",
+  "zrodlo": "osadzone posty IG w artykułach padeladdict.com (2023, 2026)"
+ },
+ "Paula Josemaría": {
+  "login": "paula.josemar",
+  "zrodlo": "osadzony post IG w artykule padelspain.net 17.12.2026 (ogłoszenie rozstania)"
+ },
+ "Bea González": {
+  "login": "beagonzalez_padel",
+  "zrodlo": "osadzone posty IG w artykułach padeladdict.com 16.12.2026 i padelspain.net 17.12.2026"
+ }
 }
