@@ -1,0 +1,31 @@
+[
+ {
+  "type": "story",
+  "etykieta": "Quiz • rekordy",
+  "tytul": "Ile meczów *bez porażki* mieli z rzędu Bela i Díaz?",
+  "opcje": [
+   "Około 64",
+   "Około 94",
+   "Około 124"
+  ],
+  "zdjecie": "zdjecia/hala_finals2025_1.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-20_1240_quiz",
+  "tekst": "Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!"
+ },
+ {
+  "type": "story",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Ile meczów *bez porażki* mieli z rzędu Bela i Díaz?",
+  "opcje": [
+   "Około 64",
+   "Około 94",
+   "Około 124"
+  ],
+  "zdjecie": "zdjecia/hala_finals2025_1.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-20_1640_quiz_odp",
+  "poprawna": 1,
+  "tekst": "Około 94 meczów bez porażki: rok i 9 miesięcy, 22 tytuły z rzędu. Źródło: Padel Addict"
+ }
+]
