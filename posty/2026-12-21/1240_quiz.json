@@ -1,0 +1,31 @@
+[
+ {
+  "type": "story",
+  "etykieta": "Quiz • sezon 2026",
+  "tytul": "Kto wygrał turniej *w Brukseli* w 2026?",
+  "opcje": [
+   "Coello i Tapia",
+   "Galán i Chingotto",
+   "Lebrón i Augsburger"
+  ],
+  "zdjecie": "zdjecia/ogolne_6.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-21_1240_quiz",
+  "tekst": "Mowa o parach męskich. Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!"
+ },
+ {
+  "type": "story",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Kto wygrał turniej *w Brukseli* w 2026?",
+  "opcje": [
+   "Coello i Tapia",
+   "Galán i Chingotto",
+   "Lebrón i Augsburger"
+  ],
+  "zdjecie": "zdjecia/ogolne_6.jpg",
+  "fot": "Premier Padel",
+  "file": "2026-12-21_1640_quiz_odp",
+  "poprawna": 2,
+  "tekst": "Lebrón i Augsburger w finale pokonali Coello i Tapię. To był ich pierwszy wspólny tytuł. Źródło: padelfip.com"
+ }
+]
