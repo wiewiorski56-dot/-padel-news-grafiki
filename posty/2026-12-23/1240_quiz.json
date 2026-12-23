@@ -1,0 +1,4 @@
+[
+ {"type":"story","file":"2026-12-23_1240_quiz","etykieta":"Quiz • przepisy","tytul":"Ile sekund *przerwy* między punktami?","opcje":["15 sekund","20 sekund","25 sekund"],"tekst":"Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!","zdjecie":"zdjecia/ogolne_k20.jpg","fot":"Premier Padel"},
+ {"type":"story","file":"2026-12-23_1640_quiz_odp","etykieta":"Rozwiązanie quizu","tytul":"Ile sekund *przerwy* między punktami?","opcje":["15 sekund","20 sekund","25 sekund"],"poprawna":1,"tekst":"Przepisy FIP dają maksymalnie 20 sekund między punktami. W tenisie limit to 25 sekund. Źródło: Przepisy gry FIP 2026","zdjecie":"zdjecia/ogolne_k20.jpg","fot":"Premier Padel"}
+]
