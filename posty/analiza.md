@@ -118,3 +118,9 @@
 - Co nie: 1) grafiki ze statystyką lub rankingiem (Bea nr 1, analiza finału, 810 tys.) – 15–24 osoby; oznaczenie konta zawodniczki nie podbiło zasięgu; 2) głosowe ciekawostki – stale ok. 80% przewija.
 - Co zmieniamy jutro (Boże Narodzenie): grafiki w formie ankiety/zabawy z literami (A/B/C) i świątecznym, lekkim tonem; dziś test: Mistrzostwa Europy 2027 w Holandii + pytanie „kto zatrzyma Hiszpanię?” – jutro porównać z „Co pod choinką?”. Zasad nie zmieniamy sami.
 - Propozycje do Michała (aktualne z 22–23.12): 1 grafika dziennie zamiast 2 i więcej krótkich rolek-pytań z jego twarzą (2 ostatnie: 1470 i 1216 zasięgu); wstrzymać archiwalne ciekawostki głosowe.
+
+## 2026-12-25
+- Brak danych: Windsor cały dzień wstrzymuje odczyty (plan Free obejmuje 1 konto, podłączonych 15) – nie ma liczb wyświetleń, zasięgu ani obserwujących; komentarzy też nie dało się sprawdzić (4 sloty z rzędu).
+- Dziś opublikowane (do porównania, gdy odczyty wrócą): 12:40 ankieta „Moment roku 2026” (18117325277246582), 20:40 ankieta „Gdzie na Premier Padel 2027?” (18042085430887155), relacje: zdjęcie dnia Tello, quiz/rozwiązanie (50 krajów), pytanie dnia o postanowienie na 2027.
+- Co zmieniamy jutro: bez nowych danych trzymamy wnioski z 24.12 (lekkie ankiety A/B/C, pytanie do grających); po wznowieniu odczytów porównać obie świąteczne ankiety z „Co pod choinką?” (30 zasięgu po ok. 8 h). Zasad nie zmieniamy.
+- Do decyzji Michała: odblokowanie odczytów Windsor (odłączyć 14 kont albo plan Plus) – bez tego nie ma komentarzy ani analizy.
