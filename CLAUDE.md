@@ -30,6 +30,8 @@ Konto Instagram **odkryj_padel** (Odkryj Padel, dawniej @padel_newspl; od 6.12 n
 - Relacja ze zdjęciem dnia (Michał zlecił 5.12): codziennie 1 relacja ze zdjęciem zawodnika z `zdjecia/` (granat + limonka, podpis „Fot. …”, krótki tekst lub pytanie) z oznaczeniem osób ze zdjęcia; nie powtarzaj zdjęcia częściej niż raz na 2 tygodnie. Po Finals (od 14.12) dodatkowo posty „zdjęcie + pytanie do odbiorców” z tych zdjęć, z oznaczeniami.
 - Powiadomienia i podsumowania dla Michała (Michał zlecił 3.12): NIE informuj go o publikacji postów, karuzel, grafik ani relacji – widzi je sam. Informuj (push) tylko o opublikowanych rolkach z jego głosem lub twarzą (która rolka, media id) oraz o sprawach wymagających jego uwagi (pominięte komentarze, błędy, nieudana publikacja).
 
+- ROLKI (Michał zdecydował 26.12, zastępuje wcześniejsze ustalenia o publikacji rolek): rolek z głosem/twarzą Michała NIE publikujemy automatycznie – Michał wrzuca je sam. Zadanie publikujące rolki z kolejki jest wyłączone. TikToka, YouTube'a i LinkedIna już nie używamy (konta odpięte 26.12). Automat publikuje tylko posty-newsy, grafiki, karuzele i relacje według planu.
+
 ## Kierunek rozwoju (Michał ustalił 6.12)
 - Do Finals wykorzystujemy to, co już nagrane. W trakcie Finals (10–13.12) i po nich Michał nagrywa więcej i częściej pokazuje się w rolkach.
 - Rolki z twarzą/głosem Michała mają 3–10× większy zasięg niż grafiki – po Finals przesuwamy proporcje w ich stronę.
