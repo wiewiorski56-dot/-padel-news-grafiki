@@ -133,3 +133,12 @@
 - Co nie: ankiety A/B/C w opisie nie dają komentarzy (0 odpowiedzi na 3 ankiety); ME w Holandii i „Moment roku” – ~20–25 osób.
 - Co zmieniamy jutro: grafiki z jedną zmianą/tezą „dla każdego grającego” (ranking, przepisy, kalendarz), mniej ankiet z 3 opcjami w opisie – zamiast nich jedno proste pytanie; dziś test: nowa para spoza top (Aguirre/Rubini) z oznaczeniem @juani_rubini – jutro sprawdzić udostępnienia. Zasad nie zmieniamy sami.
 - Propozycja do Michała (aktualna z 23–24.12): 1 grafika dziennie zamiast 2 – jego rolki-pytania mają 20–40× zasięg grafik.
+
+## 2026-12-27
+- Dane Windsor (media bez cache, 27.12 niepełny). Zasięg profilu: 24.12 – 1119, 25.12 – 1013, 26.12 – 1262 (wczoraj wieczorem 820), 27.12 – 366 (do wieczora). Obserwujący: 357 (+3 vs 354 wczoraj); nowi wg Windsor: 26.12 +7, 27.12 0 (niepełne).
+- Rolki Michała: „Czy to największa legenda padla?” (26.12) – 1402 wyśw., zasięg 1242, śr. 11,6 s, przewija 48,1%, 8 udostępnień (rekord konta po Finals), 12 polubień; „Podsumowanie 2026 w liczbach” (26.12 19:52) – 526/477 po dobie, śr. 5,7 s, przewija 61,5% (pierwsza godzina dawała 26% – liczby bez pytania/tezy tracą widzów później), 2 udostępnienia; „Co Cię zaskoczyło?” (22.12) – 1746/1493, 4 udostępnienia. 27.12 bez nowej rolki Michała – zasięg dnia spadł do ~370.
+- Grafiki (wyśw./zasięg): Ranking FIP 2027 (26.12) – 91/45, 2 udostępnienia (najlepsza grafika newsowa od 21.12); Aguirre/Rubini (26.12 20:40, z @juani_rubini) – 41/20 po dobie, 0 udostępnień (oznaczenie mniej znanego gracza nie pomogło); Abu Zabi – 50 dni (27.12 12:40) – 48/18 po ok. 8 h; Rekord 4 h 12 min (27.12 20:40) – świeży. Komentarze: 0 nowych.
+- Co działa: 1) rolka-pytanie z tezą o legendzie – 8 udostępnień, zasięg 1200+; 2) grafika o zmianie dotyczącej wszystkich (ranking od 1.01) – 2× zasięg pozostałych grafik i udostępnienia.
+- Co nie: 1) nowa para spoza czołówki i kalendarz (Abu Zabi) – 18–20 osób; 2) rolka z samymi liczbami („Podsumowanie w liczbach”) – 61% przewija, 5,7 s; 3) dzień bez rolki Michała = zasięg profilu ~3× niższy.
+- Co zmieniamy jutro: grafiki z jedną „ludzką” liczbą + pytanie do grającego (dziś test: rekord 4 h 12 min + „Twój najdłuższy mecz?” – jutro porównać z rankingiem FIP 45); kolejne pomysły z rekordów 2026 (Padel Addict 27.12): 27 finałów z rzędu Coello/Tapia, Martina Calvo najmłodszą mistrzynią. Zasad nie zmieniamy sami.
+- Propozycja do Michała (aktualna z 23–26.12): 1 grafika dziennie zamiast 2 – jego rolki-pytania mają 25–60× zasięg grafik; hak typu „Czy to największa…?” daje najwięcej udostępnień.
