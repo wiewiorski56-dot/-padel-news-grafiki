@@ -1,0 +1,31 @@
+[
+ {
+  "type": "story",
+  "file": "2026-12-27_1240_quiz",
+  "etykieta": "Quiz • przepisy",
+  "tytul": "Serwis po koźle trafia w *siatkę*. Co dalej?",
+  "opcje": [
+   "Dobry serwis",
+   "Błąd serwisowy",
+   "Powtórka serwisu"
+  ],
+  "tekst": "Chodzi o metalową siatkę kortu. Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!",
+  "zdjecie": "zdjecia/ogolne_18.jpg",
+  "fot": "Premier Padel"
+ },
+ {
+  "type": "story",
+  "file": "2026-12-27_1640_quiz_odp",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Serwis po koźle trafia w *siatkę*. Co dalej?",
+  "opcje": [
+   "Dobry serwis",
+   "Błąd serwisowy",
+   "Powtórka serwisu"
+  ],
+  "poprawna": 1,
+  "tekst": "Błąd! Piłka po serwisie nie może dotknąć metalowej siatki przed drugim kozłem (reguła 7). Źródło: padelfip.com",
+  "zdjecie": "zdjecia/ogolne_18.jpg",
+  "fot": "Premier Padel"
+ }
+]
