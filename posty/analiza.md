@@ -142,3 +142,12 @@
 - Co nie: 1) nowa para spoza czołówki i kalendarz (Abu Zabi) – 18–20 osób; 2) rolka z samymi liczbami („Podsumowanie w liczbach”) – 61% przewija, 5,7 s; 3) dzień bez rolki Michała = zasięg profilu ~3× niższy.
 - Co zmieniamy jutro: grafiki z jedną „ludzką” liczbą + pytanie do grającego (dziś test: rekord 4 h 12 min + „Twój najdłuższy mecz?” – jutro porównać z rankingiem FIP 45); kolejne pomysły z rekordów 2026 (Padel Addict 27.12): 27 finałów z rzędu Coello/Tapia, Martina Calvo najmłodszą mistrzynią. Zasad nie zmieniamy sami.
 - Propozycja do Michała (aktualna z 23–26.12): 1 grafika dziennie zamiast 2 – jego rolki-pytania mają 25–60× zasięg grafik; hak typu „Czy to największa…?” daje najwięcej udostępnień.
+
+## 2026-12-28
+- Dane Windsor (media bez cache, 28.12 niepełny). Zasięg profilu: 25.12 – 1013, 26.12 – 1262, 27.12 – 414, 28.12 – 112 (do wieczora). Obserwujący: 357 (bez zmian vs 27.12); nowi wg Windsor: 27.12 +2, 28.12 0 (niepełne).
+- Rolki Michała: „Czy to największa legenda padla?” (26.12) – 1432/1262, śr. 11,7 s, przewija 48,4%, 8 udostępnień, 16 polubień (prawie przestała rosnąć); „Podsumowanie 2026 w liczbach” – 602/520, 6,0 s, przewija 61,5%, 2 udostępnienia. Od 26.12 wieczorem bez nowej rolki – zasięg profilu spadł z ~1260 do ~410 (27.12) i ~110 (28.12).
+- Grafiki (wyśw./zasięg): Ranking FIP 2027 (26.12) – 97/48, 2 udostępnienia (wciąż najlepsza); Rekord 4 h 12 min (27.12 20:40) – 55/27 po dobie, 0 udostępnień; Aguirre/Rubini – 50/23; Abu Zabi – 50/19; 27 finałów Coello/Tapia (28.12 12:40) – 34/16 po ok. 8 h. Dziś 20:40: pierwszy turniej FIP w Polsce (Warszawa 2026) – świeży. Komentarze: 0 nowych.
+- Co działa: 1) rolka Michała = jedyne, co ciągnie zasięg profilu (dzień z nową rolką 1000–1500, bez niej 100–400); 2) grafika o zmianie dla każdego grającego (ranking od 1.01) nadal 2× lepsza od rekordów i kalendarza.
+- Co nie: rekordy zawodowców (4 h 12 min, 27 finałów) mimo „ludzkiej” liczby i pytania do grającego – 16–27 osób, 0 udostępnień, 0 komentarzy; pytania w opisie nie dają komentarzy od 6 dni.
+- Co zmieniamy jutro: test tematu „polski padel” (dziś Warszawa – jutro porównać z rankingiem FIP 48); jeśli lepiej – więcej postów o Polsce i o zmianach przepisów/rankingu na 2027, mniej rekordów zawodowców. Zasad nie zmieniamy sami.
+- Propozycja do Michała (aktualna z 23–27.12): 1 grafika dziennie zamiast 2; bez nowej rolki Michała od 2 dni zasięg profilu spadł ~10×.
