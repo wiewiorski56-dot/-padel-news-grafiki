@@ -1,0 +1,23 @@
+[
+ {
+  "type": "story",
+  "file": "2026-12-28_1240_quiz",
+  "etykieta": "Quiz • najmłodsza mistrzyni",
+  "tytul": "Ile lat miała *Martina Calvo*?",
+  "opcje": ["16 lat", "18 lat", "20 lat"],
+  "tekst": "Wygrała London P1 2026 jako najmłodsza mistrzyni w historii. Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!",
+  "zdjecie": "zdjecia/calvo_fernandez_2.jpg",
+  "fot": "Premier Padel"
+ },
+ {
+  "type": "story",
+  "file": "2026-12-28_1640_quiz_odp",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Ile lat miała *Martina Calvo*?",
+  "opcje": ["16 lat", "18 lat", "20 lat"],
+  "poprawna": 1,
+  "tekst": "18 lat, 1 miesiąc i 4 dni! Z Claudią Fernández pokonała Brea/Triay 7-5 6-3. Źródło: padelfip.com",
+  "zdjecie": "zdjecia/calvo_fernandez_2.jpg",
+  "fot": "Premier Padel"
+ }
+]
