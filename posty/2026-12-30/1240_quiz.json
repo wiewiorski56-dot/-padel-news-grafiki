@@ -1,0 +1,31 @@
+[
+ {
+  "type": "story",
+  "file": "2026-12-30_1240_quiz",
+  "etykieta": "Quiz • historia padla",
+  "tytul": "Kto spisał *pierwsze przepisy* padla?",
+  "opcje": [
+   "Enrique Corcuera",
+   "Viviana, jego żona",
+   "Alfonso de Hohenlohe"
+  ],
+  "tekst": "Acapulco, 1969 – narodziny padla. Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!",
+  "zdjecie": "zdjecia/ogolne_33.jpg",
+  "fot": "Premier Padel"
+ },
+ {
+  "type": "story",
+  "file": "2026-12-30_1640_quiz_odp",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Kto spisał *pierwsze przepisy* padla?",
+  "opcje": [
+   "Enrique Corcuera",
+   "Viviana, jego żona",
+   "Alfonso de Hohenlohe"
+  ],
+  "poprawna": 1,
+  "tekst": "Viviana Corcuera – w prezencie urodzinowym dla męża (Acapulco, 1969). Źródło: padelfip.com",
+  "zdjecie": "zdjecia/ogolne_33.jpg",
+  "fot": "Premier Padel"
+ }
+]
