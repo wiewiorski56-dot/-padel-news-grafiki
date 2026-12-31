@@ -1,0 +1,23 @@
+[
+ {
+  "type": "story",
+  "file": "2026-12-31_1240_quiz",
+  "etykieta": "Quiz • sezon 2026",
+  "tytul": "Kto dał Hiszpanii *złoto* w Doha?",
+  "opcje": ["Coello / Nieto", "Lebrón / Goñi", "Navarro / Sanz"],
+  "tekst": "Puchar Świata 2026, finał panów z Argentyną – decydujący mecz. Odpowiedz w wiadomości. Rozwiązanie po południu w relacji!",
+  "zdjecie": "zdjecia/hala_finals2025_1.jpg",
+  "fot": "Premier Padel"
+ },
+ {
+  "type": "story",
+  "file": "2026-12-31_1640_quiz_odp",
+  "etykieta": "Rozwiązanie quizu",
+  "tytul": "Kto dał Hiszpanii *złoto* w Doha?",
+  "opcje": ["Coello / Nieto", "Lebrón / Goñi", "Navarro / Sanz"],
+  "poprawna": 0,
+  "tekst": "Coello/Nieto wygrali decydujący mecz 6-3 6-2 z Alfonso/Libaakiem – Hiszpania 2-1 z Argentyną. Źródło: padelfip.com",
+  "zdjecie": "zdjecia/hala_finals2025_1.jpg",
+  "fot": "Premier Padel"
+ }
+]
